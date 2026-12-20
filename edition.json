@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "editionDate": "2026-12-20",
+  "lead": "epstein-veto",
+  "feature": "iran-inquiry",
+  "articles": [
+    {
+      "id": "epstein-veto",
+      "date": "2026-12-17",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "category": "U.S. • CONGRESS",
+      "title": "Congress Overrides Trump's Epstein Files Veto",
+      "status": "VERIFIED",
+      "summary": "Both chambers voted overwhelmingly to override President Trump's veto of legislation seeking broader release of Jeffrey Epstein-related records.",
+      "body": [
+        "Reuters reported that the House voted 415–5 and the Senate 98–1 to override the veto on December 17. The legislation became law despite presidential opposition.",
+        "The measure creates an avenue for challenging limits on release of records. The attorney general indicated the Justice Department could challenge the law."
+      ],
+      "verdict": "The override is confirmed. It does not establish wrongdoing by any person mentioned in the records, and implementation remains developing.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/"
+        }
+      ]
+    },
+    {
+      "id": "iran-inquiry",
+      "date": "2026-12-19",
+      "sections": [
+        "breaking"
+      ],
+      "category": "U.S. • IRAN • DEVELOPING",
+      "title": "Senator Plans Probe Into How U.S. Entered Iran War",
+      "status": "DEVELOPING",
+      "summary": "Incoming Senate Foreign Relations Committee chair Chris Coons told Reuters he intends to examine the administration's decision to enter the war.",
+      "body": [
+        "Coons said an early priority for his committee would be a hearing examining how the war began. Democrats are set to take committee leadership in January.",
+        "He questioned consultation with allies and the advice behind the administration's decisions. A proposed hearing is distinct from findings of an investigation."
+      ],
+      "verdict": "The senator's intention is documented; the inquiry has not established wrongdoing.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/"
+        }
+      ]
+    },
+    {
+      "id": "harvard-ruling",
+      "date": "2026-12-18",
+      "sections": [
+        "breaking"
+      ],
+      "category": "U.S. • COURTS",
+      "title": "Appeals Court Deals Trump Harvard Setback",
+      "status": "VERIFIED",
+      "summary": "A federal appeals panel declined to revive an expired proclamation restricting foreign students from entering the United States to attend Harvard.",
+      "body": [
+        "The First Circuit concluded that the dispute over the proclamation was moot because the measure expired in December 2025 and was not renewed.",
+        "The panel left the lower court to decide what should happen to its injunction. This ruling is about the expired measure, not a blanket decision on every future immigration policy."
+      ],
+      "verdict": "Confirmed procedural ruling; any future restriction would have to be evaluated separately.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/court-deals-trump-setback-effort-ban-foreign-students-harvard-2026-12-18/"
+        }
+      ]
+    },
+    {
+      "id": "japan-rates",
+      "date": "2026-12-18",
+      "sections": [
+        "breaking"
+      ],
+      "category": "WORLD • JAPAN • ECONOMY",
+      "title": "Japan Raises Interest Rate to 31-Year High",
+      "status": "VERIFIED",
+      "summary": "Japan's central bank raised its benchmark rate from 1.25% to 1.5%.",
+      "body": [
+        "The Bank of Japan's policy board approved the quarter-point increase by a 7–2 vote. The rate is now at its highest level in roughly three decades.",
+        "The bank is responding to inflation risks; future policy decisions remain dependent on economic conditions and currency movements."
+      ],
+      "verdict": "The decision is confirmed. Further increases are not guaranteed.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/655a56fd3df89ad97fb37e604f8f859c"
+        }
+      ]
+    },
+    {
+      "id": "washington-houston",
+      "date": "2026-12-13",
+      "sections": [
+        "sports"
+      ],
+      "category": "NFL • WEEK 14",
+      "title": "Houston Texans at Washington Commanders",
+      "status": "VERIFIED",
+      "summary": "Jacory Croskey-Merritt rushed for 130 yards; Drew Stevens delivered the overtime winner.",
+      "body": [
+        "Washington rallied from 19–13 when Sonny Styles' interception set up Jayden Daniels' touchdown pass to John Bates. A blocked extra point left the teams level.",
+        "Daniels gained 75 rushing yards, including a 29-yard run in overtime that helped position Stevens for a 35-yard winning kick."
+      ],
+      "verdict": "Final score verified with the Commanders' official recap, NFL's game page and Reuters' reporting.",
+      "sources": [
+        {
+          "name": "Washington Commanders",
+          "url": "https://www.commanders.com/news/instant-analysis-commanders-texans-week-14"
+        },
+        {
+          "name": "NFL Pro",
+          "url": "https://pro.nfl.com/games/game/ac4122e2-4feb-11f1-abca-2c54536568a9"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/sports/nfl/commanders-rally-past-snake-bitten-texans-ot--flm-2026-12-13/"
+        }
+      ],
+      "score": {
+        "away": "Houston Texans",
+        "awayPoints": 19,
+        "home": "Washington Commanders",
+        "homePoints": 22,
+        "result": "FINAL/OT"
+      }
+    },
+    {
+      "id": "niners-chargers",
+      "date": "2026-12-17",
+      "sections": [
+        "sports"
+      ],
+      "category": "NFL • THURSDAY NIGHT",
+      "title": "San Francisco 49ers at Los Angeles Chargers",
+      "status": "VERIFIED",
+      "summary": "Christian McCaffrey recorded 113 receiving yards, including a 50-yard touchdown catch; San Francisco improved to 13–1.",
+      "body": [
+        "San Francisco built a three-touchdown advantage after halftime and held off Los Angeles' fourth-quarter scoring. Brock Purdy guided an offense that topped 400 total yards.",
+        "The 49ers' defense sacked Justin Herbert four times. McCaffrey, George Kittle and Kyle Juszczyk each caught a touchdown pass."
+      ],
+      "verdict": "Final score and highlights from NFL's official report.",
+      "sources": [
+        {
+          "name": "NFL",
+          "url": "https://fantasy-www.nfl.com/news/niners-chargers-on-thursday-night-football-what-we-learned-from-san-francisco-s-31-21-win-over-los-angeles"
+        },
+        {
+          "name": "NFL team postgame notes",
+          "url": "https://static.clubs.nfl.com/image/upload/chargers/lkghd6omeypqyg74e3va"
+        }
+      ],
+      "score": {
+        "away": "San Francisco 49ers",
+        "awayPoints": 31,
+        "home": "Los Angeles Chargers",
+        "homePoints": 21,
+        "result": "FINAL"
+      }
+    },
+    {
+      "id": "seahawks-eagles",
+      "date": "2026-12-19",
+      "sections": [
+        "sports"
+      ],
+      "category": "NFL • SATURDAY",
+      "title": "Seattle Seahawks at Philadelphia Eagles",
+      "status": "VERIFIED",
+      "summary": "Sam Darnold threw touchdown passes to Jaxon Smith-Njigba and Cooper Kupp as Seattle rallied for its third straight victory.",
+      "body": [
+        "The Seahawks did not take the lead until the fourth quarter. Darnold finished with a passer rating of 121.3 and more than 200 passing yards.",
+        "Seattle improved to 9–5 while Philadelphia dropped to 4–10, according to the NFL's Saturday recap."
+      ],
+      "verdict": "Final score verified by the league.",
+      "sources": [
+        {
+          "name": "NFL",
+          "url": "https://fantasy-www.nfl.com/news/saturday-week-15-doubleheader-what-we-learned-from-seahawks-eagles-bears-bills"
+        }
+      ],
+      "score": {
+        "away": "Seattle Seahawks",
+        "awayPoints": 25,
+        "home": "Philadelphia Eagles",
+        "homePoints": 17,
+        "result": "FINAL"
+      }
+    },
+    {
+      "id": "knicks-wizards",
+      "date": "2026-12-18",
+      "sections": [
+        "sports"
+      ],
+      "category": "NBA • WASHINGTON",
+      "title": "New York Knicks at Washington Wizards",
+      "status": "VERIFIED",
+      "summary": "Washington ended a three-game losing streak. Alex Sarr and Kyshawn George scored 18 each; Jalen Brunson led New York with 28.",
+      "body": [
+        "George also contributed six rebounds and six assists. Karl-Anthony Towns recorded 23 points and 15 rebounds for New York.",
+        "The Wizards withstood New York's late comeback and won by three at Capital One Arena."
+      ],
+      "verdict": "Final score verified by NBA's recap and game statistics.",
+      "sources": [
+        {
+          "name": "NBA recap",
+          "url": "https://www.nba.com/watch/video/game-recap-wizards-108-knicks-105-dec-18"
+        },
+        {
+          "name": "NBA game analysis",
+          "url": "https://www.nba.com/game/nyk-vs-was-0022600386/blueprint"
+        }
+      ],
+      "score": {
+        "away": "New York Knicks",
+        "awayPoints": 105,
+        "home": "Washington Wizards",
+        "homePoints": 108,
+        "result": "FINAL"
+      }
+    },
+    {
+      "id": "jazz-celtics",
+      "date": "2026-12-18",
+      "sections": [
+        "sports"
+      ],
+      "category": "NBA • BOSTON",
+      "title": "Utah Jazz at Boston Celtics",
+      "status": "VERIFIED",
+      "summary": "Jayson Tatum put up 35 points and 11 assists as Boston made 28 three-pointers.",
+      "body": [
+        "Boston defeated Utah by 15 in a game in which the Celtics led by as many as 39 points.",
+        "The result extended Boston's winning streak to eight. Their 28 makes from beyond the arc came within one of the league record."
+      ],
+      "verdict": "Final score and performance verified by NBA's published recap.",
+      "sources": [
+        {
+          "name": "NBA",
+          "url": "https://www.nba.com/game/uta-vs-bos-0022600387"
+        }
+      ],
+      "score": {
+        "away": "Utah Jazz",
+        "awayPoints": 129,
+        "home": "Boston Celtics",
+        "homePoints": 144,
+        "result": "FINAL"
+      }
+    },
+    {
+      "id": "fifty-mayweather",
+      "date": "2026-12-17",
+      "sections": [
+        "gossip",
+        "trending"
+      ],
+      "category": "50 CENT • FLOYD MAYWEATHER",
+      "title": "50 Cent and Floyd Mayweather Beef Lands in Federal Court",
+      "status": "ALLEGED",
+      "summary": "Mayweather filed a privacy lawsuit accusing 50 Cent of sharing private documents on social media. The long-running feud is now a legal dispute.",
+      "body": [
+        "The Los Angeles Times and Rolling Stone reported that Mayweather filed the civil case in Los Angeles on December 16. His complaint alleges that private passport and tax-related correspondence appeared in an Instagram post.",
+        "The existence of the lawsuit is confirmed by reporting based on the complaint. This newsroom will not reproduce personal documents, and the merits of the case remain unresolved."
+      ],
+      "verdict": "Verified: a civil complaint was filed. Alleged: the privacy violations described in it. No finding of liability is established.",
+      "sources": [
+        {
+          "name": "Los Angeles Times",
+          "url": "https://www.latimes.com/sports/story/2026-12-17/floyd-mayweather-sues-50-cent-over-instagram-post-passport-irs-letter"
+        },
+        {
+          "name": "Rolling Stone",
+          "url": "https://ca.rollingstone.com/music/50-cent-floyd-mayweather-jr-passport-irs-trolling-lawsuit/"
+        }
+      ]
+    },
+    {
+      "id": "lizzo-freedia",
+      "date": "2026-12-18",
+      "sections": [
+        "gossip",
+        "hiphop"
+      ],
+      "category": "LIZZO • BIG FREEDIA • COURTS",
+      "title": "Big Freedia Takes Lizzo to Court Over Music Rights",
+      "status": "ALLEGED",
+      "summary": "Big Freedia and her company filed suit accusing Lizzo and producer Ricky Reed of using material without permission.",
+      "body": [
+        "Rolling Stone reported that the federal suit was filed in New Orleans on December 15 and concerns two tracks on Lizzo's 2025 mixtape. Freedia alleges that one draws from her song Gin in My System.",
+        "The complaint also alleges unauthorized use of a recording of Freedia's voice. These are assertions in a civil case, not adjudicated facts."
+      ],
+      "verdict": "Verified: a lawsuit was reported from the court filing. The infringement allegations have not been proven.",
+      "sources": [
+        {
+          "name": "Rolling Stone",
+          "url": "https://ca.rollingstone.com/music/lizzo-sued-big-freedia-gin-in-my-system/"
+        },
+        {
+          "name": "AllHipHop",
+          "url": "https://allhiphop.com/news/big-freedia-sues-lizzo-bounce-hook-tv-sample/"
+        }
+      ]
+    },
+    {
+      "id": "sza-toliver",
+      "date": "2026-12-19",
+      "sections": [
+        "gossip",
+        "claims",
+        "hiphop"
+      ],
+      "category": "SZA • DON TOLIVER",
+      "title": "SZA Hints at a Full Don Toliver Album",
+      "status": "UNCONFIRMED",
+      "summary": "SZA appeared to endorse a fan's suggestion for a joint album. A project title, release date and formal announcement remain unconfirmed.",
+      "body": [
+        "AllHipHop reported that SZA responded affirmatively to a fan's Threads comment about a collaborative album. The artists' song MSG reached the top of Billboard's Hot R&B/Hip-Hop Songs chart dated December 19.",
+        "The online reply suggests interest or work in progress, but it does not provide a release schedule or confirm a completed project."
+      ],
+      "verdict": "Verified: SZA's reported public reply and the chart result. Unconfirmed: an official album release.",
+      "sources": [
+        {
+          "name": "Billboard",
+          "url": "https://ca.billboard.com/music/rb-hip-hop/sza-don-toliver-album-tease-1236410346/"
+        },
+        {
+          "name": "AllHipHop",
+          "url": "https://allhiphop.com/news/sza-don-toliver-joint-album-threads/"
+        },
+        {
+          "name": "AllHipHop chart report",
+          "url": "https://allhiphop.com/news/don-toliver-sza-msg-lisa-lisa-sample-no-1/"
+        }
+      ]
+    },
+    {
+      "id": "melly-retrial",
+      "date": "2026-12-18",
+      "sections": [
+        "gossip",
+        "breaking"
+      ],
+      "category": "YNW MELLY • CRIMINAL CASE",
+      "title": "Prosecutors Seek Pause in YNW Melly Retrial",
+      "status": "DEVELOPING",
+      "summary": "Prosecutors asked a Florida judge for a stay while appealing a ruling. Jury selection remained scheduled for January 6 as of the report.",
+      "body": [
+        "AllHipHop reported that the judge planned to hear arguments on the requested pause on December 22. Legal reporter Meghann Cuniff independently reported on the prior hearing and the existing January trial date.",
+        "A motion asking for a delay is not an order granting it. The charges have not resulted in a conviction in this retrial."
+      ],
+      "verdict": "The request and existing schedule are reported; the decision on the stay remains pending. Melly is presumed innocent.",
+      "sources": [
+        {
+          "name": "AllHipHop",
+          "url": "https://allhiphop.com/news/ynw-melly-prosecutors-seek-stay-murder-retrial/"
+        },
+        {
+          "name": "Meghann Cuniff court reporting",
+          "url": "https://www.youtube.com/watch?v=juPcCJTFrVw"
+        }
+      ]
+    },
+    {
+      "id": "diddy-civil",
+      "date": "2026-12-18",
+      "sections": [
+        "gossip"
+      ],
+      "category": "SEAN COMBS • CIVIL CASE",
+      "title": "Diddy's Lawyers Seek More Time in Former Stylist's Lawsuit",
+      "status": "DEVELOPING",
+      "summary": "Lawyers for Sean Combs cited his extensive litigation load while seeking additional time to prepare for Deonte Nash's civil trial.",
+      "body": [
+        "AllHipHop reported on a December 17 federal court filing in which Combs' lawyers said he was dealing with at least 100 lawsuits and requested six more months.",
+        "Nash also asked for more time, but sought a shorter postponement. The competing requests are not a ruling, and their underlying civil claims remain separate from any criminal proceedings."
+      ],
+      "verdict": "Reported court filing: the defense's estimate of the number of suits is attributed to its lawyers, not independently counted by TBT. No finding on Nash's allegations is implied.",
+      "sources": [
+        {
+          "name": "AllHipHop",
+          "url": "https://allhiphop.com/news/diddy-100-lawsuits-deonte-nash-trial-delay/"
+        }
+      ]
+    },
+    {
+      "id": "ugod",
+      "date": "2026-12-19",
+      "sections": [
+        "hiphop"
+      ],
+      "category": "WU-TANG CLAN • U-GOD",
+      "title": "U-God Prepares First Solo Album Since 2018",
+      "status": "REPORTED",
+      "summary": "The Wu-Tang veteran returned with music and announced plans for Stinger, his first solo studio album in eight years.",
+      "body": [
+        "AllHipHop reported the artist's plans for Stinger and a run of up to seven singles ahead of the album.",
+        "The announced rollout is a plan, not confirmation that all singles or the album will arrive on a particular date."
+      ],
+      "verdict": "Reported artist announcement; release details can change.",
+      "sources": [
+        {
+          "name": "AllHipHop",
+          "url": "https://allhiphop.com/news/u-god-new-solo-album-stinger-rock-so-many/"
+        }
+      ]
+    },
+    {
+      "id": "drake-future",
+      "date": "2026-12-17",
+      "sections": [
+        "hiphop"
+      ],
+      "category": "DRAKE • FUTURE",
+      "title": "Future Joins Drake's Holiday Livestream",
+      "status": "REPORTED",
+      "summary": "Future appeared during Drake's holiday stream after the pair had returned to making music together.",
+      "body": [
+        "AllHipHop reported the Wednesday-night appearance, following recent recorded collaborations including Future's November single Ya Hit.",
+        "The public appearance is a music and culture update; it does not establish any private relationship or future joint album."
+      ],
+      "verdict": "Reported public appearance; no new joint project confirmed.",
+      "sources": [
+        {
+          "name": "AllHipHop",
+          "url": "https://allhiphop.com/news/future-drake-holiday-kick-livestream/"
+        }
+      ]
+    },
+    {
+      "id": "avengers-dune",
+      "date": "2026-12-19",
+      "sections": [
+        "entertainment",
+        "trending"
+      ],
+      "category": "MARVEL • BOX OFFICE",
+      "title": "Avengers: Doomsday Breaks Opening-Day Record",
+      "status": "REPORTED",
+      "summary": "Industry reports put Friday's North American opening-day receipts at about $180 million, including previews. Dune: Part Three also opened this weekend.",
+      "body": [
+        "Boxoffice Pro's December 19 report put Doomsday's Friday result at approximately $180 million, with $75 million coming from previews. It projected a domestic opening weekend near $377 million.",
+        "Variety independently reported the record-setting $75 million preview figure. Weekend projections are not the same as final audited results."
+      ],
+      "verdict": "Reported opening-day figures; weekend total is an estimate pending final box-office reporting.",
+      "sources": [
+        {
+          "name": "Boxoffice Pro",
+          "url": "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/"
+        },
+        {
+          "name": "Variety",
+          "url": "https://au.variety.com/2026/film/news/avengers-doomsday-box-office-record-previews-43822/"
+        }
+      ]
+    },
+    {
+      "id": "eddie-murphy",
+      "date": "2026-12-18",
+      "sections": [
+        "entertainment"
+      ],
+      "category": "EDDIE MURPHY • PEACOCK",
+      "title": "Eddie Murphy Lands Peacock Drama The Chairman",
+      "status": "REPORTED",
+      "summary": "Variety reported Peacock has ordered a drama series starring Eddie Murphy, with Guy Ritchie attached to direct.",
+      "body": [
+        "The series was previously in development. John-Henry Butterworth and Georgia Lee are attached as writers and showrunners, according to Variety.",
+        "The plot and premiere date have not been publicly detailed in the cited reporting."
+      ],
+      "verdict": "Reported series order; premiere timing remains unannounced.",
+      "sources": [
+        {
+          "name": "Variety",
+          "url": "https://au.variety.com/2026/tv/global/eddie-murphy-the-chairman-peacock-guy-ritchie-butterworth-43802/"
+        },
+        {
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/creative-content/tv-shows/eddie-murphy-the-chairman-peacock-series-order-new-showrunners/"
+        }
+      ]
+    },
+    {
+      "id": "fate-demo",
+      "date": "2026-12-18",
+      "sections": [
+        "gaming"
+      ],
+      "category": "PLAYSTATION • FATE/EXTRA",
+      "title": "Fate/Extra Record Demo Arrives on PS5",
+      "status": "VERIFIED",
+      "summary": "PlayStation's official blog announced a playable demo covering the first week of the game's story, with transferable saves.",
+      "body": [
+        "Aniplex announced the demo's availability on December 18. Players can choose either protagonist and one of three Servants.",
+        "The publisher says demo progress will transfer to the full game when it releases. An earlier official announcement scheduled the game for January 28, 2027."
+      ],
+      "verdict": "Official demo release; the full game is not yet released as of this edition.",
+      "sources": [
+        {
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/18/fate-extra-record-demo-launches-on-ps5-today/"
+        },
+        {
+          "name": "PlayStation release announcement",
+          "url": "https://blog.playstation.com/2026/09/03/fate-extra-record-launches-jan-28-2027-on-ps5-ps4/"
+        }
+      ]
+    },
+    {
+      "id": "xbox-free-play",
+      "date": "2026-12-17",
+      "sections": [
+        "gaming"
+      ],
+      "category": "XBOX • FREE PLAY DAYS",
+      "title": "Xbox Announces Holiday Free Play Lineup",
+      "status": "VERIFIED",
+      "summary": "Xbox Wire announced a Free Play Days promotion including NBA 2K27, Palworld and Call of Duty: Modern Warfare 4.",
+      "body": [
+        "The December 17 Xbox announcement lists several games available through the limited-time promotion, including NBA 2K27 and Mega Man Legacy Collection 2.",
+        "Availability differs by title, subscription and promotional period. A free trial is not a permanent free game or ownership."
+      ],
+      "verdict": "Official Xbox announcement; check the promotion's title-specific restrictions and dates before downloading.",
+      "sources": [
+        {
+          "name": "Xbox Wire",
+          "url": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/"
+        }
+      ]
+    },
+    {
+      "id": "gta-curry",
+      "date": "2026-12-19",
+      "sections": [
+        "gaming",
+        "entertainment"
+      ],
+      "category": "GTA VI • DENZEL CURRY",
+      "title": "Denzel Curry Talks About His GTA VI Character",
+      "status": "REPORTED",
+      "summary": "VICE reported that Curry discussed comedy and hip-hop influences on his character DWNPLY.",
+      "body": [
+        "The December 19 interview coverage identifies Bernie Mac, Trick Daddy and Young Thug as inspirations for Curry's portrayal.",
+        "The discussion concerns a character and the artist's creative process. It is not evidence of any new DLC, expansion or future game announcement."
+      ],
+      "verdict": "Reported interview; no expansion announcement established by this source.",
+      "sources": [
+        {
+          "name": "VICE",
+          "url": "https://www.vice.com/en/article/what-do-bernie-mac-trick-daddy-and-young-thug-have-in-common-they-all-helped-inspire-a-gta-vi-character/"
+        }
+      ]
+    },
+    {
+      "id": "marvel-apology-hoax",
+      "date": "2026-12-18",
+      "sections": [
+        "factchecks",
+        "claims"
+      ],
+      "category": "VIRAL CLAIM • MARVEL",
+      "title": "Did Marvel Apologize for Releasing Avengers: Doomsday?",
+      "status": "FALSE",
+      "summary": "Lead Stories found that a supposed apology circulating online was not an authentic Marvel statement.",
+      "body": [
+        "A December 17 social-media post claimed Marvel had issued a formal apology for the film. Lead Stories investigated the purported statement on December 18.",
+        "The fact-check found no reputable reporting verifying the apology and noted that the filmmakers' actual release-day statement did not contain one."
+      ],
+      "verdict": "FALSE: the circulating statement was fabricated, according to Lead Stories.",
+      "sources": [
+        {
+          "name": "Lead Stories",
+          "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-marvel-did-not-apologize-for-avengers-doomsday.html"
+        }
+      ]
+    },
+    {
+      "id": "nyt-christmas-hoax",
+      "date": "2026-12-18",
+      "sections": [
+        "factchecks",
+        "claims"
+      ],
+      "category": "VIRAL CLAIM • MEDIA",
+      "title": "Did The New York Times Publish That Viral Christmas-Movie Headline?",
+      "status": "FALSE",
+      "summary": "The newspaper denied publishing a widely shared purported article about Christmas movies and white supremacy.",
+      "body": [
+        "Lead Stories investigated a screenshot dated December 17. Its searches did not find the supposed story on the newspaper's website.",
+        "The Times issued a statement on December 18 calling the image fabricated and saying neither the headline nor the byline was authentic."
+      ],
+      "verdict": "FALSE: the screenshot is not evidence of an actual New York Times article.",
+      "sources": [
+        {
+          "name": "Lead Stories",
+          "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-the-new-york-times-did-not-publish-article-under-headline-how-every-classic-christmas-movie-perpetuates-white-supremacy.html"
+        }
+      ]
+    }
+  ]
+}
