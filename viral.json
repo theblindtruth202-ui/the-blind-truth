@@ -61,25 +61,25 @@
       "date": "2026-12-20",
       "published": "2026-12-20",
       "category": "Sports",
-      "title": "Lions edge Vikings in a prime-time thriller",
+      "title": "Dan Campbell reacts to Lions' narrow win over Vikings",
       "status": "VERIFIED",
       "summary": "Detroit Lions 27, Minnesota Vikings 24 (FINAL). Jahmyr Gibbs ran for 133 yards and two touchdowns; a late Andre Cisco interception sealed the game.",
-      "verdict": "The final score and player highlights are confirmed by the Lions and the NFL.",
-      "attention": "The official NFL game highlights showed more than 158,000 views in the search snapshot.",
+      "verdict": "The Detroit Lions posted the coach's postgame press conference. The official team recap confirms the final score, Gibbs's performance and Cisco's decisive interception.",
+      "attention": "Official postgame media availability after a major divisional game.",
       "video": {
-        "name": "NFL on YouTube",
-        "url": "https://www.youtube.com/watch?v=y_EQCXt68iE",
+        "name": "Detroit Lions official channel",
+        "url": "https://www.youtube.com/watch?v=hhqt_XCISxI",
         "provider": "youtube",
-        "id": "y_EQCXt68iE"
+        "id": "hhqt_XCISxI"
       },
       "sources": [
         {
-          "name": "Detroit Lions game recap",
-          "url": "https://www.detroitlions.com/news/recap-lions-at-vikings-goff-gibbs-reed"
+          "name": "Detroit Lions postgame press conference",
+          "url": "https://www.youtube.com/watch?v=hhqt_XCISxI"
         },
         {
-          "name": "NFL highlights",
-          "url": "https://www.nfl.com/videos/lions-vs-vikings-highlights-week-15"
+          "name": "Detroit Lions game recap",
+          "url": "https://www.detroitlions.com/news/recap-lions-at-vikings-goff-gibbs-reed"
         }
       ]
     },
