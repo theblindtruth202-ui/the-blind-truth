@@ -27,6 +27,9 @@
     const age = dayNumber(date) - dayNumber(a.date);
     return Number.isFinite(age) && age >= 0 && age <= MAX_AGE;
   }
+  // Explicit marker cross-lists off-court sports news while remaining compatible with older cached renderers.
+  function inSection(a,s) {return a.sections.includes(s)||(s==="sports"&&a.sportsType==="news");}
+  function sectionCount(a){return a.sections.length+(a.sportsType==="news"&&!a.sections.includes("sports")?1:0);}
   function validateEdition(e) {
     const errors = [];
     const fail = msg => errors.push(msg);
@@ -52,6 +55,7 @@
         if (!s || !str(s.name) || !str(s.url)) return true;
         try { const u = new URL(s.url); return u.protocol !== "https:" || !u.hostname.includes(".") || !!u.username || !!u.password; } catch {return true;}
       })) fail(label+": invalid or missing source links");
+      if (a.sportsType!==undefined && (a.sportsType!=="news" || a.score || !Array.isArray(a.sections) || a.sections.includes("sports"))) fail(label+": invalid off-court sports news marker");
       if (Array.isArray(a.sections) && a.sections.includes("sports")) {
         const s = a.score;
         if (!s || !str(s.away) || !str(s.home) || s.away === s.home || !Number.isInteger(s.awayPoints) || s.awayPoints < 0 || !Number.isInteger(s.homePoints) || s.homePoints < 0 || !["FINAL","FINAL/OT","FINAL/2OT","FINAL/SO"].includes(s.result)) fail(label+": invalid final sports score");
@@ -133,7 +137,7 @@
     featureEl.hidden=!feature;if(feature)featureEl.replaceChildren(...cardContent(doc,feature,"feature"));else featureEl.replaceChildren();
     for (const section of SECTIONS) {
       const grid=byId(section).querySelector(".story-grid");
-      const cards=active.filter(a=>a.sections.includes(section)).map(a=>{
+      const cards=active.filter(a=>inSection(a,section)).map(a=>{
         const card=create(doc,"article","story-card"+(section==="sports"?" sports-card":""));
         card.dataset.storyDate=a.date;card.dataset.articleId=a.id;card.append(...cardContent(doc,a,"card"));return card;
       });
@@ -144,7 +148,7 @@
       const meta=doc.querySelector('meta[name="description"]');if(meta)meta.content=lead.summary;
     }
     doc.documentElement.dataset.editionDate=e.editionDate;
-    return {articles:active.length,cards:active.reduce((n,a)=>n+a.sections.length,0)};
+    return {articles:active.length,cards:active.reduce((n,a)=>n+sectionCount(a),0)};
   }
   function showError(doc) {
     doc.getElementById("edition-date").textContent="WEEKLY EDITION • TEMPORARILY UNAVAILABLE";

@@ -6,7 +6,7 @@ const N=require("./newsroom.js");
 const E=JSON.parse(fs.readFileSync(path.join(__dirname,"edition.json"),"utf8"));
 const day=process.argv[2] || N.newsroomDate();
 assert.deepEqual(N.validateForPublish(E,day),[]);
-const count=E.articles.reduce((n,a)=>n+a.sections.length,0);
+const count=E.articles.reduce((n,a)=>n+a.sections.length+(a.sportsType==="news"&&!a.sections.includes("sports")?1:0),0);
 class Element {
   constructor(tag="",text=""){this.tagName=tag;this.textContent=text;this.children=[];this.dataset={};this.listeners={};this.attrs={};}
   append(...items){for(const item of items){this.children.push(item);if(item instanceof Element)item.parent=this;}}
@@ -57,11 +57,18 @@ assert.equal(expired.getElementById("edition-feature").hidden,true);
 const bad=structuredClone(E);bad.articles[0].sources[0].url="javascript:alert(1)";assert(N.validateEdition(bad).length);
 const duplicate=structuredClone(E);duplicate.articles.push(duplicate.articles[0]);assert(N.validateEdition(duplicate).length);
 const wrongScore=structuredClone(E);wrongScore.articles.find(a=>a.score).score.awayPoints=-1;assert(N.validateEdition(wrongScore).length);
+const noScore=structuredClone(E);delete noScore.articles.find(a=>a.score).score;assert(N.validateEdition(noScore).length);
+for(const a of E.articles.filter(a=>a.sportsType==="news")){
+ const sc=walk(D.getElementById("sports")).find(n=>n.dataset.articleId===a.id);
+ assert(sc,"Sports headline must cross-list");assert(!walk(sc).some(n=>n.className==="scoreline"));
+ const badNews=structuredClone(E);badNews.articles.find(x=>x.id===a.id).sections.push("sports");assert(N.validateEdition(badNews).length);
+ const badMarker=structuredClone(E);badMarker.articles.find(x=>x.id===a.id).sportsType="fake";assert(N.validateEdition(badMarker).length);
+}
 const shell=fs.readFileSync(path.join(__dirname,"index.html"),"utf8");
 for(const id of ["edition-date","edition-lead","edition-feature","edition-dialogs",...N.SECTIONS]){
   assert.equal((shell.match(new RegExp('id="'+id+'"','g'))||[]).length,1,id);
 }
-assert(shell.includes('src="newsroom.js?v=2"'));assert(shell.includes('id="featured-video"'));assert(!walk(D.getElementById("edition-lead")).some(n=>n.tagName==="img"));
+assert(shell.includes('src="newsroom.js?v=3"'));assert(shell.includes('id="featured-video"'));assert(!walk(D.getElementById("edition-lead")).some(n=>n.tagName==="img"));
 assert(shell.includes('id="viral"'));assert(shell.includes('href="case-files.html"'));
 const archive=fs.readFileSync(path.join(__dirname,"case-files.html"),"utf8");
 for(const id of ["nineeleven","diddycase","jordan","kirk"])assert(archive.includes('id="'+id+'"'));

@@ -1,9 +1,47 @@
 {
   "schemaVersion": 1,
-  "editionDate": "2026-12-20",
-  "lead": "epstein-veto",
-  "feature": "iran-inquiry",
+  "editionDate": "2026-12-22",
+  "lead": "nike-durant-lifetime-deal",
+  "feature": "epstein-veto",
   "articles": [
+    {
+      "id": "nike-durant-lifetime-deal",
+      "date": "2026-12-22",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "sportsType": "news",
+      "category": "NBA • SNEAKER INDUSTRY • NIKE",
+      "title": "Nike Drops Kevin Durant From Lifetime Deal",
+      "status": "VERIFIED",
+      "summary": "Nike confirmed on December 21 that it ended Kevin Durant’s endorsement partnership, nearly two decades after he first signed with the brand. The NBA star and his attorney are challenging the decision.",
+      "body": [
+        "Durant joined Nike in 2007 as an NBA rookie and signed a lifetime contract in April 2023, putting him alongside Michael Jordan and LeBron James among the small group of basketball players with such agreements. Nike confirmed its separation from the Houston Rockets forward, effective immediately.",
+        "Durant said the decision was tied to his investment in the Futures Basketball League, a youth basketball organization that would compete with Nike’s Elite Youth Basketball League. Nike confirmed the termination but did not publicly specify a reason in its statement to Reuters.",
+        "On December 22, Durant's attorney Alex Spiro disputed the termination and accused Nike of trying to stifle competition from a non-Nike youth league. His allegations are not a court finding, and the terms or outcome of any potential legal dispute are not yet established.",
+        "In a related development, Reuters reported that Bloomberg, citing unnamed people familiar with the matter, said Nike had considered ending LeBron James's lifetime endorsement over his stake in the same league. Reuters said it could not immediately independently verify the report. No termination of James's deal has been confirmed."
+      ],
+      "verdict": "Nike’s termination of Durant’s endorsement is confirmed. Durant’s stated reason and his attorney’s legal and competitive accusations are attributed claims, not established findings. Reports about James's deal remain unconfirmed.",
+      "sources": [
+        {
+          "name": "Reuters — Durant and Nike statements",
+          "url": "https://www.reuters.com/business/retail-consumer/nike-ends-lifetime-contract-with-nba-star-kevin-durant-2026-12-21/"
+        },
+        {
+          "name": "Associated Press — attorney's December 22 response",
+          "url": "https://apnews.com/article/3a17f6552bf0fc4ad7907167f4539f77"
+        },
+        {
+          "name": "Boardroom — original 2023 lifetime deal announcement",
+          "url": "https://boardroom.tv/kevin-durant-nike-contract-lifetime/"
+        },
+        {
+          "name": "Reuters — report about LeBron James",
+          "url": "https://www.reuters.com/sports/nike-mulls-cutting-ties-with-lebron-james-bloomberg-news-reports-2026-12-22/"
+        }
+      ]
+    },
     {
       "id": "epstein-veto",
       "date": "2026-12-17",
