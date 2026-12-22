@@ -90,12 +90,7 @@
   function status(doc,a) {return create(doc,"span","status "+STATUS[a.status],a.status);}
   function cardContent(doc,a,mode) {
     const nodes=[];
-    if (mode==="lead") {
-      const image=create(doc,"img","hero-main-image");
-      image.src="blind-truth-logo.png";image.alt="The Blind Truth logo";image.fetchPriority="high";
-      image.addEventListener("error",()=>image.remove());
-      nodes.push(image,create(doc,"div","main-label","MAIN STORY"));
-    }
+    if (mode==="lead") nodes.push(create(doc,"div","main-label","MAIN STORY"));
     nodes.push(create(doc,"div","category",a.category));
     const line=create(doc,"div","status-line");line.append(status(doc,a));nodes.push(line);
     const date=create(doc,"time","story-date",displayDate(a.date,mode==="lead"));date.dateTime=a.date;

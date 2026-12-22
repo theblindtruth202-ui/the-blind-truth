@@ -1,7 +1,61 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "clips": [
+    {
+      "id": "akademiks-charlamagne-flakko",
+      "date": "2026-12-22",
+      "published": "2026-12-19",
+      "category": "Street & Culture",
+      "title": "Charlamagne Tha God under fire: DJ Akademiks weighs in",
+      "status": "DEVELOPING",
+      "summary": "DJ Akademiks responds to Poetik Flakko's claim that copyright complaints are being used to target his YouTube channel, challenging Charlamagne over how established media figures treat smaller creators.",
+      "verdict": "Akademiks's commentary is documented by his official upload. HipHop.Ninja reported that Flakko showed copyright-removal notices tied to Angie Martinez's show and iHeartMedia. The notices do not establish a coordinated campaign by Charlamagne or Roc Nation. No such coordination or career downfall has been independently established.",
+      "attention": "About 9,200 views on the December 19 upload when checked.",
+      "video": {
+        "name": "King Akademiks (official channel)",
+        "url": "https://www.youtube.com/watch?v=eQ65B8Yp3CA",
+        "provider": "youtube",
+        "id": "eQ65B8Yp3CA"
+      },
+      "sources": [
+        {
+          "name": "King Akademiks official commentary",
+          "url": "https://www.youtube.com/watch?v=eQ65B8Yp3CA"
+        },
+        {
+          "name": "HipHop.Ninja — copyright notices and disputed coordination",
+          "url": "https://hiphop.ninja/article/poetik-flakko-says-the-tupac-tapes-fight-just-put-his-youtube-channel-seven-days-from-term-1496"
+        }
+      ]
+    },
+    {
+      "id": "jordan-tower-charlamagne-flakko",
+      "date": "2026-12-22",
+      "published": "2026-12-21",
+      "category": "Street & Culture",
+      "title": "Jordan Tower breaks down the Charlamagne–Flakko media feud",
+      "status": "DEVELOPING",
+      "summary": "Jordan Tower examines the copyright dispute, Akademiks's criticism of Charlamagne and commentator Chigs Smooth's response to being drawn into the feud.",
+      "verdict": "This is attributed commentary about a reported copyright dispute, including competing accounts. Claims of deliberate or coordinated suppression have not been independently established.",
+      "attention": "December 21 follow-up from a verified hip-hop commentary channel.",
+      "video": {
+        "name": "JordanTower (JT News)",
+        "url": "https://www.youtube.com/watch?v=bYwNlK2tTbY",
+        "provider": "youtube",
+        "id": "bYwNlK2tTbY"
+      },
+      "sources": [
+        {
+          "name": "JordanTower official commentary",
+          "url": "https://www.youtube.com/watch?v=bYwNlK2tTbY"
+        },
+        {
+          "name": "HipHop.Ninja — copyright notices",
+          "url": "https://hiphop.ninja/article/poetik-flakko-says-the-tupac-tapes-fight-just-put-his-youtube-channel-seven-days-from-term-1496"
+        }
+      ]
+    },
     {
       "id": "vlad-dame-dash-response",
       "date": "2026-12-21",
@@ -106,5 +160,6 @@
         }
       ]
     }
-  ]
+  ],
+  "featured": "akademiks-charlamagne-flakko"
 }

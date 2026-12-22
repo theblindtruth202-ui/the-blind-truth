@@ -61,7 +61,7 @@ const shell=fs.readFileSync(path.join(__dirname,"index.html"),"utf8");
 for(const id of ["edition-date","edition-lead","edition-feature","edition-dialogs",...N.SECTIONS]){
   assert.equal((shell.match(new RegExp('id="'+id+'"','g'))||[]).length,1,id);
 }
-assert(shell.includes('src="newsroom.js?v=1"'));
+assert(shell.includes('src="newsroom.js?v=2"'));assert(shell.includes('id="featured-video"'));assert(!walk(D.getElementById("edition-lead")).some(n=>n.tagName==="img"));
 assert(shell.includes('id="viral"'));assert(shell.includes('href="case-files.html"'));
 const archive=fs.readFileSync(path.join(__dirname,"case-files.html"),"utf8");
 for(const id of ["nineeleven","diddycase","jordan","kirk"])assert(archive.includes('id="'+id+'"'));
