@@ -1,4 +1,4 @@
-/* TBT Viral: independent, safe link-based video feed. */
+/* TBT Viral: embedded-player-only feed. */
 (function(root){
 "use strict";
 const CATEGORIES=["Street & Culture","Celebrity Drama","Sports","Caught on Camera","Real or Fake?"];
@@ -8,9 +8,20 @@ function day(s){if(typeof s!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(s))return Na
 function today(now=new Date()){const p=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(now);const get=k=>p.find(a=>a.type===k).value;return get("year")+"-"+get("month")+"-"+get("day")}
 function fresh(c,date){const age=day(date)-day(c.date);const clipAge=day(date)-day(c.published);return age>=0&&age<=14&&clipAge>=0&&clipAge<=14}
 function urlOK(value){try{const u=new URL(value);return u.protocol==="https:"&&u.hostname.includes(".")&&!u.username&&!u.password}catch{return false}}
+// Never accept raw HTML, arbitrary iframe URLs or downloaded third-party media.
+function player(v){
+ if(!v||typeof v.id!=="string"||typeof v.url!=="string")return null;
+ if(v.provider==="youtube"&&/^[A-Za-z0-9_-]{11}$/.test(v.id)&&v.url==="https://www.youtube.com/watch?v="+v.id)
+  return {src:"https://www.youtube-nocookie.com/embed/"+v.id+"?rel=0&playsinline=1",className:"youtube"};
+ if(v.provider==="tiktok"&&/^\d{16,22}$/.test(v.id)&&/^https:\/\/www\.tiktok\.com\/@[A-Za-z0-9_.]+\/video\/\d{16,22}$/.test(v.url)&&v.url.endsWith("/"+v.id))
+  return {src:"https://www.tiktok.com/player/v1/"+v.id+"?autoplay=0&controls=1&description=0&music_info=0",className:"portrait"};
+ if(v.provider==="instagram"&&/^[A-Za-z0-9_-]{5,30}$/.test(v.id)&&(v.url==="https://www.instagram.com/reel/"+v.id+"/"||v.url==="https://www.instagram.com/p/"+v.id+"/"))
+  return {src:v.url+"embed/",className:"instagram"};
+ return null;
+}
 function validate(feed){
- const errors=[],ids=new Set(),urls=new Set();const str=v=>typeof v==="string"&&!!v.trim();
- if(!feed||feed.schemaVersion!==1||!Number.isFinite(day(feed.updated))||!Array.isArray(feed.clips)||feed.clips.length>60)return ["Invalid viral feed"];
+ const errors=[],ids=new Set(),urls=new Set(),embeds=new Set();const str=v=>typeof v==="string"&&!!v.trim();
+ if(!feed||feed.schemaVersion!==2||!Number.isFinite(day(feed.updated))||!Array.isArray(feed.clips)||feed.clips.length>60)return ["Invalid viral feed"];
  for(const c of feed.clips){
  if(!c||typeof c!=="object"){errors.push("Invalid clip");continue}
  if(!/^[a-z][a-z0-9-]{1,63}$/.test(c.id||"")||ids.has(c.id))errors.push("Invalid or duplicate ID: "+c.id);ids.add(c.id);
@@ -18,22 +29,28 @@ function validate(feed){
  if(!CATEGORIES.includes(c.category)||!Object.hasOwn(STATUSES,c.status))errors.push("Invalid category or status: "+c.id);
  for(const k of ["title","summary","verdict","attention"])if(!str(c[k]))errors.push("Missing "+k+": "+c.id);
  if(!c.video||!str(c.video.name)||!urlOK(c.video.url)||urls.has(c.video.url))errors.push("Invalid or duplicate video: "+c.id);
- else {urls.add(c.video.url);if(c.video.youtubeId!==undefined&&(!/^[A-Za-z0-9_-]{11}$/.test(c.video.youtubeId)||c.video.url!=="https://www.youtube.com/watch?v="+c.video.youtubeId))errors.push("Invalid YouTube embed: "+c.id);}
+ else {
+  urls.add(c.video.url);const p=player(c.video);const key=c.video.provider+":"+c.video.id;
+  if(!p||embeds.has(key))errors.push("Missing, invalid or duplicate playable embed: "+c.id);
+  embeds.add(key);
+ }
  if(!Array.isArray(c.sources)||!c.sources.length||c.sources.some(s=>!s||!str(s.name)||!urlOK(s.url)))errors.push("Missing or unsafe source: "+c.id);
  }
  return errors;
 }
 function elem(doc,tag,cls,txt){const n=doc.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n}
-function link(doc,cls,label,url){const a=elem(doc,"a",cls,label);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a}
 function card(doc,c){
  const a=elem(doc,"article","story-card viral-card");a.dataset.clipId=c.id;
  const head=elem(doc,"div","category",c.category);const status=elem(doc,"span","status "+STATUSES[c.status],c.status);
  const time=elem(doc,"time","story-date","CLIP / FIRST COVERAGE: "+c.published+" • REVIEW: "+c.date);time.dateTime=c.date;
  a.append(head,status,time,elem(doc,"h3","",c.title));
- if(c.video.youtubeId){const media=elem(doc,"div","viral-media");const play=elem(doc,"button","viral-play","▶ Play video");play.type="button";play.setAttribute("aria-label","Play "+c.title);play.addEventListener("click",()=>{const frame=elem(doc,"iframe");frame.title=c.title;frame.src="https://www.youtube-nocookie.com/embed/"+c.video.youtubeId+"?autoplay=1";frame.allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen";frame.allowFullscreen=true;frame.referrerPolicy="strict-origin-when-cross-origin";media.replaceChildren(frame)});media.append(play);a.append(media)}
- a.append(link(doc,"viral-watch",c.video.youtubeId?"Watch on "+c.video.name+" ↗":"Open clip / source: "+c.video.name+" ↗",c.video.url));
+ const p=player(c.video);
+ const media=elem(doc,"div","viral-media "+p.className);
+ const frame=elem(doc,"iframe");frame.title="Video: "+c.title;frame.src=p.src;
+ frame.loading="lazy";frame.allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen; web-share";frame.allowFullscreen=true;frame.referrerPolicy="strict-origin-when-cross-origin";
+ media.append(frame);a.append(media);
  a.append(elem(doc,"p","",c.summary),elem(doc,"p","viral-context",c.status+": "+c.verdict),elem(doc,"p","story-date",c.attention));
- const sources=elem(doc,"div","viral-sources");for(const s of c.sources)sources.append(link(doc,"source-link",s.name+" ↗",s.url));a.append(sources);return a;
+ a.append(elem(doc,"p","viral-credit","Video: "+c.video.name+" • Sources: "+c.sources.map(s=>s.name).join(" · ")));return a;
 }
 function render(doc,feed,date=today()){
  const err=validate(feed);if(err.length||day(feed.updated)>day(date))throw Error(err.join("; ")||"Future feed");
@@ -45,5 +62,5 @@ function render(doc,feed,date=today()){
  filters.replaceChildren(...buttons);label.textContent="UPDATED "+feed.updated+" • CHECKED HOURLY";draw();return active.length;
 }
 async function start(doc=root.document,fetcher=root.fetch){try{const res=await fetcher("viral.json",{cache:"no-store"});if(!res.ok)throw Error("Viral feed HTTP "+res.status);return render(doc,await res.json())}catch(e){doc.getElementById("viral-date").textContent="VIRAL FEED TEMPORARILY UNAVAILABLE";doc.getElementById("viral-grid").replaceChildren(elem(doc,"p","edition-placeholder","Videos could not load. Other news sections remain available."));return null}}
-const api={CATEGORIES,STATUSES,day,today,fresh,validate,render,start};if(typeof module==="object"&&module.exports)module.exports=api;if(root.document&&root.document.getElementById("viral-grid"))start();
+const api={CATEGORIES,STATUSES,day,today,fresh,player,validate,render,start};if(typeof module==="object"&&module.exports)module.exports=api;if(root.document&&root.document.getElementById("viral-grid"))start();
 })(typeof globalThis!=="undefined"?globalThis:this);

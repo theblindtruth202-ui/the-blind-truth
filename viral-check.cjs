@@ -11,11 +11,22 @@ const doc={getElementById:k=>els[k],createElement:t=>new E(t)};
 assert.equal(V.render(doc,feed,day),feed.clips.length);
 assert.equal(els["viral-filters"].children.length,6);
 const walk=e=>[e,...e.children.flatMap(walk)];
-const player=walk(els["viral-grid"]).find(e=>e.className==="viral-play");if(player){player.events.click();assert(walk(els["viral-grid"]).some(e=>e.tag==="iframe"&&e.src.startsWith("https://www.youtube-nocookie.com/embed/")))}
+const players=walk(els["viral-grid"]).filter(e=>e.tag==="iframe");
+assert.equal(players.length,feed.clips.length);
+assert(players.every(e=>e.allowFullscreen&&e.title&&e.src.startsWith("https://")));
+assert.equal(walk(els["viral-grid"]).filter(e=>e.tag==="a").length,0,"No external links in video cards");
+const examples=[
+[{provider:"youtube",id:"abcdefghijk",url:"https://www.youtube.com/watch?v=abcdefghijk"},"https://www.youtube-nocookie.com/embed/"],
+[{provider:"tiktok",id:"6718335390845095173",url:"https://www.tiktok.com/@scout2015/video/6718335390845095173"},"https://www.tiktok.com/player/v1/"],
+[{provider:"instagram",id:"Abc123_-",url:"https://www.instagram.com/reel/Abc123_-/"},"https://www.instagram.com/reel/"]
+];
+for(const [v,prefix] of examples){assert(V.player(v).src.startsWith(prefix));assert.equal(V.player({...v,url:"https://evil.example/"+v.id}),null);assert.equal(V.player({...v,id:"wrong"}),null);}
+assert.equal(V.player({provider:"custom",id:"x",url:"https://evil.example/"}),null);
+if(feed.clips.length){const linkOnly=structuredClone(feed);delete linkOnly.clips[0].video.provider;assert(V.validate(linkOnly).length);}
 els["viral-filters"].children[3].events.click();assert.equal(els["viral-filters"].children[3].attrs["aria-pressed"],"true");
 assert.equal(V.fresh({date:"2026-12-20",published:"2026-12-19"},"2027-01-02"),true);
 assert.equal(V.fresh({date:"2026-12-20",published:"2026-12-19"},"2027-01-03"),false);
 const bad=structuredClone(feed);if(bad.clips.length){bad.clips[0].video.url="javascript:alert(1)";assert(V.validate(bad).length)}
-const empty={schemaVersion:1,updated:day,clips:[]};assert.deepEqual(V.validate(empty),[]);
+const empty={schemaVersion:2,updated:day,clips:[]};assert.deepEqual(V.validate(empty),[]);
 assert.equal(V.render(doc,empty,day),0);
-console.log("PASS: viral schema, cards, filters, on-click embed, unsafe URL rejection, expiry and empty state");
+console.log("PASS: viral schema, cards, filters, mandatory on-page players, provider allowlist, no outbound links, unsafe URL rejection, expiry and empty state");

@@ -1,25 +1,58 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "updated": "2026-12-21",
   "clips": [
     {
-      "id": "goat-motorcycle-ai",
+      "id": "vlad-dame-dash-response",
       "date": "2026-12-21",
-      "published": "2026-12-20",
-      "category": "Real or Fake?",
-      "title": "That goat motorcycle crash clip is likely AI",
-      "status": "MISLEADING",
-      "summary": "A clip of motorcyclists apparently colliding with a goat spread on X. Lead Stories found signs of synthetic footage rather than a documented real accident.",
-      "verdict": "Lead Stories identified impossible changes to the motorcycle and animal; a similar upload carried an AI disclosure. The original clip was assessed as likely AI-generated, not proof of an actual crash.",
-      "attention": "Circulated online and prompted a dedicated December 21 fact check.",
+      "published": "2026-12-21",
+      "category": "Street & Culture",
+      "title": "DJ Vlad responds to Dame Dash's criticism",
+      "status": "VERIFIED",
+      "summary": "DJ Vlad released a video responding to Dame Dash's comments about his interview style, cultural credibility and fashion.",
+      "verdict": "Vlad's public response is confirmed by his own upload. His account of the dispute is his perspective, not independent proof of every assertion about Dash.",
+      "attention": "About 29,900 views when the public video listing was checked.",
       "video": {
-        "name": "Lead Stories — clip evidence and analysis",
-        "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-motorcyclists-laughing-after-a-collision-with-goat.html"
+        "name": "VladTV (djvlad)",
+        "url": "https://www.youtube.com/watch?v=j47nPh_mxWI",
+        "provider": "youtube",
+        "id": "j47nPh_mxWI"
       },
       "sources": [
         {
-          "name": "Lead Stories",
-          "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-motorcyclists-laughing-after-a-collision-with-goat.html"
+          "name": "VladTV official upload",
+          "url": "https://www.youtube.com/watch?v=j47nPh_mxWI"
+        }
+      ]
+    },
+    {
+      "id": "ye-bianca-vows-tmz",
+      "date": "2026-12-21",
+      "published": "2026-12-21",
+      "category": "Celebrity Drama",
+      "title": "TMZ breaks down Ye and Bianca's reported vow renewal",
+      "status": "REPORTED",
+      "summary": "TMZ's video briefing discusses reports that Ye and Bianca Censori renewed their wedding vows over the weekend.",
+      "verdict": "TMZ and People report the ceremony. The embedded video is a celebrity news briefing, not raw footage of the entire ceremony or proof of private relationship claims.",
+      "attention": "A current celebrity story covered by multiple entertainment outlets.",
+      "video": {
+        "name": "TMZ",
+        "url": "https://www.youtube.com/watch?v=9tRnJRIvmMY",
+        "provider": "youtube",
+        "id": "9tRnJRIvmMY"
+      },
+      "sources": [
+        {
+          "name": "TMZ official daily brief",
+          "url": "https://www.youtube.com/watch?v=9tRnJRIvmMY"
+        },
+        {
+          "name": "People",
+          "url": "https://people.com/kanye-west-and-bianca-censori-renew-their-wedding-vows-report-12383239"
+        },
+        {
+          "name": "Entertainment Weekly",
+          "url": "https://ew.com/ye-bianca-censori-renew-vows-beverly-hills-four-years-after-legally-marrying-12393650"
         }
       ]
     },
@@ -36,7 +69,8 @@
       "video": {
         "name": "NFL on YouTube",
         "url": "https://www.youtube.com/watch?v=y_EQCXt68iE",
-        "youtubeId": "y_EQCXt68iE"
+        "provider": "youtube",
+        "id": "y_EQCXt68iE"
       },
       "sources": [
         {
@@ -50,48 +84,25 @@
       ]
     },
     {
-      "id": "ray-j-baddies-carols",
-      "date": "2026-12-19",
-      "published": "2026-12-19",
-      "category": "Celebrity Drama",
-      "title": "Ray J and the Baddies cast put a twist on Christmas carols",
+      "id": "fredo-vlad-ai-meek",
+      "date": "2026-12-20",
+      "published": "2026-12-20",
+      "category": "Real or Fake?",
+      "title": "Fredo Bang reacts to Vlad's AI-generated Meek Mill parody",
       "status": "REPORTED",
-      "summary": "TMZ reported on footage showing Ray J dressed as Santa and performing a cheeky holiday singalong alongside Natalie Nunn and other cast members in Hollywood.",
-      "verdict": "The footage was reported by TMZ. It does not independently establish unrelated relationship rumors, and no view count was verified.",
-      "attention": "Recent celebrity clip covered by TMZ and syndicated by AOL; included as a noteworthy culture moment, not a measured viral ranking.",
+      "summary": "In an interview with Fredo Bang, DJ Vlad discussed using AI to create a parody of Meek Mill and the debate over online trolling.",
+      "verdict": "The video is VladTV's actual interview. Vlad describes the parody as AI-generated; it should not be mistaken for genuine footage of Meek Mill. Statements made in the interview are attributed to the speakers.",
+      "attention": "A current hip-hop interview about a widely discussed AI parody, not a verified viral ranking.",
       "video": {
-        "name": "TMZ report via AOL",
-        "url": "https://www.aol.com/articles/ray-j-dresses-santa-christmas-204907000.html"
+        "name": "VladTV (djvlad)",
+        "url": "https://www.youtube.com/watch?v=NoUNRoCG_UY",
+        "provider": "youtube",
+        "id": "NoUNRoCG_UY"
       },
       "sources": [
         {
-          "name": "TMZ via AOL",
-          "url": "https://www.aol.com/articles/ray-j-dresses-santa-christmas-204907000.html"
-        }
-      ]
-    },
-    {
-      "id": "amazon-driver-holiday-dance",
-      "date": "2026-12-19",
-      "published": "2026-12-16",
-      "category": "Caught on Camera",
-      "title": "Delivery driver’s holiday dance spreads joy online",
-      "status": "REPORTED",
-      "summary": "A Nevada family's doorbell footage captured a delivery worker celebrating a basket of snacks. The family later said it was able to thank the driver personally.",
-      "verdict": "KTNV interviewed the person who shared the footage. The family estimated almost 4.5 million views; the driver's identity is intentionally private.",
-      "attention": "Nearly 4.5 million views, according to the family interviewed by KTNV.",
-      "video": {
-        "name": "KTNV — original video reporting",
-        "url": "https://www.ktnv.com/news/henderson-familys-christmas-wish-find-amazon-driver-whose-joyful-reaction-has-gone-viral"
-      },
-      "sources": [
-        {
-          "name": "KTNV follow-up",
-          "url": "https://www.ktnv.com/news/henderson-familys-christmas-wish-comes-true-after-amazon-drivers-heartwarming-reaction-goes-viral"
-        },
-        {
-          "name": "Economic Times",
-          "url": "https://economictimes.indiatimes.com/world/us/a-basket-of-snacks-a-doorbell-camera-and-one-joyful-dance-the-amazon-driver-video-that-has-millions-smiling-this-christmas/articleshow/136884243.cms"
+          "name": "VladTV official upload",
+          "url": "https://www.youtube.com/watch?v=NoUNRoCG_UY"
         }
       ]
     }
