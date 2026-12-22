@@ -37,3 +37,7 @@ Use the actual Eastern publication date. The validator checks structure, freshne
 If scheduled execution lacks a shell, use the available code execution tool to parse and validate the JSON against the same rules and read back the commit. Do not require a full browser or shell for ordinary data-only validation; clearly identify which checks could not execute in the report.
 
 The permanent shell uses JavaScript to load `edition.json` with no-store caching. Stable static SEO metadata remains branded for crawlers; the browser title and description update from the lead. Case Files and the newsletter remain static and independent of loading the edition.
+
+
+## Independent viral feed (December 21, 2026)
+The homepage now has TBT Viral — Behind the Clip. Its separate `viral.json` and `viral.js` are managed by the hourly viral automation; see `VIRAL.md`. Case Files remain available at `case-files.html`. Routine weekly and breaking updates still write only `edition.json`; leave the viral feed and archive unchanged.

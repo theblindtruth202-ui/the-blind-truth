@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#050505">
 <meta name="google-site-verification" content="_RCvea5xnx3tGhqx8Z1qYD7VLB3qBeYT7mWuwthCMOE">
-<meta name="tbt-build" content="20261220-newsroom-v1">
+<meta name="tbt-build" content="20261221-viral-v1">
 <meta name="author" content="Marion Goldring">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <title>The Blind Truth | Breaking News, Sports, Hip-Hop, Gossip & Fact Checks</title>
-<meta name="description" content="The Blind Truth: evidence-first weekly breaking news, U.S. and world news, sports scores, hip-hop, celebrity gossip, entertainment, gaming and investigations.">
+<meta name="description" content="The Blind Truth: evidence-first weekly breaking news, U.S. and world news, sports scores, hip-hop, celebrity gossip, entertainment, gaming, viral videos and fact checks.">
 <link rel="canonical" href="https://theblindtruth202-ui.github.io/the-blind-truth/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Blind Truth">
@@ -313,6 +313,20 @@ footer strong{color:#fff}
 .status-line{margin-top:9px}
 .edition-dialog-date{font-size:12px;color:var(--gray);margin-top:8px}
 .read-button:focus-visible,.close:focus-visible,nav a:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+
+.viral-intro{color:var(--gray);margin:0 0 16px}
+.viral-filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 22px}
+.viral-filter{border:1px solid #555;border-radius:999px;color:var(--white);background:#121212;padding:9px 14px;font-weight:bold;cursor:pointer}
+.viral-filter[aria-pressed="true"]{background:var(--green);color:#050505;border-color:var(--green)}
+.viral-filter:focus-visible,.viral-play:focus-visible,.viral-watch:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.viral-card{min-height:0;gap:10px}.viral-card h3,.viral-card p{margin:0}
+.viral-media{width:100%;aspect-ratio:16/9;background:#090909;border:1px solid #444;border-radius:12px;display:grid;place-items:center;overflow:hidden}
+.viral-play{width:100%;height:100%;border:0;background:linear-gradient(140deg,#171717,#1b2e16);color:var(--green);cursor:pointer;font-weight:900;font-size:18px}
+.viral-media iframe{width:100%;height:100%;border:0}
+.viral-watch{display:inline-block;color:var(--green);font-weight:900;text-decoration:underline;text-underline-offset:3px}
+.viral-context{border-left:3px solid var(--green);padding:9px 12px;background:rgba(99,255,54,.05);font-size:14px;color:var(--gray)}
+.viral-sources{display:flex;flex-wrap:wrap;gap:12px}
+.viral-sources .source-link{margin:0}
 </style>
 </head>
 
@@ -354,7 +368,7 @@ footer strong{color:#fff}
    <a href="#gaming">Gaming</a>
    <a href="#claims">Claims</a>
    <a href="#factchecks">Fact Checks</a>
-   <a href="#investigations">Case Files</a>
+   <a class="gossip-nav" href="#viral">Viral Videos</a>
    <a href="marion-goldring.html">Author</a>
    <a class="shop-nav" href="https://the-blind-truth-shop.fourthwall.com" target="_blank" rel="noopener noreferrer">Shop</a>
    <a class="tiktok-nav" href="https://www.tiktok.com/@theblindtruthofficial" target="_blank" rel="noopener noreferrer">TikTok</a>
@@ -373,12 +387,7 @@ footer strong{color:#fff}
   </article>
   <div class="side-column">
    <article class="feature-card breaking-feature" id="edition-feature"></article>
-   <article class="feature-card">
-    <div class="category">CASE FILE 004 • 9/11</div>
-    <h2>What Do We Really Know About 9/11?</h2>
-    <p>Documented intelligence failures, disputed claims, and the evidence behind the official findings.</p>
-    <button class="read-button" onclick="openArticle('nineeleven')">OPEN CASE FILE →</button>
-   </article>
+   <article class="feature-card"><div class="category">TBT VIRAL</div><h2>Behind the Clip</h2><p>Viral moments, celebrity drama, sports and real-or-fake clips — with the context behind them.</p><a class="read-button" href="#viral">WATCH THE CLIPS →</a></article>
   </div>
  </div>
 </section>
@@ -504,48 +513,16 @@ footer strong{color:#fff}
  </div>
 </section>
 
-<!-- CASE FILES -->
-<section class="news-section" id="investigations">
+<!-- TBT VIRAL -->
+<section class="news-section" id="viral" aria-labelledby="viral-title">
  <div class="section-header">
-  <div><div class="category">THE BLIND TRUTH</div><h2>Investigations / Case Files</h2></div>
-  <div class="section-description">Permanent investigations</div>
+  <div><div class="category">TBT VIRAL</div><h2 id="viral-title">Behind the Clip</h2></div>
+  <div class="section-description" id="viral-date" aria-live="polite">Checking for fresh clips…</div>
  </div>
-
- <div class="investigation">
-  <div class="category">CASE FILE 004 • FEATURED</div>
-  <h2>9/11: Failure, Foreknowledge or Something More?</h2>
-  <div class="case-status">● CONTINUING INVESTIGATION</div><br>
-  <div class="verdict-tag">PUBLIC EVIDENCE REVIEW</div>
-  <p>Al-Qaeda's role is established. Intelligence failures are documented. Claims of intentional U.S. government involvement require evidence beyond speculation.</p>
-  <button class="read-button" onclick="openArticle('nineeleven')">READ CASE FILE 004 →</button>
- </div>
-
- <div class="investigation">
-  <div class="category">CASE FILE 003 • TUPAC • DIDDY</div>
-  <h2>Did Diddy Have a Role in Tupac Shakur's Murder?</h2>
-  <div class="case-status">● EVIDENCE REVIEW</div><br>
-  <div class="verdict-tag">ALLEGATION UNPROVEN</div>
-  <p>Public allegations about Sean Combs are not proof that he ordered, financed or participated in Tupac Shakur's murder.</p>
-  <button class="read-button" onclick="openArticle('diddycase')">READ CASE FILE 003 →</button>
- </div>
-
- <div class="investigation">
-  <div class="category">CASE FILE 002 • NBA</div>
-  <h2>Michael Jordan — A Real Choke Job?</h2>
-  <div class="case-status">● HISTORICAL ANALYSIS</div>
-  <p>Jordan's six championships and undefeated Finals series record are real, but they are not his entire playoff history.</p>
-  <button class="read-button" onclick="openArticle('jordan')">READ CASE FILE 002 →</button>
- </div>
-
- <div class="investigation">
-  <div class="category">CASE FILE 001 • CHARLIE KIRK</div>
-  <h2>Who Killed Charlie Kirk?</h2>
-  <div class="case-status">● CRIMINAL PROCEEDINGS</div>
-  <p>Tyler Robinson faces charges in the shooting. Allegations must be distinguished from a court's eventual findings, and the presumption of innocence applies.</p>
-  <button class="read-button" onclick="openArticle('kirk')">READ CASE FILE 001 →</button>
- </div>
+ <p class="viral-intro">The videos people are talking about — what happened, what is verified, and what is not.</p>
+ <div class="viral-filters" id="viral-filters" role="group" aria-label="Filter viral videos"></div>
+ <div class="story-grid" id="viral-grid" aria-live="polite"><p class="edition-placeholder">Loading viral videos…</p></div>
 </section>
-
 </main>
 
 <footer>
@@ -554,6 +531,7 @@ footer strong{color:#fff}
   Question everything. Follow the evidence.
   <div class="footer-links">
    <a href="marion-goldring.html">FOUNDER & PUBLISHER</a>
+   <a href="case-files.html">CASE FILES ARCHIVE</a>
    <a href="https://buttondown.com/TheBlindTruth" target="_blank" rel="noopener noreferrer">JOIN THE CLUB</a>
    <a href="https://the-blind-truth-shop.fourthwall.com" target="_blank" rel="noopener noreferrer">OFFICIAL TBT SHOP</a>
    <a href="https://www.tiktok.com/@theblindtruthofficial" target="_blank" rel="noopener noreferrer">TIKTOK</a>
@@ -561,7 +539,7 @@ footer strong{color:#fff}
   <small>
    Routine stories rotate after 14 days.
    Developing stories require meaningful new updates to remain active.
-   Permanent Case Files do not expire.
+   Viral videos rotate after 14 days.
    Gossip and rumors are labeled by evidence status.
    Scores and matchups are checked against league reporting.
   </small>
@@ -570,67 +548,6 @@ footer strong{color:#fff}
 
 <!-- WEEKLY ARTICLE WINDOWS: generated safely from edition.json -->
 <div id="edition-dialogs"></div>
-
-<!-- PERMANENT CASE FILES -->
-<dialog id="nineeleven"><div class="article">
-<button class="close" onclick="closeArticle('nineeleven')">×</button>
-<div class="category">CASE FILE 004 • 9/11</div>
-<h2>9/11: Failure, Foreknowledge or Something More?</h2>
-<p class="article-intro">The evidence, the failures and the claims that remain unsupported.</p>
-<div class="article-body">
-<h3>Who Organized the Attacks?</h3>
-<p>The 9/11 Commission identified al-Qaeda, led by Osama bin Laden, as responsible for planning and carrying out the attacks. Khalid Sheikh Mohammed was a central operational planner.</p>
-<h3>What Warnings Existed?</h3>
-<p>U.S. intelligence agencies received significant warnings about al-Qaeda threats before September 11, 2001. Those warnings did not provide the full attack plan, date and targets.</p>
-<h3>What Went Wrong?</h3>
-<p>Investigations documented serious failures in information sharing, watchlisting and coordination. Information about future hijackers Khalid al-Mihdhar and Nawaf al-Hazmi was not effectively shared.</p>
-<h3>Did U.S. Officials Deliberately Allow It?</h3>
-<p>The public evidence establishes major intelligence failures. It does not establish that U.S. officials ordered or intentionally permitted the attacks.</p>
-<h3>What About the Towers?</h3>
-<p>NIST attributed the Twin Towers' collapse to aircraft damage and subsequent fires, and World Trade Center 7's collapse to fire-induced progressive structural failure.</p>
-<h3>The Saudi and Iraq Questions</h3>
-<p>Saudi-linked assistance to future hijackers has been examined, but the public record does not establish that the Saudi government ordered 9/11. The 9/11 Commission found no operational partnership between Saddam Hussein's government and al-Qaeda to carry out the attacks.</p>
-<div class="verdict"><strong>CONCLUSION:</strong> Al-Qaeda responsibility and intelligence failures are well documented. Claims of deliberate U.S. government orchestration or permission remain unestablished by public evidence.</div>
-<a class="source-link" href="https://www.9-11commission.gov/report/911Report.pdf" target="_blank" rel="noopener noreferrer">SOURCE: 9/11 COMMISSION →</a><br>
-<a class="source-link" href="https://www.nist.gov/world-trade-center-wtc-disaster-study" target="_blank" rel="noopener noreferrer">SOURCE: NIST →</a>
-</div></div></dialog>
-
-<dialog id="diddycase"><div class="article">
-<button class="close" onclick="closeArticle('diddycase')">×</button>
-<div class="category">CASE FILE 003 • TUPAC • DIDDY</div>
-<h2>Did Diddy Have a Role in Tupac's Murder?</h2>
-<p class="article-intro">Claims about Sean Combs must be separated from proven criminal findings.</p>
-<div class="article-body">
-<p>Tupac Shakur was killed in a drive-by shooting in Las Vegas in September 1996. Allegations about who ordered or financed the killing have circulated for decades.</p>
-<p>Public statements, interviews and accusations involving Combs do not themselves establish criminal responsibility. A claim made by another person is not equivalent to independently corroborated evidence.</p>
-<div class="verdict"><strong>THE BLIND TRUTH VERDICT: UNPROVEN.</strong> Public evidence does not establish that Sean Combs ordered, financed or participated in Tupac Shakur's murder.</div>
-<a class="source-link" href="https://www.pbs.org/newshour/nation/a-timeline-of-diddys-career-and-legal-troubles" target="_blank" rel="noopener noreferrer">SOURCE: PBS NEWSHOUR →</a>
-</div></div></dialog>
-
-<dialog id="jordan"><div class="article">
-<button class="close" onclick="closeArticle('jordan')">×</button>
-<div class="category">CASE FILE 002 • NBA</div>
-<h2>Michael Jordan — A Real Choke Job?</h2>
-<p class="article-intro">Six championships, six Finals MVP awards and a larger playoff story.</p>
-<div class="article-body">
-<p>Michael Jordan won six NBA championships and six Finals MVP awards. His Chicago Bulls teams won every Finals series they reached during his playing career.</p>
-<p>However, the Bulls were eliminated in earlier playoff rounds before their championship era, and Orlando defeated Chicago in the 1995 postseason following Jordan's return.</p>
-<div class="verdict"><strong>CONCLUSION:</strong> Jordan's 6–0 Finals record is accurate, but it does not describe every postseason series of his career. Calling him a failure based on selected losses or claiming he never lost in the playoffs both ignore context.</div>
-<a class="source-link" href="https://www.basketball-reference.com/players/j/jordami01.html" target="_blank" rel="noopener noreferrer">SOURCE: BASKETBALL-REFERENCE →</a>
-</div></div></dialog>
-
-<dialog id="kirk"><div class="article">
-<button class="close" onclick="closeArticle('kirk')">×</button>
-<div class="category">CASE FILE 001 • CHARLIE KIRK</div>
-<h2>Who Killed Charlie Kirk?</h2>
-<p class="article-intro">A criminal charge is not a conviction.</p>
-<div class="article-body">
-<p>Charlie Kirk was fatally shot at Utah Valley University on September 10, 2025. Tyler Robinson was charged in connection with the killing and has pleaded not guilty.</p>
-<p>Prosecutors have described evidence they believe links Robinson to the shooting. Defense attorneys dispute aspects of the prosecution's case.</p>
-<p>A court's determination that sufficient evidence exists for trial does not establish guilt. The defendant is presumed innocent unless and until guilt is proven under the applicable legal standard.</p>
-<div class="verdict"><strong>LEGAL STATUS:</strong> Criminal proceedings are ongoing as described in the cited September reporting. Check the current court docket before publishing any new hearing or trial outcome.</div>
-<a class="source-link" href="https://www.reuters.com/legal/government/utah-judge-decide-if-accused-killer-charlie-kirk-will-stand-trial-face-death-2026-09-01/" target="_blank" rel="noopener noreferrer">SOURCE: REUTERS →</a>
-</div></div></dialog>
 
 <script>
 /* ARTICLE POPUPS */
@@ -676,7 +593,8 @@ if(visitorCount){
 }
 </script>
 
-<noscript><p class="container">Enable JavaScript to read the weekly edition. Permanent investigations and site links remain available.</p></noscript>
+<noscript><p class="container">Enable JavaScript to read the weekly edition and viral videos. The Case Files archive remains available.</p></noscript>
 <script src="newsroom.js?v=1" defer></script>
+<script src="viral.js?v=1" defer></script>
 </body>
 </html>

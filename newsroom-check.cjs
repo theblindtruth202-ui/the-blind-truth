@@ -58,10 +58,13 @@ const bad=structuredClone(E);bad.articles[0].sources[0].url="javascript:alert(1)
 const duplicate=structuredClone(E);duplicate.articles.push(duplicate.articles[0]);assert(N.validateEdition(duplicate).length);
 const wrongScore=structuredClone(E);wrongScore.articles.find(a=>a.score).score.awayPoints=-1;assert(N.validateEdition(wrongScore).length);
 const shell=fs.readFileSync(path.join(__dirname,"index.html"),"utf8");
-for(const id of ["nineeleven","diddycase","jordan","kirk","edition-date","edition-lead","edition-feature","edition-dialogs",...N.SECTIONS]){
+for(const id of ["edition-date","edition-lead","edition-feature","edition-dialogs",...N.SECTIONS]){
   assert.equal((shell.match(new RegExp('id="'+id+'"','g'))||[]).length,1,id);
 }
 assert(shell.includes('src="newsroom.js?v=1"'));
+assert(shell.includes('id="viral"'));assert(shell.includes('href="case-files.html"'));
+const archive=fs.readFileSync(path.join(__dirname,"case-files.html"),"utf8");
+for(const id of ["nineeleven","diddycase","jordan","kirk"])assert(archive.includes('id="'+id+'"'));
 assert(!shell.includes('data-ongoing="true"'));
 assert(!shell.includes('20261022-weekly'));
 async function run(){

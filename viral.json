@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-21",
+  "clips": [
+    {
+      "id": "goat-motorcycle-ai",
+      "date": "2026-12-21",
+      "published": "2026-12-20",
+      "category": "Real or Fake?",
+      "title": "That goat motorcycle crash clip is likely AI",
+      "status": "MISLEADING",
+      "summary": "A clip of motorcyclists apparently colliding with a goat spread on X. Lead Stories found signs of synthetic footage rather than a documented real accident.",
+      "verdict": "Lead Stories identified impossible changes to the motorcycle and animal; a similar upload carried an AI disclosure. The original clip was assessed as likely AI-generated, not proof of an actual crash.",
+      "attention": "Circulated online and prompted a dedicated December 21 fact check.",
+      "video": {
+        "name": "Lead Stories — clip evidence and analysis",
+        "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-motorcyclists-laughing-after-a-collision-with-goat.html"
+      },
+      "sources": [
+        {
+          "name": "Lead Stories",
+          "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-motorcyclists-laughing-after-a-collision-with-goat.html"
+        }
+      ]
+    },
+    {
+      "id": "lions-vikings-week15",
+      "date": "2026-12-20",
+      "published": "2026-12-20",
+      "category": "Sports",
+      "title": "Lions edge Vikings in a prime-time thriller",
+      "status": "VERIFIED",
+      "summary": "Detroit Lions 27, Minnesota Vikings 24 (FINAL). Jahmyr Gibbs ran for 133 yards and two touchdowns; a late Andre Cisco interception sealed the game.",
+      "verdict": "The final score and player highlights are confirmed by the Lions and the NFL.",
+      "attention": "The official NFL game highlights showed more than 158,000 views in the search snapshot.",
+      "video": {
+        "name": "NFL on YouTube",
+        "url": "https://www.youtube.com/watch?v=y_EQCXt68iE",
+        "youtubeId": "y_EQCXt68iE"
+      },
+      "sources": [
+        {
+          "name": "Detroit Lions game recap",
+          "url": "https://www.detroitlions.com/news/recap-lions-at-vikings-goff-gibbs-reed"
+        },
+        {
+          "name": "NFL highlights",
+          "url": "https://www.nfl.com/videos/lions-vs-vikings-highlights-week-15"
+        }
+      ]
+    },
+    {
+      "id": "ray-j-baddies-carols",
+      "date": "2026-12-19",
+      "published": "2026-12-19",
+      "category": "Celebrity Drama",
+      "title": "Ray J and the Baddies cast put a twist on Christmas carols",
+      "status": "REPORTED",
+      "summary": "TMZ reported on footage showing Ray J dressed as Santa and performing a cheeky holiday singalong alongside Natalie Nunn and other cast members in Hollywood.",
+      "verdict": "The footage was reported by TMZ. It does not independently establish unrelated relationship rumors, and no view count was verified.",
+      "attention": "Recent celebrity clip covered by TMZ and syndicated by AOL; included as a noteworthy culture moment, not a measured viral ranking.",
+      "video": {
+        "name": "TMZ report via AOL",
+        "url": "https://www.aol.com/articles/ray-j-dresses-santa-christmas-204907000.html"
+      },
+      "sources": [
+        {
+          "name": "TMZ via AOL",
+          "url": "https://www.aol.com/articles/ray-j-dresses-santa-christmas-204907000.html"
+        }
+      ]
+    },
+    {
+      "id": "amazon-driver-holiday-dance",
+      "date": "2026-12-19",
+      "published": "2026-12-16",
+      "category": "Caught on Camera",
+      "title": "Delivery driver’s holiday dance spreads joy online",
+      "status": "REPORTED",
+      "summary": "A Nevada family's doorbell footage captured a delivery worker celebrating a basket of snacks. The family later said it was able to thank the driver personally.",
+      "verdict": "KTNV interviewed the person who shared the footage. The family estimated almost 4.5 million views; the driver's identity is intentionally private.",
+      "attention": "Nearly 4.5 million views, according to the family interviewed by KTNV.",
+      "video": {
+        "name": "KTNV — original video reporting",
+        "url": "https://www.ktnv.com/news/henderson-familys-christmas-wish-find-amazon-driver-whose-joyful-reaction-has-gone-viral"
+      },
+      "sources": [
+        {
+          "name": "KTNV follow-up",
+          "url": "https://www.ktnv.com/news/henderson-familys-christmas-wish-comes-true-after-amazon-drivers-heartwarming-reaction-goes-viral"
+        },
+        {
+          "name": "Economic Times",
+          "url": "https://economictimes.indiatimes.com/world/us/a-basket-of-snacks-a-doorbell-camera-and-one-joyful-dance-the-amazon-driver-video-that-has-millions-smiling-this-christmas/articleshow/136884243.cms"
+        }
+      ]
+    }
+  ]
+}

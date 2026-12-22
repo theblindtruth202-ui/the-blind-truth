@@ -131,7 +131,7 @@
     if(dayNumber(e.editionDate)>dayNumber(date))throw Error("Edition date is in the future");
     const {active,lead,feature}=chooseActive(e,date);
     const byId=id=>doc.getElementById(id);
-    byId("edition-date").textContent="UPDATED "+displayDate(e.editionDate,true)+" • WEEKLY REFRESH";
+    byId("edition-date").textContent="UPDATED "+displayDate(e.editionDate,true)+" • NEWSROOM REFRESH";
     byId("edition-dialogs").replaceChildren(...active.map(a=>articleDialog(doc,a)));
     const leadEl=byId("edition-lead"), featureEl=byId("edition-feature");
     leadEl.replaceChildren(...(lead?cardContent(doc,lead,"lead"):[create(doc,"h1","","THE BLIND TRUTH"),create(doc,"p","","This edition has rotated out. Check back for the next update.")]));
@@ -153,7 +153,7 @@
   }
   function showError(doc) {
     doc.getElementById("edition-date").textContent="WEEKLY EDITION • TEMPORARILY UNAVAILABLE";
-    doc.getElementById("edition-lead").replaceChildren(create(doc,"h1","","THE BLIND TRUTH"),create(doc,"p","","The weekly news edition could not load. Refresh to try again. Permanent Case Files remain available."));
+    doc.getElementById("edition-lead").replaceChildren(create(doc,"h1","","THE BLIND TRUTH"),create(doc,"p","","The weekly news edition could not load. Refresh to try again. Viral videos and the Case Files archive are independent."));
     doc.getElementById("edition-feature").hidden=true;
     for(const s of SECTIONS)doc.getElementById(s).querySelector(".story-grid").replaceChildren(create(doc,"p","edition-placeholder","Stories temporarily unavailable."));
   }
