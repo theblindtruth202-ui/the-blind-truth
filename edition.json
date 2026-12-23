@@ -2,8 +2,37 @@
   "schemaVersion": 1,
   "editionDate": "2026-12-22",
   "lead": "nike-durant-lifetime-deal",
-  "feature": "epstein-veto",
+  "feature": "clint-eastwood-death",
   "articles": [
+    {
+      "id": "clint-eastwood-death",
+      "date": "2026-12-22",
+      "sections": [
+        "breaking",
+        "entertainment",
+        "trending"
+      ],
+      "category": "BREAKING • ENTERTAINMENT",
+      "title": "Hollywood Legend Clint Eastwood Dies at 96",
+      "status": "VERIFIED",
+      "summary": "The actor and Oscar-winning filmmaker died in Carmel, California, his family spokesperson announced Tuesday evening.",
+      "body": [
+        "Eastwood became a television star on Rawhide before achieving international fame in Westerns and the Dirty Harry films. His career later expanded into directing and producing.",
+        "He won directing and producing Oscars for Unforgiven and Million Dollar Baby. His final directorial feature was Juror No. 2 in 2024.",
+        "The Associated Press and Reuters reported the family announcement on December 22, Eastern time. Reuters reported that the death was from natural causes."
+      ],
+      "verdict": "The death and age were confirmed by the family spokesperson and independently reported by AP and Reuters.",
+      "sources": [
+        {
+          "name": "Associated Press via Netscape",
+          "url": "https://connect.netscape.com/news/world/story/0001/20261223/71c7109f48464406a64c1347ecdfbb63"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/clint-eastwood-famed-tough-guy-actor-oscar-winning-director-dies-96-2026-12-23/"
+        }
+      ]
+    },
     {
       "id": "nike-durant-lifetime-deal",
       "date": "2026-12-22",
