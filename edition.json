@@ -1,9 +1,77 @@
 {
   "schemaVersion": 1,
   "editionDate": "2026-12-23",
-  "lead": "nike-durant-lifetime-deal",
-  "feature": "clint-eastwood-death",
+  "lead": "somali-refugee-deportation-lawsuit",
+  "feature": "nba-las-vegas-expansion",
   "articles": [
+    {
+      "id": "somali-refugee-deportation-lawsuit",
+      "date": "2026-12-23",
+      "sections": [
+        "breaking"
+      ],
+      "category": "BREAKING • U.S.",
+      "title": "Federal Judge Temporarily Blocks Somali Refugee Deportation Policy",
+      "status": "VERIFIED",
+      "summary": "A federal court paused implementation of the deportation directive affecting more than 4,400 Somali refugees until January 8, 2027, unless the court orders otherwise.",
+      "body": [
+        "Judge Myong Joun of the federal district court in Massachusetts issued a temporary administrative stay on December 23 while reviewing a legal challenge.",
+        "African Communities Together, the International Institute of New England and Church World Service brought the case a day earlier. The administration had announced a February 15 voluntary departure deadline for affected refugees without permanent residency.",
+        "The administration has cited foreign-policy and screening concerns; the plaintiffs contend that the directive violates statutory and constitutional protections. The temporary order maintains the existing situation while the case proceeds."
+      ],
+      "verdict": "Reuters and the plaintiffs' counsel confirm the temporary stay. The order is not a final ruling on the merits of the lawsuit.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/us-judge-temporarily-blocks-trump-effort-deport-somali-refugees-2026-12-23/"
+        },
+        {
+          "name": "Democracy Forward (plaintiffs' counsel)",
+          "url": "https://democracyforward.org/news/press-releases/federal-court-blocks-trump-vance-administrations-directive-targeting-somali-refugees-for-mass-deportation/"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/2df3232a2da86bcb67853ff020ecdc5f"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/us-homeland-security-gives-somali-refugees-two-months-leave-2026-12-22/"
+        },
+        {
+          "name": "Democracy Forward (plaintiffs' counsel)",
+          "url": "https://democracyforward.org/news/press-releases/refugee-and-immigrant-rights-organizations-sue-trump-vance-administration-over-unlawful-directive-targeting-somali-refugees-for-mass-deportation/"
+        }
+      ]
+    },
+    {
+      "id": "nba-las-vegas-expansion",
+      "date": "2026-12-22",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "sportsType": "news",
+      "category": "BREAKING • SPORTS BUSINESS",
+      "title": "NBA Approves Las Vegas as Its 31st Franchise",
+      "status": "VERIFIED",
+      "summary": "The league has approved a new Las Vegas team, with its inaugural season scheduled for 2029–30.",
+      "body": [
+        "The NBA announced that league governors approved the expansion unanimously on December 22. Nancy and Bill Laurie lead the ownership group, which plans to construct a new basketball arena in Las Vegas.",
+        "The Associated Press reported that the accepted $13 billion proposal includes a $10.5 billion expansion payment and $2.5 billion for arena construction.",
+        "This marks the league’s first expansion since Charlotte returned to the NBA in 2004. Las Vegas has long hosted the NBA Summer League and now has a franchise of its own."
+      ],
+      "verdict": "The NBA's official announcement confirms the ownership group, expansion approval and intended first season. The funding figures are attributed to Associated Press reporting.",
+      "sources": [
+        {
+          "name": "NBA official release",
+          "url": "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie?lid=7jkzmihz4kbd"
+        },
+        {
+          "name": "Associated Press via NBA.com",
+          "url": "https://www.nba.com/news/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season?lid=xaqr01c49jx1"
+        }
+      ]
+    },
     {
       "id": "ukraine-christmas-truce-strikes",
       "date": "2026-12-23",
@@ -28,37 +96,6 @@
         {
           "name": "Reuters",
           "url": "https://www.reuters.com/world/europe/kremlin-says-russia-will-stick-holiday-ceasefire-2026-12-23/"
-        }
-      ]
-    },
-    {
-      "id": "somali-refugee-deportation-lawsuit",
-      "date": "2026-12-22",
-      "sections": [
-        "breaking"
-      ],
-      "category": "BREAKING • U.S.",
-      "title": "Refugee Groups Sue Over Somali Deportation Directive",
-      "status": "DEVELOPING",
-      "summary": "Three advocacy and resettlement groups filed a federal lawsuit challenging a policy that could affect more than 4,400 Somali refugees who have not become permanent U.S. residents.",
-      "body": [
-        "The lawsuit was filed December 22 in the federal district court in Massachusetts by African Communities Together, the International Institute of New England and Church World Service.",
-        "Homeland Security Secretary Markwayne Mullin announced February 15, 2027, as the deadline for voluntary departure before threatened deportation. Reuters reported that the directive follows a State Department determination concerning Somali refugees without green cards.",
-        "The administration cites foreign policy and screening concerns. The plaintiffs argue that the directive exceeds statutory authority and violates constitutional protections. They seek an order preventing its implementation."
-      ],
-      "verdict": "The lawsuit and announced departure deadline are corroborated by AP, Reuters and the plaintiffs' legal representatives. The plaintiffs' legal allegations have not been established by a court ruling in the reporting reviewed.",
-      "sources": [
-        {
-          "name": "Associated Press",
-          "url": "https://apnews.com/article/2df3232a2da86bcb67853ff020ecdc5f"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/legal/government/us-homeland-security-gives-somali-refugees-two-months-leave-2026-12-22/"
-        },
-        {
-          "name": "Democracy Forward (plaintiffs' counsel)",
-          "url": "https://democracyforward.org/news/press-releases/refugee-and-immigrant-rights-organizations-sue-trump-vance-administration-over-unlawful-directive-targeting-somali-refugees-for-mass-deportation/"
         }
       ]
     },
