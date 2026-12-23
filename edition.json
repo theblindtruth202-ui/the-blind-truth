@@ -1,9 +1,67 @@
 {
   "schemaVersion": 1,
-  "editionDate": "2026-12-22",
+  "editionDate": "2026-12-23",
   "lead": "nike-durant-lifetime-deal",
   "feature": "clint-eastwood-death",
   "articles": [
+    {
+      "id": "ukraine-christmas-truce-strikes",
+      "date": "2026-12-23",
+      "sections": [
+        "breaking"
+      ],
+      "category": "BREAKING • WORLD",
+      "title": "Russian Strikes Hit Ukraine Ahead of Christmas Truce",
+      "status": "DEVELOPING",
+      "summary": "Ukrainian authorities reported civilian deaths and damage to essential infrastructure on Wednesday as a U.S.-backed holiday ceasefire approached.",
+      "body": [
+        "Associated Press and Reuters reported damage to residential buildings and disruption to electricity in Ukraine. Ukrainian officials said civilians were killed and injured; reported totals have varied as information has been updated.",
+        "Russia's defense ministry confirmed strikes and described the targets as facilities supporting Ukraine's military. Ukrainian officials reported damage to civilian infrastructure, including energy and heating services.",
+        "The Kremlin said it remained committed to the planned temporary ceasefire provided Ukraine also observed it. Whether the pause will hold remains uncertain."
+      ],
+      "verdict": "Independent reporting confirms the strikes and reported civilian harm. The ceasefire has not yet been verified as taking effect, and casualty reports remain developing.",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/16ed459d78e231239a6012df8f8ef2d6"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/kremlin-says-russia-will-stick-holiday-ceasefire-2026-12-23/"
+        }
+      ]
+    },
+    {
+      "id": "somali-refugee-deportation-lawsuit",
+      "date": "2026-12-22",
+      "sections": [
+        "breaking"
+      ],
+      "category": "BREAKING • U.S.",
+      "title": "Refugee Groups Sue Over Somali Deportation Directive",
+      "status": "DEVELOPING",
+      "summary": "Three advocacy and resettlement groups filed a federal lawsuit challenging a policy that could affect more than 4,400 Somali refugees who have not become permanent U.S. residents.",
+      "body": [
+        "The lawsuit was filed December 22 in the federal district court in Massachusetts by African Communities Together, the International Institute of New England and Church World Service.",
+        "Homeland Security Secretary Markwayne Mullin announced February 15, 2027, as the deadline for voluntary departure before threatened deportation. Reuters reported that the directive follows a State Department determination concerning Somali refugees without green cards.",
+        "The administration cites foreign policy and screening concerns. The plaintiffs argue that the directive exceeds statutory authority and violates constitutional protections. They seek an order preventing its implementation."
+      ],
+      "verdict": "The lawsuit and announced departure deadline are corroborated by AP, Reuters and the plaintiffs' legal representatives. The plaintiffs' legal allegations have not been established by a court ruling in the reporting reviewed.",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/2df3232a2da86bcb67853ff020ecdc5f"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/us-homeland-security-gives-somali-refugees-two-months-leave-2026-12-22/"
+        },
+        {
+          "name": "Democracy Forward (plaintiffs' counsel)",
+          "url": "https://democracyforward.org/news/press-releases/refugee-and-immigrant-rights-organizations-sue-trump-vance-administration-over-unlawful-directive-targeting-somali-refugees-for-mass-deportation/"
+        }
+      ]
+    },
     {
       "id": "clint-eastwood-death",
       "date": "2026-12-22",
