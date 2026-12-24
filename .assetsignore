@@ -1,0 +1,26 @@
+# Only publish root-level website pages and public assets to Cloudflare.
+# Unpublished folders, tooling, documentation, dependencies and configuration
+# remain outside the new website. Explicitly include only the public feeds.
+/*
+!/*.html
+!/newsroom.js
+!/viral.js
+!/edition.json
+!/viral.json
+!/robots.txt
+!/sitemap.xml
+!/*.css
+!/*.png
+!/*.jpg
+!/*.jpeg
+!/*.webp
+!/*.gif
+!/*.svg
+!/*.ico
+!/*.avif
+!/*.mp4
+!/*.webm
+!/*.woff
+!/*.woff2
+!/*.ttf
+/test-publish.html
