@@ -1,34 +1,7 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "clips": [
-    {
-      "id": "fifty-cent-pardon-tmz",
-      "date": "2026-12-23",
-      "published": "2026-12-23",
-      "category": "Street & Culture",
-      "title": "50 Cent receives a pardon from New York's governor",
-      "status": "VERIFIED",
-      "summary": "TMZ discusses Governor Kathy Hochul's pardon of Curtis Jackson for convictions dating to his youth. Jackson said the old cases had affected his international travel and business.",
-      "verdict": "Associated Press independently confirmed the pardon announced December 22. The clip is TMZ commentary about that verified action, not evidence of a separate private arrangement.",
-      "attention": "TMZ's December 23 upload had 2,247 views and 130 likes in the retrieved listing; a major hip-hop and public-policy crossover.",
-      "video": {
-        "name": "TMZ",
-        "id": "tvYelay0q6Q",
-        "provider": "youtube",
-        "url": "https://www.youtube.com/watch?v=tvYelay0q6Q"
-      },
-      "sources": [
-        {
-          "name": "TMZ official upload",
-          "url": "https://www.youtube.com/watch?v=tvYelay0q6Q"
-        },
-        {
-          "name": "Associated Press",
-          "url": "https://apnews.com/article/02c93aa165fcd9dcb24ea91b5abef31e"
-        }
-      ]
-    },
     {
       "id": "miami-deputy-arrest-review",
       "date": "2026-12-23",
