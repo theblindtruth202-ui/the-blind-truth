@@ -203,6 +203,8 @@ display:flex;
 gap:20px;
 font-size:13px;
 font-weight:800;
+flex-wrap:wrap;
+justify-content:flex-end;
 }
 
 nav a{
@@ -520,6 +522,28 @@ text-decoration:underline;
 }
 
 
+.accomplishments-intro{
+color:#c9c9c9;
+font-size:17px;
+max-width:900px;
+margin:0 0 28px;
+}
+
+.accomplishments .work-card a + a{
+display:block;
+margin-top:12px;
+}
+
+section[id]{
+scroll-margin-top:115px;
+}
+
+a:focus-visible{
+outline:3px solid var(--green);
+outline-offset:4px;
+border-radius:3px;
+}
+
 /* =========================
    QUOTE
 ========================= */
@@ -573,12 +597,29 @@ color:var(--green);
 
 @media(max-width:800px){
 
+header{
+position:static;
+}
+
 .header-inner{
 padding:12px 15px;
+flex-wrap:wrap;
+gap:10px;
 }
 
 nav{
-display:none;
+display:flex;
+width:100%;
+justify-content:flex-start;
+gap:6px 13px;
+}
+
+nav a{
+padding:7px 0;
+}
+
+section[id]{
+scroll-margin-top:12px;
 }
 
 .brand img{
@@ -698,16 +739,20 @@ INDEPENDENT DIGITAL PUBLICATION
 HOME
 </a>
 
-<a href="index.html#latest">
+<a href="index.html#breaking">
 LATEST
 </a>
 
-<a href="index.html#investigations">
+<a href="case-files.html#investigations">
 CASE FILES
 </a>
 
 <a href="#about">
 ABOUT MARION
+</a>
+
+<a href="#accomplishments">
+ACCOMPLISHMENTS
 </a>
 
 </nav>
@@ -843,11 +888,7 @@ actually be supported by available evidence.
 </p>
 
 <p>
-Goldring's professional development has been shaped
-substantially by hands-on experience, independent
-learning, entrepreneurship, writing, digital
-publishing and the development of real-world
-projects.
+Goldring is based in the Washington, D.C. area. His professional development has been shaped by hands-on experience, independent learning, entrepreneurship, writing, digital publishing and the development of real-world projects. His current work brings together independent journalism, digital media production and creative technology.
 </p>
 
 </div>
@@ -1045,7 +1086,81 @@ Sports
 Gossip & Rumors
 </span>
 
+<span class="category">
+Viral Videos
+</span>
+
 </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     ACCOMPLISHMENTS AND CURRENT PROJECTS
+========================= -->
+
+<section class="work accomplishments" id="accomplishments" aria-labelledby="accomplishments-title">
+
+<div class="section-inner">
+
+<div class="section-label">
+Recent Accomplishments &amp; Projects
+</div>
+
+<h2 id="accomplishments-title">
+Building The Blind Truth &amp; Beyond
+</h2>
+
+<p class="accomplishments-intro">
+Goldring continues to expand The Blind Truth as an independent digital newsroom while developing new creative projects and exploring responsible media partnerships, sponsorships and ways to strengthen the publication's business operations.
+</p>
+
+<div class="work-grid">
+
+<article class="work-card">
+<div class="tag">LAUNCHED • DIGITAL PUBLISHING</div>
+<h3>Built an Independent Digital Newsroom</h3>
+<p>Founded and expanded The Blind Truth into a multi-category publication with a structured weekly newsroom, breaking-news updates, a dedicated Gossip &amp; Rumors desk and a permanent Case Files archive. The newsroom uses clear evidence labels and a rolling schedule for routine coverage.</p>
+<a href="index.html">Explore the newsroom →</a>
+</article>
+
+<article class="work-card">
+<div class="tag">LAUNCHED • VIDEO JOURNALISM</div>
+<h3>TBT Viral: Behind the Clip</h3>
+<p>Developed a video-focused section that brings publicly available embedded clips together with context and evidence labels, covering hip-hop, celebrity drama, sports, street culture and viral claims.</p>
+<a href="index.html#viral">Explore TBT Viral →</a>
+</article>
+
+<article class="work-card">
+<div class="tag">LAUNCHED • SOCIAL MEDIA</div>
+<h3>Expanded Into Short-Form News Videos</h3>
+<p>Launched The Blind Truth's short-form news video initiative on TikTok, extending the publication's reporting and commentary beyond its website and into social media.</p>
+<a href="https://www.tiktok.com/@theblindtruthofficial" target="_blank" rel="noopener noreferrer">Official TBT TikTok →</a>
+</article>
+
+<article class="work-card">
+<div class="tag">LAUNCHED • AUDIENCE DEVELOPMENT</div>
+<h3>Built New Reader Channels</h3>
+<p>Established an online newsletter signup and an official TBT merchandise storefront, creating new ways for readers to connect with and support the publication.</p>
+<a href="https://buttondown.com/TheBlindTruth" target="_blank" rel="noopener noreferrer">Join the newsletter →</a>
+<a href="https://the-blind-truth-shop.fourthwall.com" target="_blank" rel="noopener noreferrer">Visit the TBT shop →</a>
+</article>
+
+<article class="work-card">
+<div class="tag">IN DEVELOPMENT • CREATIVE WRITING</div>
+<h3>Long-Form Fiction &amp; Storytelling</h3>
+<p>Developing a multi-chapter original fiction manuscript rooted in Washington, D.C. culture, with a focus on realistic dialogue, character development and serialized storytelling.</p>
+</article>
+
+<article class="work-card">
+<div class="tag">IN DEVELOPMENT • GAME DESIGN</div>
+<h3>Original Strategy Game Development</h3>
+<p>Developing an original turn-based strategy game concept organized around five interconnected systems: civilization, government, war, alliances and economy. Current work focuses on designing the gameplay systems, rules and interactive experience.</p>
+</article>
 
 </div>
 
@@ -1090,8 +1205,8 @@ prosecution theory and unanswered questions
 surrounding the killing of Charlie Kirk.
 </p>
 
-<a href="index.html#investigations">
-VIEW CASE FILE →
+<a href="case-files.html#case-file-001" aria-label="Read Case File 001: Who Killed Charlie Kirk?">
+READ CASE FILE 001 →
 </a>
 
 </div>
@@ -1113,8 +1228,8 @@ playoff record and the mythology surrounding an
 undefeated NBA Finals record.
 </p>
 
-<a href="index.html#investigations">
-VIEW CASE FILE →
+<a href="case-files.html#case-file-002" aria-label="Read Case File 002: Michael Jordan — A Real Choke Job?">
+READ CASE FILE 002 →
 </a>
 
 </div>
@@ -1136,8 +1251,8 @@ Keffe D's statements, gang politics, law
 enforcement evidence and decades of speculation.
 </p>
 
-<a href="index.html#investigations">
-VIEW CASE FILE →
+<a href="case-files.html#case-file-003" aria-label="Read Case File 003: Did Diddy Have a Role in Tupac Shakur's Murder?">
+READ CASE FILE 003 →
 </a>
 
 </div>
@@ -1159,8 +1274,8 @@ claims, unanswered questions and theories
 surrounding the September 11 attacks.
 </p>
 
-<a href="index.html#investigations">
-VIEW CASE FILE →
+<a href="case-files.html#case-file-004" aria-label="Read Case File 004: What Do We Really Know About 9/11?">
+READ CASE FILE 004 →
 </a>
 
 </div>
