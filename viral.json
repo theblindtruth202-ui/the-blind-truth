@@ -1,7 +1,150 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "clips": [
+    {
+      "id": "fifty-cent-pardon-tmz",
+      "date": "2026-12-23",
+      "published": "2026-12-23",
+      "category": "Street & Culture",
+      "title": "50 Cent receives a pardon from New York's governor",
+      "status": "VERIFIED",
+      "summary": "TMZ discusses Governor Kathy Hochul's pardon of Curtis Jackson for convictions dating to his youth. Jackson said the old cases had affected his international travel and business.",
+      "verdict": "Associated Press independently confirmed the pardon announced December 22. The clip is TMZ commentary about that verified action, not evidence of a separate private arrangement.",
+      "attention": "TMZ's December 23 upload had 2,247 views and 130 likes in the retrieved listing; a major hip-hop and public-policy crossover.",
+      "video": {
+        "name": "TMZ",
+        "id": "tvYelay0q6Q",
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=tvYelay0q6Q"
+      },
+      "sources": [
+        {
+          "name": "TMZ official upload",
+          "url": "https://www.youtube.com/watch?v=tvYelay0q6Q"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/02c93aa165fcd9dcb24ea91b5abef31e"
+        }
+      ]
+    },
+    {
+      "id": "miami-deputy-arrest-review",
+      "date": "2026-12-23",
+      "published": "2026-12-21",
+      "category": "Caught on Camera",
+      "title": "Viral stadium arrest footage prompts Miami-Dade deputy review",
+      "status": "DEVELOPING",
+      "summary": "NBC 6 reports that footage of an encounter between a deputy and a spectator holding a child at a football game prompted an official review. The deputy was placed on leave.",
+      "verdict": "NBC 6 and ABC News corroborate the review and leave. The footage does not independently establish every event preceding the encounter; the sheriff's office and spectator's accounts must be evaluated separately. No finding of misconduct is established here.",
+      "attention": "NBC 6's channel listing showed roughly 85,000 views when retrieved.",
+      "video": {
+        "name": "NBC 6 South Florida",
+        "id": "JfHa5zPlhV8",
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=JfHa5zPlhV8"
+      },
+      "sources": [
+        {
+          "name": "NBC 6 South Florida official upload",
+          "url": "https://www.youtube.com/watch?v=JfHa5zPlhV8"
+        },
+        {
+          "name": "NBC 6 follow-up",
+          "url": "https://www.nbcmiami.com/news/local/viral-video-shows-deputy-pulling-womans-hair-as-she-holds-baby-during-arrest-at-um-game/3903104/"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/amp/US/florida-deputy-leave-after-video-shows-pulling-hair/story?id=139124132"
+        }
+      ]
+    },
+    {
+      "id": "san-diego-king-tides",
+      "date": "2026-12-23",
+      "published": "2026-12-22",
+      "category": "Caught on Camera",
+      "title": "Helicopter video captures powerful king tides hitting San Diego's coast",
+      "status": "VERIFIED",
+      "summary": "CBS 8's aerial footage shows unusually high surf reaching coastal businesses ahead of Christmas. Forecasters warned of coastal flooding associated with high tides and elevated surf.",
+      "verdict": "The station's authorized footage and National Weather Service forecast support the context. The video depicts local coastal conditions, not evidence of a tsunami.",
+      "attention": "The original video listing showed over 34,000 views; independent video analytics reported unusually rapid viewing growth.",
+      "video": {
+        "name": "CBS 8 San Diego",
+        "id": "OtJYqweRnuQ",
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=OtJYqweRnuQ"
+      },
+      "sources": [
+        {
+          "name": "CBS 8 San Diego official upload",
+          "url": "https://www.youtube.com/watch?v=OtJYqweRnuQ"
+        },
+        {
+          "name": "National Weather Service San Diego",
+          "url": "https://weathergov-staging.app.cloud.gov/tools/afd/sgx/0dcb3853-0d58-4159-a03b-3bffdca3d7d3/"
+        },
+        {
+          "name": "Trari video analytics",
+          "url": "https://trari.com/en/story/cbs8sandiego-79676/"
+        }
+      ]
+    },
+    {
+      "id": "nba-las-vegas-expansion-video",
+      "date": "2026-12-23",
+      "published": "2026-12-22",
+      "category": "Sports",
+      "title": "Las Vegas officially gets an NBA franchise",
+      "status": "VERIFIED",
+      "summary": "News 3 Las Vegas reports on the league's approval of a new team in the city. The franchise is scheduled to begin competition in the 2029–30 season.",
+      "verdict": "The NBA's official announcement confirms the vote, ownership group and planned first season. This is sports-business news, not a game highlight.",
+      "attention": "A notable league expansion announcement; the local news upload showed 247 views when indexed, not a claim of viral reach.",
+      "video": {
+        "name": "News 3 Las Vegas",
+        "id": "TS36lAZ0BeY",
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=TS36lAZ0BeY"
+      },
+      "sources": [
+        {
+          "name": "News 3 Las Vegas official upload",
+          "url": "https://www.youtube.com/watch?v=TS36lAZ0BeY"
+        },
+        {
+          "name": "NBA official release",
+          "url": "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie?lid=7jkzmihz4kbd"
+        }
+      ]
+    },
+    {
+      "id": "akademiks-empire-create-lucki",
+      "date": "2026-12-23",
+      "published": "2026-12-20",
+      "category": "Street & Culture",
+      "title": "DJ Akademiks examines EMPIRE's dispute with Create Music Group",
+      "status": "DEVELOPING",
+      "summary": "Akademiks discusses the music-distribution companies' legal dispute involving recordings by Lucki. The case highlights questions of ownership and streaming rights.",
+      "verdict": "Music Business Worldwide reported EMPIRE's copyright lawsuit. EMPIRE's claims about distribution rights and infringement are allegations in litigation, not findings of a court. Akademiks's analysis is commentary.",
+      "attention": "The King Akademiks upload showed 15,255 views in the retrieved listing.",
+      "video": {
+        "name": "King Akademiks",
+        "id": "2bD1gUUOz7I",
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=2bD1gUUOz7I"
+      },
+      "sources": [
+        {
+          "name": "King Akademiks official upload",
+          "url": "https://www.youtube.com/watch?v=2bD1gUUOz7I"
+        },
+        {
+          "name": "Music Business Worldwide",
+          "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/"
+        }
+      ]
+    },
     {
       "id": "akademiks-charlamagne-flakko",
       "date": "2026-12-22",
