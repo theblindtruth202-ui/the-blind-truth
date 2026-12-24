@@ -227,6 +227,9 @@ nav .gossip-nav{color:var(--pink)}
  background:linear-gradient(110deg,rgba(99,255,54,.1),#101010 60%,rgba(255,52,52,.07));
  margin-bottom:25px;
 }
+.investigation[id],#investigations{
+ scroll-margin-top:100px;
+}
 .investigation h2{
  font-family:Impact,"Arial Black",sans-serif;
  font-size:clamp(34px,5vw,58px);line-height:1.05;text-transform:uppercase;
@@ -358,7 +361,7 @@ footer strong{color:#fff}
  </div>
 
  <p class="edition-placeholder">Archived material. Later developments may not be reflected here.</p>
- <div class="investigation">
+ <div class="investigation" id="case-file-004">
   <div class="category">CASE FILE 004 • FEATURED</div>
   <h2>9/11: Failure, Foreknowledge or Something More?</h2>
   <div class="case-status">● CONTINUING INVESTIGATION</div><br>
@@ -367,7 +370,7 @@ footer strong{color:#fff}
   <button class="read-button" onclick="openArticle('nineeleven')">READ CASE FILE 004 →</button>
  </div>
 
- <div class="investigation">
+ <div class="investigation" id="case-file-003">
   <div class="category">CASE FILE 003 • TUPAC • DIDDY</div>
   <h2>Did Diddy Have a Role in Tupac Shakur's Murder?</h2>
   <div class="case-status">● EVIDENCE REVIEW</div><br>
@@ -376,7 +379,7 @@ footer strong{color:#fff}
   <button class="read-button" onclick="openArticle('diddycase')">READ CASE FILE 003 →</button>
  </div>
 
- <div class="investigation">
+ <div class="investigation" id="case-file-002">
   <div class="category">CASE FILE 002 • NBA</div>
   <h2>Michael Jordan — A Real Choke Job?</h2>
   <div class="case-status">● HISTORICAL ANALYSIS</div>
@@ -384,7 +387,7 @@ footer strong{color:#fff}
   <button class="read-button" onclick="openArticle('jordan')">READ CASE FILE 002 →</button>
  </div>
 
- <div class="investigation">
+ <div class="investigation" id="case-file-001">
   <div class="category">CASE FILE 001 • CHARLIE KIRK</div>
   <h2>Who Killed Charlie Kirk?</h2>
   <div class="case-status">● CRIMINAL PROCEEDINGS</div>
@@ -416,10 +419,10 @@ footer strong{color:#fff}
 </footer>
 
 <!-- PERMANENT CASE FILES -->
-<dialog id="nineeleven"><div class="article">
-<button class="close" onclick="closeArticle('nineeleven')">×</button>
+<dialog id="nineeleven" aria-labelledby="nineeleven-title"><div class="article">
+<button class="close" aria-label="Close case file" onclick="closeArticle('nineeleven')">×</button>
 <div class="category">CASE FILE 004 • 9/11</div>
-<h2>9/11: Failure, Foreknowledge or Something More?</h2>
+<h2 id="nineeleven-title">9/11: Failure, Foreknowledge or Something More?</h2>
 <p class="article-intro">The evidence, the failures and the claims that remain unsupported.</p>
 <div class="article-body">
 <h3>Who Organized the Attacks?</h3>
@@ -439,10 +442,10 @@ footer strong{color:#fff}
 <a class="source-link" href="https://www.nist.gov/world-trade-center-wtc-disaster-study" target="_blank" rel="noopener noreferrer">SOURCE: NIST →</a>
 </div></div></dialog>
 
-<dialog id="diddycase"><div class="article">
-<button class="close" onclick="closeArticle('diddycase')">×</button>
+<dialog id="diddycase" aria-labelledby="diddycase-title"><div class="article">
+<button class="close" aria-label="Close case file" onclick="closeArticle('diddycase')">×</button>
 <div class="category">CASE FILE 003 • TUPAC • DIDDY</div>
-<h2>Did Diddy Have a Role in Tupac's Murder?</h2>
+<h2 id="diddycase-title">Did Diddy Have a Role in Tupac's Murder?</h2>
 <p class="article-intro">Claims about Sean Combs must be separated from proven criminal findings.</p>
 <div class="article-body">
 <p>Tupac Shakur was killed in a drive-by shooting in Las Vegas in September 1996. Allegations about who ordered or financed the killing have circulated for decades.</p>
@@ -451,10 +454,10 @@ footer strong{color:#fff}
 <a class="source-link" href="https://www.pbs.org/newshour/nation/a-timeline-of-diddys-career-and-legal-troubles" target="_blank" rel="noopener noreferrer">SOURCE: PBS NEWSHOUR →</a>
 </div></div></dialog>
 
-<dialog id="jordan"><div class="article">
-<button class="close" onclick="closeArticle('jordan')">×</button>
+<dialog id="jordan" aria-labelledby="jordan-title"><div class="article">
+<button class="close" aria-label="Close case file" onclick="closeArticle('jordan')">×</button>
 <div class="category">CASE FILE 002 • NBA</div>
-<h2>Michael Jordan — A Real Choke Job?</h2>
+<h2 id="jordan-title">Michael Jordan — A Real Choke Job?</h2>
 <p class="article-intro">Six championships, six Finals MVP awards and a larger playoff story.</p>
 <div class="article-body">
 <p>Michael Jordan won six NBA championships and six Finals MVP awards. His Chicago Bulls teams won every Finals series they reached during his playing career.</p>
@@ -463,10 +466,10 @@ footer strong{color:#fff}
 <a class="source-link" href="https://www.basketball-reference.com/players/j/jordami01.html" target="_blank" rel="noopener noreferrer">SOURCE: BASKETBALL-REFERENCE →</a>
 </div></div></dialog>
 
-<dialog id="kirk"><div class="article">
-<button class="close" onclick="closeArticle('kirk')">×</button>
+<dialog id="kirk" aria-labelledby="kirk-title"><div class="article">
+<button class="close" aria-label="Close case file" onclick="closeArticle('kirk')">×</button>
 <div class="category">CASE FILE 001 • CHARLIE KIRK</div>
-<h2>Who Killed Charlie Kirk?</h2>
+<h2 id="kirk-title">Who Killed Charlie Kirk?</h2>
 <p class="article-intro">A criminal charge is not a conviction.</p>
 <div class="article-body">
 <p>Charlie Kirk was fatally shot at Utah Valley University on September 10, 2025. Tyler Robinson was charged in connection with the killing and has pleaded not guilty.</p>
@@ -486,11 +489,31 @@ function closeArticle(id){
  const article=document.getElementById(id);
  if(article && article.open){article.close();}
 }
+// Keep archive cards addressable, including when JavaScript is disabled.
+const linkedCases=new Map([
+ ["#case-file-001","kirk"],
+ ["#case-file-002","jordan"],
+ ["#case-file-003","diddycase"],
+ ["#case-file-004","nineeleven"]
+]);
+function openLinkedArticle(){
+ const id=linkedCases.get(window.location.hash);
+ if(id){openArticle(id);}
+}
 document.querySelectorAll("dialog").forEach(function(dialog){
  dialog.addEventListener("click",function(event){
   if(event.target===dialog){dialog.close();}
  });
+ dialog.addEventListener("close",function(){
+  if(linkedCases.get(window.location.hash)===dialog.id){
+   const card=document.getElementById(window.location.hash.slice(1));
+   const button=card && card.querySelector("button.read-button");
+   if(button){button.focus({preventScroll:true});}
+  }
+ });
 });
+window.addEventListener("hashchange",openLinkedArticle);
+openLinkedArticle();
 
 /* Weekly rotation and story dialogs are managed by newsroom.js. */
 
