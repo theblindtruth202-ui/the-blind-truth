@@ -1,9 +1,58 @@
 {
   "schemaVersion": 1,
-  "editionDate": "2026-12-23",
-  "lead": "somali-refugee-deportation-lawsuit",
+  "editionDate": "2026-12-26",
+  "lead": "lebron-bronny-christmas-history",
   "feature": "nba-las-vegas-expansion",
   "articles": [
+    {
+      "id": "lebron-bronny-christmas-history",
+      "date": "2026-12-26",
+      "sections": [
+        "breaking",
+        "trending",
+        "sports"
+      ],
+      "category": "BREAKING • NBA HISTORY",
+      "title": "LeBron and Bronny James Make NBA History as First Father and Son to Face Each Other",
+      "status": "VERIFIED",
+      "summary": "Christmas Day brought an unprecedented NBA matchup when Philadelphia's LeBron James and Lakers guard Bronny James defended one another in the fourth quarter of the 76ers' 126–104 victory in Los Angeles.",
+      "body": [
+        "After spending two seasons on the Lakers together, LeBron and Bronny shared the court on opposite teams for the first time on December 25, 2026. The former teammates became the first father and son to compete against one another in an NBA game.",
+        "LeBron returned to the game late in the fourth quarter and matched up with Bronny. The younger James contested his father's jumper, which missed. They embraced after the game.",
+        "Tyrese Maxey led Philadelphia with 29 points. LeBron contributed 24 points, 12 rebounds and six assists; Bronny scored seven points on three made shots in three attempts. Austin Reaves paced Los Angeles with 25 points.",
+        "LeBron also established new career Christmas Day records for assists and steals, adding to his NBA milestones. The NBA published footage of the historic matchup on its official channel."
+      ],
+      "verdict": "The NBA's game report, official highlights and Associated Press coverage confirm the historic father-son matchup, final score and player performances.",
+      "sources": [
+        {
+          "name": "NBA — father-son milestone",
+          "url": "https://www.nba.com/news/lebron-bronny-father-son-history"
+        },
+        {
+          "name": "NBA — official game summary and highlights",
+          "url": "https://www.nba.com/game/0022600012-sixers-vs-lakers-los-angeles-ca-12-25-2026"
+        },
+        {
+          "name": "Associated Press via ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/christmas-family-time-lebron-bronny-james-guard-nba-139183173"
+        },
+        {
+          "name": "NBA — Christmas Day coverage",
+          "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
+        },
+        {
+          "name": "NBA — official uncut highlight",
+          "url": "https://www.youtube.com/watch?v=Uo0MWusDFiU"
+        }
+      ],
+      "score": {
+        "away": "Philadelphia 76ers",
+        "awayPoints": 126,
+        "home": "Los Angeles Lakers",
+        "homePoints": 104,
+        "result": "FINAL"
+      }
+    },
     {
       "id": "somali-refugee-deportation-lawsuit",
       "date": "2026-12-23",
