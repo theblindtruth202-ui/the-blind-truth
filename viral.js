@@ -1,4 +1,4 @@
-/* TBT Viral: embedded-player-only feed. */
+/* TBT Viral: mandatory inline players, with an optional recovery link to the verified original. */
 (function(root){
 "use strict";
 const CATEGORIES=["Street & Culture","Celebrity Drama","Sports","Caught on Camera","Real or Fake?"];
@@ -45,14 +45,29 @@ function makeMedia(doc,c,eager=false){
  const media=elem(doc,"div","viral-media "+p.className);
  const frame=elem(doc,"iframe");frame.title="Video: "+c.title;frame.src=p.src;
  frame.loading=eager?"eager":"lazy";frame.allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen; web-share";frame.allowFullscreen=true;frame.referrerPolicy="strict-origin-when-cross-origin";
- media.append(frame);return media;
+ media.append(frame);
+ // Keep the original on-page player as the primary experience. Never substitute a link-only card.
+ // Cross-origin iframe errors cannot be detected reliably, so provide an explicit, collapsed recovery control.
+ const help=elem(doc,"details","viral-help");
+ const summary=elem(doc,"summary","","Trouble playing this video?");
+ summary.setAttribute("aria-label","Trouble playing this video? "+c.title);
+ const note=elem(doc,"p","","Reload the embedded player first. If it still will not play, you can choose to open the original video in a new tab.");
+ const retry=elem(doc,"button","viral-retry","Reload embedded player");retry.type="button";
+ retry.setAttribute("aria-label","Reload embedded player: "+c.title);
+ retry.addEventListener("click",()=>{frame.loading="eager";frame.src=p.src;});
+ const provider={youtube:"YouTube",tiktok:"TikTok",instagram:"Instagram"}[c.video.provider];
+ const watch=elem(doc,"a","viral-watch","Open original on "+provider+" (new tab)");
+ watch.href=c.video.url;watch.target="_blank";watch.rel="noopener noreferrer";
+ watch.setAttribute("aria-label","Open original on "+provider+" (new tab): "+c.title);
+ help.append(summary,note,retry,watch);
+ return [media,help];
 }
 function card(doc,c){
  const a=elem(doc,"article","story-card viral-card");a.dataset.clipId=c.id;
  const head=elem(doc,"div","category",c.category);const status=elem(doc,"span","status "+STATUSES[c.status],c.status);
  const time=elem(doc,"time","story-date","CLIP / FIRST COVERAGE: "+c.published+" • REVIEW: "+c.date);time.dateTime=c.date;
  a.append(head,status,time,elem(doc,"h3","",c.title));
- a.append(makeMedia(doc,c));
+ a.append(...makeMedia(doc,c));
  a.append(elem(doc,"p","",c.summary),elem(doc,"p","viral-context",c.status+": "+c.verdict),elem(doc,"p","story-date",c.attention));
  a.append(elem(doc,"p","viral-credit","Video: "+c.video.name+" • Sources: "+c.sources.map(s=>s.name).join(" · ")));return a;
 }
@@ -63,7 +78,7 @@ function renderFeatured(doc,feed,active){
  if(!c)return;
  slot.append(elem(doc,"div","main-label","FEATURED VIDEO"),elem(doc,"span","status "+STATUSES[c.status],c.status),
  elem(doc,"time","story-date","PUBLISHED "+c.published+" • "+c.category.toUpperCase()),
- elem(doc,"h2","",c.title),makeMedia(doc,c,true),elem(doc,"p","",c.summary),
+ elem(doc,"h2","",c.title),...makeMedia(doc,c,true),elem(doc,"p","",c.summary),
  elem(doc,"p","viral-context",c.status+": "+c.verdict),
  elem(doc,"p","viral-credit","Video: "+c.video.name+" • Sources: "+c.sources.map(s=>s.name).join(" · ")));
 }

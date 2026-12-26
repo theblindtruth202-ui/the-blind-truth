@@ -36,7 +36,12 @@ assert.equal(D.documentElement.dataset.editionDate,E.editionDate);
 assert.equal(D.getElementById("edition-dialogs").children.length,E.articles.length);
 const buttons=walk(D.documentElement).filter(x=>x.className==="read-button");
 assert.equal(buttons.length,count+2);
-for(const b of buttons){b.listeners.click();const dialogs=D.getElementById("edition-dialogs").children;const open=dialogs.filter(d=>d.open);assert.equal(open.length,1);const close=walk(open[0]).find(n=>n.className==="close");close.listeners.click();assert(!open[0].open);}
+for(const b of buttons){
+  assert(b.attrs["aria-label"]&&b.attrs["aria-label"].startsWith(b.textContent.replace(" →","")+": "));
+  assert.equal(b.attrs["aria-haspopup"],"dialog");
+  const target=D.getElementById(b.attrs["aria-controls"]);assert(target);
+  assert(b.attrs["aria-label"].endsWith(walk(target).find(n=>n.tagName==="h2").textContent));
+  b.listeners.click();const dialogs=D.getElementById("edition-dialogs").children;const open=dialogs.filter(d=>d.open);assert.equal(open.length,1);const close=walk(open[0]).find(n=>n.className==="close");close.listeners.click();assert(!open[0].open);}
 for(const a of E.articles){
   const dialogue=D.getElementById("news-"+a.id);
   assert(dialogue);
@@ -68,7 +73,7 @@ const shell=fs.readFileSync(path.join(__dirname,"index.html"),"utf8");
 for(const id of ["edition-date","edition-lead","edition-feature","edition-dialogs",...N.SECTIONS]){
   assert.equal((shell.match(new RegExp('id="'+id+'"','g'))||[]).length,1,id);
 }
-assert(shell.includes('src="newsroom.js?v=3"'));assert(shell.includes('id="featured-video"'));assert(!walk(D.getElementById("edition-lead")).some(n=>n.tagName==="img"));
+assert(shell.includes('src="newsroom.js?v=4"'));assert(shell.includes('id="featured-video"'));assert(!walk(D.getElementById("edition-lead")).some(n=>n.tagName==="img"));
 assert(shell.includes('id="viral"'));assert(shell.includes('href="case-files.html"'));
 const archive=fs.readFileSync(path.join(__dirname,"case-files.html"),"utf8");
 for(const id of ["nineeleven","diddycase","jordan","kirk"])assert(archive.includes('id="'+id+'"'));
@@ -79,6 +84,6 @@ async function run(){
   const original=console.error;console.error=()=>{};
   const fail=await N.start(d,async()=>({ok:false,status:503}));console.error=original;
   assert.equal(fail,null);assert(d.getElementById("edition-date").textContent.includes("UNAVAILABLE"));
-  console.log(JSON.stringify({status:"PASS",edition:day,articles:E.articles.length,sectionCards:count,sections:N.SECTIONS.length,dialogButtonsTested:buttons.length,expiry:"PASS",sourceSyntax:"PASS",failClosed:"PASS"},null,2));
+  console.log(JSON.stringify({status:"PASS",edition:day,articles:E.articles.length,sectionCards:count,sections:N.SECTIONS.length,dialogButtonsTested:buttons.length,accessibleNames:"PASS",expiry:"PASS",sourceSyntax:"PASS",failClosed:"PASS"},null,2));
 }
 run().catch(e=>{console.error(e);process.exitCode=1;});

@@ -52,7 +52,8 @@
  --border:#303030;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{
  margin:0;
  background:
@@ -86,28 +87,36 @@ button{font:inherit}
 .counter-eye,#visitor-count{color:var(--green)}
 .counter-label{font-size:10px;color:#999;letter-spacing:1px}
 header{
- position:sticky;top:0;z-index:100;
+ position:relative;z-index:100;
  background:rgba(5,5,5,.97);
  border-bottom:2px solid rgba(99,255,54,.25);
 }
-.header-inner{min-height:78px;display:flex;align-items:center;gap:20px}
-.logo{display:flex;align-items:center;gap:12px;min-width:max-content}
+.header-inner{min-height:78px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:12px;min-width:0;max-width:100%;overflow-wrap:anywhere}
 .logo-circle{
- width:48px;height:48px;border:2px solid var(--green);
+ flex:0 0 48px;width:48px;height:48px;border:2px solid var(--green);
  border-radius:50%;display:flex;align-items:center;
  justify-content:center;color:var(--green);font-weight:900;
 }
 .logo-text strong{display:block;font-family:Impact,"Arial Black",sans-serif;font-size:21px}
 .logo-text small{display:block;color:#999;font-size:10px;letter-spacing:1.5px}
-nav{margin-left:auto;display:flex;gap:16px;overflow-x:auto;scrollbar-width:none}
-nav::-webkit-scrollbar{display:none}
-nav a{font-size:12px;font-weight:900;white-space:nowrap;text-transform:uppercase}
+nav{flex:1 1 100%;min-width:0;display:flex;flex-wrap:wrap;gap:2px 16px;align-items:center}
+nav a{display:inline-flex;align-items:center;min-height:36px;max-width:100%;font-size:12px;font-weight:900;text-transform:uppercase;overflow-wrap:anywhere}
+@media(min-width:1200px) and (min-height:650px){
+ header{position:sticky;top:0}
+ html{scroll-padding-top:164px}
+}
+.skip-link{position:fixed;top:8px;left:8px;z-index:200;transform:translateY(-180%);background:var(--green);color:#050505;padding:12px 16px;font-weight:900;border-radius:6px}
+.skip-link:focus{transform:none;outline:3px solid #fff;outline-offset:2px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+#top:focus{outline:3px solid var(--green);outline-offset:2px}
+
 nav a:hover{color:var(--green)}
 nav .shop-nav{color:var(--green)}
 nav .tiktok-nav{color:var(--pink)}
 nav .gossip-nav{color:var(--pink)}
 .hero{padding:38px 0 25px}
-.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:20px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:20px}
 .main-story{
  border:1px solid rgba(99,255,54,.4);
  border-radius:22px;padding:clamp(24px,4vw,45px);
@@ -140,6 +149,7 @@ nav .gossip-nav{color:var(--pink)}
  letter-spacing:-1px;text-transform:uppercase;margin:15px 0;
 }
 .main-story p,.feature-card p,.story-card p{color:var(--gray)}
+.main-story,.feature-card,.story-card,.side-column,.investigation,.article,.section-header>*{min-width:0;overflow-wrap:anywhere}
 .side-column{display:grid;gap:20px}
 .feature-card,.story-card{
  background:linear-gradient(145deg,#161616,#0d0d0d);
@@ -158,7 +168,7 @@ nav .gossip-nav{color:var(--pink)}
  text-transform:uppercase;letter-spacing:.5px;
 }
 .read-button:hover{color:var(--green)}
-.news-section{padding:38px 0;scroll-margin-top:100px}
+.news-section{padding:38px 0;scroll-margin-top:0}
 .section-header{
  display:flex;justify-content:space-between;align-items:flex-end;
  gap:20px;border-bottom:1px solid var(--border);
@@ -169,7 +179,7 @@ nav .gossip-nav{color:var(--pink)}
  font-size:36px;text-transform:uppercase;
 }
 .section-description{color:#999;font-size:14px}
-.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.story-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .story-card{min-height:270px;display:flex;flex-direction:column}
 .story-card:nth-child(3n+1){border-top:3px solid var(--green)}
 .story-card:nth-child(3n+2){border-top:3px solid var(--red)}
@@ -228,7 +238,7 @@ nav .gossip-nav{color:var(--pink)}
  margin-bottom:25px;
 }
 .investigation[id],#investigations{
- scroll-margin-top:100px;
+ scroll-margin-top:0;
 }
 .investigation h2{
  font-family:Impact,"Arial Black",sans-serif;
@@ -294,23 +304,25 @@ footer strong{color:#fff}
 .footer-links{display:flex;gap:18px;flex-wrap:wrap;margin:18px 0}
 .footer-links a{color:var(--green);font-weight:900}
 @media(max-width:900px){
- .hero-grid{grid-template-columns:1fr}
- .side-column{grid-template-columns:1fr 1fr}
- .story-grid{grid-template-columns:repeat(2,1fr)}
+ .hero-grid{grid-template-columns:minmax(0,1fr)}
+ .side-column{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:650px){
  .container{width:calc(100% - 20px)}
  .newsbar-inner{padding:7px 0;align-items:flex-start;flex-direction:column}
  .newsbar-right{width:100%;justify-content:space-between}
  .logo-text small{display:none}
- nav{gap:13px}
+ .logo-text strong{font-size:19px}
+ nav{gap:0 14px}
+ nav a{min-height:44px}
  .hero{padding-top:20px}
  .main-story{padding:20px}
- .side-column,.story-grid{grid-template-columns:1fr}
+ .side-column,.story-grid{grid-template-columns:minmax(0,1fr)}
  .section-header{align-items:flex-start;flex-direction:column}
  .investigation{padding:25px}
  .club-actions{flex-direction:column}
- .join-club-button,.shop-button{width:100%;max-width:330px}
+ .join-club-button,.shop-button{width:100%;max-width:330px;min-width:0}
 }
 .edition-placeholder{color:var(--gray);grid-column:1/-1;margin:12px 0}
 .status-line{margin-top:9px}
@@ -320,6 +332,7 @@ footer strong{color:#fff}
 </head>
 
 <body>
+<a class="skip-link" href="#top">Skip to main content</a>
 
 <div class="newsbar">
  <div class="container newsbar-inner">
@@ -351,7 +364,7 @@ footer strong{color:#fff}
  </div>
 </header>
 
-<main id="top" class="container">
+<main id="top" class="container" tabindex="-1">
 
 <!-- CASE FILES -->
 <section class="news-section" id="investigations">
@@ -367,7 +380,7 @@ footer strong{color:#fff}
   <div class="case-status">● CONTINUING INVESTIGATION</div><br>
   <div class="verdict-tag">PUBLIC EVIDENCE REVIEW</div>
   <p>Al-Qaeda's role is established. Intelligence failures are documented. Claims of intentional U.S. government involvement require evidence beyond speculation.</p>
-  <button class="read-button" onclick="openArticle('nineeleven')">READ CASE FILE 004 →</button>
+  <button type="button" class="read-button" aria-label="Read case file 004: 9/11: Failure, Foreknowledge or Something More?" aria-haspopup="dialog" aria-controls="nineeleven" onclick="openArticle('nineeleven')">READ CASE FILE 004 →</button>
  </div>
 
  <div class="investigation" id="case-file-003">
@@ -376,7 +389,7 @@ footer strong{color:#fff}
   <div class="case-status">● EVIDENCE REVIEW</div><br>
   <div class="verdict-tag">ALLEGATION UNPROVEN</div>
   <p>Public allegations about Sean Combs are not proof that he ordered, financed or participated in Tupac Shakur's murder.</p>
-  <button class="read-button" onclick="openArticle('diddycase')">READ CASE FILE 003 →</button>
+  <button type="button" class="read-button" aria-label="Read case file 003: Did Diddy Have a Role in Tupac Shakur&#x27;s Murder?" aria-haspopup="dialog" aria-controls="diddycase" onclick="openArticle('diddycase')">READ CASE FILE 003 →</button>
  </div>
 
  <div class="investigation" id="case-file-002">
@@ -384,7 +397,7 @@ footer strong{color:#fff}
   <h2>Michael Jordan — A Real Choke Job?</h2>
   <div class="case-status">● HISTORICAL ANALYSIS</div>
   <p>Jordan's six championships and undefeated Finals series record are real, but they are not his entire playoff history.</p>
-  <button class="read-button" onclick="openArticle('jordan')">READ CASE FILE 002 →</button>
+  <button type="button" class="read-button" aria-label="Read case file 002: Michael Jordan — A Real Choke Job?" aria-haspopup="dialog" aria-controls="jordan" onclick="openArticle('jordan')">READ CASE FILE 002 →</button>
  </div>
 
  <div class="investigation" id="case-file-001">
@@ -392,7 +405,7 @@ footer strong{color:#fff}
   <h2>Who Killed Charlie Kirk?</h2>
   <div class="case-status">● CRIMINAL PROCEEDINGS</div>
   <p>Tyler Robinson faces charges in the shooting. Allegations must be distinguished from a court's eventual findings, and the presumption of innocence applies.</p>
-  <button class="read-button" onclick="openArticle('kirk')">READ CASE FILE 001 →</button>
+  <button type="button" class="read-button" aria-label="Read case file 001: Who Killed Charlie Kirk?" aria-haspopup="dialog" aria-controls="kirk" onclick="openArticle('kirk')">READ CASE FILE 001 →</button>
  </div>
 </section>
 

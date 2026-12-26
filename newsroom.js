@@ -101,15 +101,18 @@
     nodes.push(date,create(doc,mode==="lead"?"h1":mode==="feature"?"h2":"h3","",a.title));
     if(a.score)nodes.push(create(doc,"div","scoreline",scoreText(a.score)));
     nodes.push(create(doc,"p","",a.summary));
-    const read=create(doc,"button","read-button",a.score?"GAME HIGHLIGHTS →":mode==="lead"?"READ FULL STORY →":"READ STORY →");
-    read.type="button";read.addEventListener("click",()=>{const dialog=doc.getElementById("news-"+a.id);if(dialog&&!dialog.open)dialog.showModal();});
+    const action=a.score?"GAME HIGHLIGHTS":mode==="lead"?"READ FULL STORY":"READ STORY";
+    const read=create(doc,"button","read-button",action+" →");
+    read.type="button";read.setAttribute("aria-label",action+": "+a.title);
+    read.setAttribute("aria-haspopup","dialog");read.setAttribute("aria-controls","news-"+a.id);
+    read.addEventListener("click",()=>{const dialog=doc.getElementById("news-"+a.id);if(dialog&&!dialog.open)dialog.showModal();});
     nodes.push(read);return nodes;
   }
   function articleDialog(doc,a) {
     const id="news-"+a.id;
     const dialog=create(doc,"dialog");dialog.id=id;dialog.setAttribute("aria-labelledby",id+"-title");
     const wrap=create(doc,"div","article");
-    const close=create(doc,"button","close","×");close.type="button";close.setAttribute("aria-label","Close article");
+    const close=create(doc,"button","close","×");close.type="button";close.setAttribute("aria-label","Close article");close.autofocus=true;
     close.addEventListener("click",()=>dialog.close());
     const title=create(doc,"h2","",a.title);title.id=id+"-title";
     wrap.append(close,create(doc,"div","category",a.category),status(doc,a),create(doc,"div","edition-dialog-date",displayDate(a.date,true)),title,create(doc,"p","article-intro",a.summary));
