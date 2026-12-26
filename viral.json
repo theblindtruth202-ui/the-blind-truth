@@ -1,7 +1,42 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "clips": [
+    {
+      "id": "lebron-bronny-christmas-history-video",
+      "date": "2026-12-26",
+      "published": "2026-12-25",
+      "category": "Sports",
+      "title": "Historic NBA Moment: LeBron and Bronny James Face Off on Christmas Day",
+      "status": "VERIFIED",
+      "summary": "The NBA's own uncut highlight shows LeBron James playing against his son Bronny for the first time. Philadelphia defeated the Lakers 126–104; Tyrese Maxey led all scorers with 29, LeBron recorded 24 points and 12 rebounds, and Bronny scored seven on 3-for-3 shooting.",
+      "verdict": "Official league footage and NBA and AP reporting establish the father-son first and the final score. The clip is presented through the original NBA YouTube player.",
+      "attention": "The official NBA YouTube listing displayed approximately 51,000 views at the December 26 review.",
+      "video": {
+        "name": "NBA (verified official YouTube channel)",
+        "url": "https://www.youtube.com/watch?v=Uo0MWusDFiU",
+        "provider": "youtube",
+        "id": "Uo0MWusDFiU"
+      },
+      "sources": [
+        {
+          "name": "NBA — original official video",
+          "url": "https://www.youtube.com/watch?v=Uo0MWusDFiU"
+        },
+        {
+          "name": "NBA — father-son milestone",
+          "url": "https://www.nba.com/news/lebron-bronny-father-son-history"
+        },
+        {
+          "name": "NBA — official box score and highlights",
+          "url": "https://www.nba.com/game/0022600012-sixers-vs-lakers-los-angeles-ca-12-25-2026"
+        },
+        {
+          "name": "Associated Press via ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/christmas-family-time-lebron-bronny-james-guard-nba-139183173"
+        }
+      ]
+    },
     {
       "id": "miami-deputy-arrest-review",
       "date": "2026-12-23",
@@ -277,5 +312,5 @@
       ]
     }
   ],
-  "featured": "akademiks-charlamagne-flakko"
+  "featured": "lebron-bronny-christmas-history-video"
 }
