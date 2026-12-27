@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "editionDate": "2026-12-26",
+  "editionDate": "2026-12-27",
   "lead": "lebron-bronny-christmas-history",
   "feature": "nba-las-vegas-expansion",
   "articles": [
@@ -54,6 +54,414 @@
       }
     },
     {
+      "id": "nba-las-vegas-expansion",
+      "date": "2026-12-22",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "sportsType": "news",
+      "category": "BREAKING • SPORTS BUSINESS",
+      "title": "NBA Approves Las Vegas as Its 31st Franchise",
+      "status": "VERIFIED",
+      "summary": "The league has approved a new Las Vegas team, with its inaugural season scheduled for 2029–30.",
+      "body": [
+        "The NBA announced that league governors approved the expansion unanimously on December 22. Nancy and Bill Laurie lead the ownership group, which plans to construct a new basketball arena in Las Vegas.",
+        "The Associated Press reported that the accepted $13 billion proposal includes a $10.5 billion expansion payment and $2.5 billion for arena construction.",
+        "This marks the league’s first expansion since Charlotte returned to the NBA in 2004. Las Vegas has long hosted the NBA Summer League and now has a franchise of its own."
+      ],
+      "verdict": "The NBA's official announcement confirms the ownership group, expansion approval and intended first season. The funding figures are attributed to Associated Press reporting.",
+      "sources": [
+        {
+          "name": "NBA official release",
+          "url": "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie?lid=7jkzmihz4kbd"
+        },
+        {
+          "name": "Associated Press via NBA.com",
+          "url": "https://www.nba.com/news/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season?lid=xaqr01c49jx1"
+        }
+      ]
+    },
+    {
+      "id": "holiday-storm-travel-disruptions",
+      "date": "2026-12-26",
+      "sections": [
+        "breaking"
+      ],
+      "category": "U.S. • WEATHER",
+      "title": "Holiday Storms Disrupt Travel and Knock Out Power Across the U.S.",
+      "status": "VERIFIED",
+      "summary": "Winter storms caused widespread delays, cancellations, flooding and power outages across parts of the country over Christmas.",
+      "body": [
+        "The Associated Press reported disruption on both coasts on Christmas Day as rain, snow and high winds complicated holiday journeys. Outage tracking cited by AP showed at least 150,000 customers without electricity at one point, with many in Maine.",
+        "By early Saturday, CBS News reported that the Northeast outage total had declined to more than 80,000 customers, citing an outage-tracking service. Cleanup was still in progress.",
+        "The reported outage numbers are snapshots, not a live count. People traveling should consult their airline, local authorities and current weather advisories rather than relying on holiday-week figures."
+      ],
+      "verdict": "AP and CBS News confirm widespread weather-related disruption; counts vary with the time and geographic scope of each report.",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/0eebcec812ed50b7eaac1e8b51618dbe"
+        },
+        {
+          "name": "CBS News — December 26 update",
+          "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
+        }
+      ]
+    },
+    {
+      "id": "saudi-yemen-escalation",
+      "date": "2026-12-26",
+      "sections": [
+        "breaking"
+      ],
+      "category": "WORLD • MIDDLE EAST",
+      "title": "Saudi Arabia Reports Civilian Deaths as Yemen Hostilities Escalate",
+      "status": "DEVELOPING",
+      "summary": "Saudi authorities reported civilian deaths in Riyadh amid renewed hostilities involving Yemen's Houthi movement.",
+      "body": [
+        "Saudi officials attributed the deaths and injuries to debris following an interception and blamed the Houthis. Reuters and AP reported the authorities' account on December 26.",
+        "The incident comes amid escalating conflict between the Iran-aligned Houthis and Saudi-backed Yemeni forces. Renewed hostilities threaten civilians in both countries.",
+        "The reports underscore the risk of further regional escalation and the need for civilian protection."
+      ],
+      "verdict": "Reuters and AP verify that Saudi officials reported civilian harm. Attribution remains based on official statements; developments may change.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/dc0c56ad2f4e5d4f32a0f20ad4e88818"
+        }
+      ]
+    },
+    {
+      "id": "nuggets-warriors-christmas",
+      "date": "2026-12-26",
+      "sections": [
+        "sports"
+      ],
+      "category": "NBA • CHRISTMAS DAY",
+      "title": "Jokić and Murray Lead Denver Past Golden State",
+      "status": "VERIFIED",
+      "summary": "The Nuggets won 116–108 on Christmas night. Jamal Murray had 27 points and Nikola Jokić recorded another holiday triple-double.",
+      "body": [
+        "Denver recovered from a halftime deficit and took control during the second half in San Francisco.",
+        "Jokić reached 20 points, 13 rebounds and 12 assists by the end of the third period. Murray finished with a game-leading 27 points for Denver; Stephen Curry scored 23 for Golden State.",
+        "The official league recap recorded Denver's victory and Jokić's third career Christmas triple-double."
+      ],
+      "verdict": "The official NBA box score and league recap confirm the final score and key performances.",
+      "sources": [
+        {
+          "name": "NBA — official box score and highlights",
+          "url": "https://www.nba.com/game/0022600014-nuggets-vs-warriors-san-francisco-ca-12-25-2026?watch="
+        },
+        {
+          "name": "NBA — Christmas Day recaps",
+          "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
+        }
+      ],
+      "score": {
+        "away": "Denver Nuggets",
+        "awayPoints": 116,
+        "home": "Golden State Warriors",
+        "homePoints": 108,
+        "result": "FINAL"
+      }
+    },
+    {
+      "id": "ukraine-christmas-truce-strikes",
+      "date": "2026-12-26",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "category": "WORLD • DEVELOPING",
+      "title": "Russia Resumes Strikes in Ukraine After Christmas Ceasefire Ends",
+      "status": "DEVELOPING",
+      "summary": "Ukraine reported renewed attacks and civilian harm after the first U.S.-backed holiday truce expired, as both countries accused each other of violations during the pause.",
+      "body": [
+        "The temporary Christmas ceasefire produced a relative lull in attacks on cities. U.S. European Command said on December 25 that no major long-range attacks had been reported during the pause, even as frontline fighting was alleged by both parties.",
+        "Ukraine requested an extension of the ceasefire through January 8, but Moscow declined. Separate pauses around New Year's and Orthodox Christmas remain scheduled.",
+        "On December 26, AP and Reuters reported renewed Russian attacks, civilian deaths and injuries, and disruption to water, electricity and heat in Kyiv. The humanitarian impact and the prospects for further truces remain uncertain."
+      ],
+      "verdict": "The temporary ceasefire and renewed hostilities are independently reported. Each side's claims about violations are attributed to that side, not treated as independently established totals.",
+      "sources": [
+        {
+          "name": "Associated Press — December 26",
+          "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+        },
+        {
+          "name": "Reuters — ceasefire ends",
+          "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/"
+        },
+        {
+          "name": "Reuters — U.S. assessment",
+          "url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/"
+        }
+      ]
+    },
+    {
+      "id": "avengers-dune",
+      "date": "2026-12-26",
+      "sections": [
+        "entertainment",
+        "trending"
+      ],
+      "category": "ENTERTAINMENT • BOX OFFICE",
+      "title": "Avengers: Doomsday Holds No. 1 as Jumanji Makes Record Christmas Debut",
+      "status": "REPORTED",
+      "summary": "Avengers: Doomsday remained the holiday box-office leader while Jumanji: Open World opened with an estimated $25.85 million domestically on Christmas Day, including previews.",
+      "body": [
+        "The Numbers reported that Sony's new Jumanji entry surpassed the previous domestic Christmas Day opening benchmark, which had been held by Sherlock Holmes. The Christmas figure includes $5.6 million in previews.",
+        "Marvel's Avengers film continued to dominate the market in its second weekend. Saturday estimates from The Numbers projected a second-weekend gross of roughly $125 million.",
+        "Weekend figures reported before the end of Sunday are projections. Final studio totals may differ."
+      ],
+      "verdict": "Trade coverage and box-office tracking confirm the reported Friday performance; weekend projections remain preliminary.",
+      "sources": [
+        {
+          "name": "The Numbers — Saturday box-office update",
+          "url": "https://www.the-numbers.com/news/262000830-Saturday-update-Jumanji-Open-World-sets-a-Christmas-Day-record-Avengers-Doomsday-heads-for-125-million"
+        },
+        {
+          "name": "Variety — Christmas box office",
+          "url": "https://au.variety.com/2026/film/news/christmas-box-office-avengers-doomsday-jumanji-3-44040/"
+        }
+      ]
+    },
+    {
+      "id": "meek-mill-akademiks-diss",
+      "date": "2026-12-25",
+      "sections": [
+        "hiphop",
+        "gossip",
+        "trending"
+      ],
+      "category": "HIP-HOP • PUBLIC FEUD",
+      "title": "Meek Mill Escalates DJ Akademiks Feud With Christmas Day Diss Track",
+      "status": "VERIFIED",
+      "summary": "The Philadelphia rapper released AK47 on Christmas Day, taking his ongoing public dispute with DJ Akademiks into a new record.",
+      "body": [
+        "XXL and Complex reported the track's December 25 release following weeks of public exchanges. Meek previously announced its timing in advance.",
+        "The song makes pointed personal criticisms of the media personality. The dispute has played out through social-media posts and commentary about hip-hop coverage.",
+        "The release is a verifiable development in their feud; the claims made in a diss record are not independently established facts."
+      ],
+      "verdict": "The release is confirmed by multiple music outlets. Personal accusations in the song are not endorsed as true.",
+      "sources": [
+        {
+          "name": "XXL",
+          "url": "https://www.xxlmag.com/meek-mill-dj-akademiks-diss-track-ak-47/"
+        },
+        {
+          "name": "Complex",
+          "url": "https://www.complex.com/music/a/jose-martinez/dj-akademiks-meek-mill-ak47"
+        },
+        {
+          "name": "AllHipHop — release announcement",
+          "url": "https://allhiphop.com/news/meek-mill-dj-akademiks-ak-47-christmas/"
+        }
+      ]
+    },
+    {
+      "id": "spurs-knicks-christmas",
+      "date": "2026-12-25",
+      "sections": [
+        "sports"
+      ],
+      "category": "NBA • CHRISTMAS DAY",
+      "title": "Wembanyama Scores 41 as Spurs Edge Knicks in Finals Rematch",
+      "status": "VERIFIED",
+      "summary": "Victor Wembanyama recorded 41 points and 13 rebounds as San Antonio beat New York 93–91. Jalen Brunson scored 32 for the Knicks.",
+      "body": [
+        "San Antonio built a halftime advantage and held off New York's fourth-quarter comeback at Madison Square Garden.",
+        "Wembanyama's 41-point performance powered the visitors. Brunson led the Knicks' response with 32 points.",
+        "The Christmas matchup brought the previous NBA Finals opponents together again."
+      ],
+      "verdict": "The NBA game report and highlights confirm the result and leading performances.",
+      "sources": [
+        {
+          "name": "NBA — official box score and highlights",
+          "url": "https://www.nba.com/game/0022600010-spurs-vs-knicks-new-york-ny-12-25-2026?watch="
+        },
+        {
+          "name": "NBA — Christmas Day recaps",
+          "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
+        }
+      ],
+      "score": {
+        "away": "San Antonio Spurs",
+        "awayPoints": 93,
+        "home": "New York Knicks",
+        "homePoints": 91,
+        "result": "FINAL"
+      }
+    },
+    {
+      "id": "fifty-mayweather",
+      "date": "2026-12-25",
+      "sections": [
+        "gossip",
+        "hiphop",
+        "trending"
+      ],
+      "category": "GOSSIP • BOXING • HIP-HOP",
+      "title": "50 Cent Teases Floyd Mayweather Documentary Amid Federal Lawsuit",
+      "status": "VERIFIED",
+      "summary": "50 Cent unveiled a Christmas Day teaser for The GOAT, a planned documentary about Floyd Mayweather, as a legal dispute between the two continues.",
+      "body": [
+        "The rapper and producer says the project draws on years of footage from the boxer's life and career. He pointed to 2027 but has not announced a precise release date or distribution platform.",
+        "Mayweather previously took legal action against 50 Cent over alleged unauthorized disclosure of private documents. The complaint's allegations are not a judicial finding.",
+        "The announced documentary is a new chapter in the former friends' long-running public conflict. A teaser is not proof that every promised scene will appear or that claims in the project are true."
+      ],
+      "verdict": "The announcement and teaser are confirmed. The litigation remains unresolved, and any release particulars beyond what has been disclosed remain unconfirmed.",
+      "sources": [
+        {
+          "name": "50 Cent — teaser",
+          "url": "https://x.com/50cent/status/2136568087289946215"
+        },
+        {
+          "name": "AllHipHop",
+          "url": "https://allhiphop.com/news/50-cent-unveils-floyd-mayweather-documentary-the-goat-amid-their-legal-battle/"
+        },
+        {
+          "name": "Hypebeast",
+          "url": "https://hypebeast.com/2026/12/50-cent-floyd-mayweather-the-goat-documentary-teaser-2027"
+        },
+        {
+          "name": "Yahoo Sports — litigation and teaser",
+          "url": "https://sports.yahoo.com/boxing/articles/50-cent-announces-floyd-mayweather-230749055.html"
+        }
+      ]
+    },
+    {
+      "id": "die-in-dungeon-xbox-release",
+      "date": "2026-12-24",
+      "sections": [
+        "gaming"
+      ],
+      "category": "GAMING • XBOX",
+      "title": "Die in the Dungeon Arrives on Xbox",
+      "status": "VERIFIED",
+      "summary": "The turn-based roguelite launched on Xbox on Christmas Eve, bringing dice-based combat and strategy to console players.",
+      "body": [
+        "The game swaps traditional deck-building cards for dice with different combat and support effects. Players choose upgrades and build combinations during a run through the dungeon.",
+        "Microsoft's store identifies December 24 as the release date and lists Xbox Play Anywhere support.",
+        "The official Xbox Wire holiday release calendar also listed the title among the week's independent game launches."
+      ],
+      "verdict": "The Xbox store confirms the release date and Play Anywhere designation.",
+      "sources": [
+        {
+          "name": "Official Xbox store",
+          "url": "https://www.xbox.com/en-US/games/store/die-in-the-dungeon/9nqm8dw8t4qc"
+        },
+        {
+          "name": "Xbox Wire — release calendar",
+          "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/"
+        }
+      ]
+    },
+    {
+      "id": "trump-christmas-post-hoax",
+      "date": "2026-12-24",
+      "sections": [
+        "claims",
+        "factchecks"
+      ],
+      "category": "FACT CHECK • SOCIAL MEDIA",
+      "title": "Viral Trump Christmas Screenshot Is Not Authentic",
+      "status": "FALSE",
+      "summary": "A circulated screenshot claiming Donald Trump compared his own persecution with Jesus's was found to be fabricated by Lead Stories.",
+      "body": [
+        "The screenshot appeared in a December 23 social-media post and was presented as a Truth Social statement from the president.",
+        "Lead Stories checked the president's account and found no matching statement. It also found no established reporting supporting the screenshot.",
+        "A claim in a graphic should not be treated as a genuine post merely because it resembles the platform's interface."
+      ],
+      "verdict": "Lead Stories found no authentic corresponding post and identified the screenshot as fake.",
+      "sources": [
+        {
+          "name": "Lead Stories — December 24 investigation",
+          "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-jesus-died-once-i-have-been-persecuted-every-single-day-for-years.html"
+        }
+      ]
+    },
+    {
+      "id": "catherine-pollard-un-caretaker",
+      "date": "2026-12-23",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "category": "WORLD • UNITED NATIONS",
+      "title": "Catherine Pollard Named First Woman to Lead the United Nations",
+      "status": "VERIFIED",
+      "summary": "The UN General Assembly appointed Guyanese diplomat Catherine Pollard as caretaker Secretary-General for the first two months of 2027.",
+      "body": [
+        "The General Assembly made the appointment on December 23 after receiving the Security Council's recommendation. Pollard's temporary assignment runs from January 1 through February 28, 2027.",
+        "The United Nations described the appointment as a historic first for women in its top leadership role. Pollard is from Guyana, adding particular significance for the Caribbean.",
+        "This is an interim appointment. The UN's process of choosing the next permanent Secretary-General continues."
+      ],
+      "verdict": "The United Nations confirms the appointment, historic milestone and two-month term. This is not a permanent five-year appointment.",
+      "sources": [
+        {
+          "name": "United Nations — appointment announcement",
+          "url": "https://www.un.org/en/un-general-assembly-appoints-catherine-pollard-caretaker-secretary-general"
+        },
+        {
+          "name": "United Nations — selection and official records",
+          "url": "https://www.un.org/en/node/237591"
+        }
+      ]
+    },
+    {
+      "id": "eastwood-birthday-ai-image",
+      "date": "2026-12-23",
+      "sections": [
+        "claims",
+        "factchecks"
+      ],
+      "category": "FACT CHECK • AI IMAGERY",
+      "title": "Viral Clint Eastwood Birthday Group Photo Is AI-Generated",
+      "status": "FALSE",
+      "summary": "A picture purporting to show Clint Eastwood with several celebrated actors at his 96th birthday is not an authentic photograph, according to Lead Stories.",
+      "body": [
+        "The image depicts Eastwood alongside Robert De Niro, Al Pacino, Anthony Hopkins, Jack Nicholson and Harrison Ford. The source post dates back to September.",
+        "Lead Stories reported finding an invisible digital watermark associated with AI generation and no reputable newsroom publishing it as an authentic photo.",
+        "Following Eastwood's reported death, readers should be especially careful about sharing commemorative images without checking their provenance."
+      ],
+      "verdict": "The cited investigation determined that this specific image was generated with AI; that finding does not establish that all tribute images are false.",
+      "sources": [
+        {
+          "name": "Lead Stories — image verification",
+          "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-image-is-not-real-photo-of-clint-eastwood-celebrating-96th-birthday.html"
+        }
+      ]
+    },
+    {
+      "id": "south-korea-defense-cost-claims",
+      "date": "2026-12-23",
+      "sections": [
+        "claims",
+        "factchecks"
+      ],
+      "category": "FACT CHECK • U.S. FOREIGN POLICY",
+      "title": "Evidence Does Not Support Trump's $3 Billion South Korea Deal Claim",
+      "status": "MISLEADING",
+      "summary": "FactCheck.org reviewed the president's claims about South Korean military contributions and found no signed $3 billion annual deal during his first term.",
+      "body": [
+        "During a meeting with South Korea's president, Trump said a $3 billion annual cost-sharing agreement had been secured under his first administration and later ended by President Biden.",
+        "FactCheck.org found no such agreement. It reported that the actual 2019 deal raised contributions, followed by negotiations that did not produce the claimed $3 billion arrangement.",
+        "The investigation also found that Trump overstated the number of U.S. personnel stationed in South Korea. South Korea finances its own military and separately contributes to the cost of hosting U.S. forces."
+      ],
+      "verdict": "The independent fact check distinguishes actual signed agreements from proposed payments and finds the $3 billion deal claim unsupported.",
+      "sources": [
+        {
+          "name": "FactCheck.org — December 23 analysis",
+          "url": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/"
+        }
+      ]
+    },
+    {
       "id": "somali-refugee-deportation-lawsuit",
       "date": "2026-12-23",
       "sections": [
@@ -89,62 +497,6 @@
         {
           "name": "Democracy Forward (plaintiffs' counsel)",
           "url": "https://democracyforward.org/news/press-releases/refugee-and-immigrant-rights-organizations-sue-trump-vance-administration-over-unlawful-directive-targeting-somali-refugees-for-mass-deportation/"
-        }
-      ]
-    },
-    {
-      "id": "nba-las-vegas-expansion",
-      "date": "2026-12-22",
-      "sections": [
-        "breaking",
-        "trending"
-      ],
-      "sportsType": "news",
-      "category": "BREAKING • SPORTS BUSINESS",
-      "title": "NBA Approves Las Vegas as Its 31st Franchise",
-      "status": "VERIFIED",
-      "summary": "The league has approved a new Las Vegas team, with its inaugural season scheduled for 2029–30.",
-      "body": [
-        "The NBA announced that league governors approved the expansion unanimously on December 22. Nancy and Bill Laurie lead the ownership group, which plans to construct a new basketball arena in Las Vegas.",
-        "The Associated Press reported that the accepted $13 billion proposal includes a $10.5 billion expansion payment and $2.5 billion for arena construction.",
-        "This marks the league’s first expansion since Charlotte returned to the NBA in 2004. Las Vegas has long hosted the NBA Summer League and now has a franchise of its own."
-      ],
-      "verdict": "The NBA's official announcement confirms the ownership group, expansion approval and intended first season. The funding figures are attributed to Associated Press reporting.",
-      "sources": [
-        {
-          "name": "NBA official release",
-          "url": "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie?lid=7jkzmihz4kbd"
-        },
-        {
-          "name": "Associated Press via NBA.com",
-          "url": "https://www.nba.com/news/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season?lid=xaqr01c49jx1"
-        }
-      ]
-    },
-    {
-      "id": "ukraine-christmas-truce-strikes",
-      "date": "2026-12-23",
-      "sections": [
-        "breaking"
-      ],
-      "category": "BREAKING • WORLD",
-      "title": "Russian Strikes Hit Ukraine Ahead of Christmas Truce",
-      "status": "DEVELOPING",
-      "summary": "Ukrainian authorities reported civilian deaths and damage to essential infrastructure on Wednesday as a U.S.-backed holiday ceasefire approached.",
-      "body": [
-        "Associated Press and Reuters reported damage to residential buildings and disruption to electricity in Ukraine. Ukrainian officials said civilians were killed and injured; reported totals have varied as information has been updated.",
-        "Russia's defense ministry confirmed strikes and described the targets as facilities supporting Ukraine's military. Ukrainian officials reported damage to civilian infrastructure, including energy and heating services.",
-        "The Kremlin said it remained committed to the planned temporary ceasefire provided Ukraine also observed it. Whether the pause will hold remains uncertain."
-      ],
-      "verdict": "Independent reporting confirms the strikes and reported civilian harm. The ceasefire has not yet been verified as taking effect, and casualty reports remain developing.",
-      "sources": [
-        {
-          "name": "Associated Press",
-          "url": "https://apnews.com/article/16ed459d78e231239a6012df8f8ef2d6"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/europe/kremlin-says-russia-will-stick-holiday-ceasefire-2026-12-23/"
         }
       ]
     },
@@ -216,25 +568,29 @@
       ]
     },
     {
-      "id": "epstein-veto",
-      "date": "2026-12-17",
+      "id": "ray-j-princess-love-divorce",
+      "date": "2026-12-21",
       "sections": [
-        "breaking",
-        "trending"
+        "gossip"
       ],
-      "category": "U.S. • CONGRESS",
-      "title": "Congress Overrides Trump's Epstein Files Veto",
-      "status": "VERIFIED",
-      "summary": "Both chambers voted overwhelmingly to override President Trump's veto of legislation seeking broader release of Jeffrey Epstein-related records.",
+      "category": "GOSSIP • RELATIONSHIPS",
+      "title": "Ray J and Princess Love Reportedly Near Divorce Judgment",
+      "status": "REPORTED",
+      "summary": "The former Love & Hip Hop couple reportedly reached a settlement and told a Los Angeles court that a divorce judgment was being prepared.",
       "body": [
-        "Reuters reported that the House voted 415–5 and the Senate 98–1 to override the veto on December 17. The legislation became law despite presidential opposition.",
-        "The measure creates an avenue for challenging limits on release of records. The attorney general indicated the Justice Department could challenge the law."
+        "AllHipHop and Just Jared cited TMZ's reporting on court documents indicating progress in the couple's fourth attempt to divorce.",
+        "Princess Love initiated the current proceedings in February 2024. The couple share children and have publicly discussed co-parenting.",
+        "A settlement being prepared is not the same as a judge having entered a final divorce judgment. The available reports do not establish that the marriage has legally ended."
       ],
-      "verdict": "The override is confirmed. It does not establish wrongdoing by any person mentioned in the records, and implementation remains developing.",
+      "verdict": "Reported court-document update, not confirmation of a final divorce. Both cited outlets attribute the settlement reporting to TMZ.",
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/"
+          "name": "AllHipHop",
+          "url": "https://allhiphop.com/news/ray-j-princess-love-divorce-judgment-december-21/"
+        },
+        {
+          "name": "Just Jared",
+          "url": "https://www.justjared.com/2026/12/21/ray-j-princess-love-divorce-settlement-fourth-filing/"
         }
       ]
     },
@@ -257,6 +613,112 @@
         {
           "name": "Reuters",
           "url": "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/"
+        }
+      ]
+    },
+    {
+      "id": "seahawks-eagles",
+      "date": "2026-12-19",
+      "sections": [
+        "sports"
+      ],
+      "category": "NFL • SATURDAY",
+      "title": "Seattle Seahawks at Philadelphia Eagles",
+      "status": "VERIFIED",
+      "summary": "Sam Darnold threw touchdown passes to Jaxon Smith-Njigba and Cooper Kupp as Seattle rallied for its third straight victory.",
+      "body": [
+        "The Seahawks did not take the lead until the fourth quarter. Darnold finished with a passer rating of 121.3 and more than 200 passing yards.",
+        "Seattle improved to 9–5 while Philadelphia dropped to 4–10, according to the NFL's Saturday recap."
+      ],
+      "verdict": "Final score verified by the league.",
+      "sources": [
+        {
+          "name": "NFL",
+          "url": "https://fantasy-www.nfl.com/news/saturday-week-15-doubleheader-what-we-learned-from-seahawks-eagles-bears-bills"
+        }
+      ],
+      "score": {
+        "away": "Seattle Seahawks",
+        "awayPoints": 25,
+        "home": "Philadelphia Eagles",
+        "homePoints": 17,
+        "result": "FINAL"
+      }
+    },
+    {
+      "id": "sza-toliver",
+      "date": "2026-12-19",
+      "sections": [
+        "gossip",
+        "claims",
+        "hiphop"
+      ],
+      "category": "SZA • DON TOLIVER",
+      "title": "SZA Hints at a Full Don Toliver Album",
+      "status": "UNCONFIRMED",
+      "summary": "SZA appeared to endorse a fan's suggestion for a joint album. A project title, release date and formal announcement remain unconfirmed.",
+      "body": [
+        "AllHipHop reported that SZA responded affirmatively to a fan's Threads comment about a collaborative album. The artists' song MSG reached the top of Billboard's Hot R&B/Hip-Hop Songs chart dated December 19.",
+        "The online reply suggests interest or work in progress, but it does not provide a release schedule or confirm a completed project."
+      ],
+      "verdict": "Verified: SZA's reported public reply and the chart result. Unconfirmed: an official album release.",
+      "sources": [
+        {
+          "name": "Billboard",
+          "url": "https://ca.billboard.com/music/rb-hip-hop/sza-don-toliver-album-tease-1236410346/"
+        },
+        {
+          "name": "AllHipHop",
+          "url": "https://allhiphop.com/news/sza-don-toliver-joint-album-threads/"
+        },
+        {
+          "name": "AllHipHop chart report",
+          "url": "https://allhiphop.com/news/don-toliver-sza-msg-lisa-lisa-sample-no-1/"
+        }
+      ]
+    },
+    {
+      "id": "ugod",
+      "date": "2026-12-19",
+      "sections": [
+        "hiphop"
+      ],
+      "category": "WU-TANG CLAN • U-GOD",
+      "title": "U-God Prepares First Solo Album Since 2018",
+      "status": "REPORTED",
+      "summary": "The Wu-Tang veteran returned with music and announced plans for Stinger, his first solo studio album in eight years.",
+      "body": [
+        "AllHipHop reported the artist's plans for Stinger and a run of up to seven singles ahead of the album.",
+        "The announced rollout is a plan, not confirmation that all singles or the album will arrive on a particular date."
+      ],
+      "verdict": "Reported artist announcement; release details can change.",
+      "sources": [
+        {
+          "name": "AllHipHop",
+          "url": "https://allhiphop.com/news/u-god-new-solo-album-stinger-rock-so-many/"
+        }
+      ]
+    },
+    {
+      "id": "gta-curry",
+      "date": "2026-12-19",
+      "sections": [
+        "gaming",
+        "entertainment"
+      ],
+      "category": "GTA VI • DENZEL CURRY",
+      "title": "Denzel Curry Talks About His GTA VI Character",
+      "status": "REPORTED",
+      "summary": "VICE reported that Curry discussed comedy and hip-hop influences on his character DWNPLY.",
+      "body": [
+        "The December 19 interview coverage identifies Bernie Mac, Trick Daddy and Young Thug as inspirations for Curry's portrayal.",
+        "The discussion concerns a character and the artist's creative process. It is not evidence of any new DLC, expansion or future game announcement."
+      ],
+      "verdict": "Reported interview; no expansion announcement established by this source.",
+      "sources": [
+        {
+          "name": "VICE",
+          "url": "https://www.vice.com/en/article/what-do-bernie-mac-trick-daddy-and-young-thug-have-in-common-they-all-helped-inspire-a-gta-vi-character/"
         }
       ]
     },
@@ -309,194 +771,6 @@
       ]
     },
     {
-      "id": "washington-houston",
-      "date": "2026-12-13",
-      "sections": [
-        "sports"
-      ],
-      "category": "NFL • WEEK 14",
-      "title": "Houston Texans at Washington Commanders",
-      "status": "VERIFIED",
-      "summary": "Jacory Croskey-Merritt rushed for 130 yards; Drew Stevens delivered the overtime winner.",
-      "body": [
-        "Washington rallied from 19–13 when Sonny Styles' interception set up Jayden Daniels' touchdown pass to John Bates. A blocked extra point left the teams level.",
-        "Daniels gained 75 rushing yards, including a 29-yard run in overtime that helped position Stevens for a 35-yard winning kick."
-      ],
-      "verdict": "Final score verified with the Commanders' official recap, NFL's game page and Reuters' reporting.",
-      "sources": [
-        {
-          "name": "Washington Commanders",
-          "url": "https://www.commanders.com/news/instant-analysis-commanders-texans-week-14"
-        },
-        {
-          "name": "NFL Pro",
-          "url": "https://pro.nfl.com/games/game/ac4122e2-4feb-11f1-abca-2c54536568a9"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/sports/nfl/commanders-rally-past-snake-bitten-texans-ot--flm-2026-12-13/"
-        }
-      ],
-      "score": {
-        "away": "Houston Texans",
-        "awayPoints": 19,
-        "home": "Washington Commanders",
-        "homePoints": 22,
-        "result": "FINAL/OT"
-      }
-    },
-    {
-      "id": "niners-chargers",
-      "date": "2026-12-17",
-      "sections": [
-        "sports"
-      ],
-      "category": "NFL • THURSDAY NIGHT",
-      "title": "San Francisco 49ers at Los Angeles Chargers",
-      "status": "VERIFIED",
-      "summary": "Christian McCaffrey recorded 113 receiving yards, including a 50-yard touchdown catch; San Francisco improved to 13–1.",
-      "body": [
-        "San Francisco built a three-touchdown advantage after halftime and held off Los Angeles' fourth-quarter scoring. Brock Purdy guided an offense that topped 400 total yards.",
-        "The 49ers' defense sacked Justin Herbert four times. McCaffrey, George Kittle and Kyle Juszczyk each caught a touchdown pass."
-      ],
-      "verdict": "Final score and highlights from NFL's official report.",
-      "sources": [
-        {
-          "name": "NFL",
-          "url": "https://fantasy-www.nfl.com/news/niners-chargers-on-thursday-night-football-what-we-learned-from-san-francisco-s-31-21-win-over-los-angeles"
-        },
-        {
-          "name": "NFL team postgame notes",
-          "url": "https://static.clubs.nfl.com/image/upload/chargers/lkghd6omeypqyg74e3va"
-        }
-      ],
-      "score": {
-        "away": "San Francisco 49ers",
-        "awayPoints": 31,
-        "home": "Los Angeles Chargers",
-        "homePoints": 21,
-        "result": "FINAL"
-      }
-    },
-    {
-      "id": "seahawks-eagles",
-      "date": "2026-12-19",
-      "sections": [
-        "sports"
-      ],
-      "category": "NFL • SATURDAY",
-      "title": "Seattle Seahawks at Philadelphia Eagles",
-      "status": "VERIFIED",
-      "summary": "Sam Darnold threw touchdown passes to Jaxon Smith-Njigba and Cooper Kupp as Seattle rallied for its third straight victory.",
-      "body": [
-        "The Seahawks did not take the lead until the fourth quarter. Darnold finished with a passer rating of 121.3 and more than 200 passing yards.",
-        "Seattle improved to 9–5 while Philadelphia dropped to 4–10, according to the NFL's Saturday recap."
-      ],
-      "verdict": "Final score verified by the league.",
-      "sources": [
-        {
-          "name": "NFL",
-          "url": "https://fantasy-www.nfl.com/news/saturday-week-15-doubleheader-what-we-learned-from-seahawks-eagles-bears-bills"
-        }
-      ],
-      "score": {
-        "away": "Seattle Seahawks",
-        "awayPoints": 25,
-        "home": "Philadelphia Eagles",
-        "homePoints": 17,
-        "result": "FINAL"
-      }
-    },
-    {
-      "id": "knicks-wizards",
-      "date": "2026-12-18",
-      "sections": [
-        "sports"
-      ],
-      "category": "NBA • WASHINGTON",
-      "title": "New York Knicks at Washington Wizards",
-      "status": "VERIFIED",
-      "summary": "Washington ended a three-game losing streak. Alex Sarr and Kyshawn George scored 18 each; Jalen Brunson led New York with 28.",
-      "body": [
-        "George also contributed six rebounds and six assists. Karl-Anthony Towns recorded 23 points and 15 rebounds for New York.",
-        "The Wizards withstood New York's late comeback and won by three at Capital One Arena."
-      ],
-      "verdict": "Final score verified by NBA's recap and game statistics.",
-      "sources": [
-        {
-          "name": "NBA recap",
-          "url": "https://www.nba.com/watch/video/game-recap-wizards-108-knicks-105-dec-18"
-        },
-        {
-          "name": "NBA game analysis",
-          "url": "https://www.nba.com/game/nyk-vs-was-0022600386/blueprint"
-        }
-      ],
-      "score": {
-        "away": "New York Knicks",
-        "awayPoints": 105,
-        "home": "Washington Wizards",
-        "homePoints": 108,
-        "result": "FINAL"
-      }
-    },
-    {
-      "id": "jazz-celtics",
-      "date": "2026-12-18",
-      "sections": [
-        "sports"
-      ],
-      "category": "NBA • BOSTON",
-      "title": "Utah Jazz at Boston Celtics",
-      "status": "VERIFIED",
-      "summary": "Jayson Tatum put up 35 points and 11 assists as Boston made 28 three-pointers.",
-      "body": [
-        "Boston defeated Utah by 15 in a game in which the Celtics led by as many as 39 points.",
-        "The result extended Boston's winning streak to eight. Their 28 makes from beyond the arc came within one of the league record."
-      ],
-      "verdict": "Final score and performance verified by NBA's published recap.",
-      "sources": [
-        {
-          "name": "NBA",
-          "url": "https://www.nba.com/game/uta-vs-bos-0022600387"
-        }
-      ],
-      "score": {
-        "away": "Utah Jazz",
-        "awayPoints": 129,
-        "home": "Boston Celtics",
-        "homePoints": 144,
-        "result": "FINAL"
-      }
-    },
-    {
-      "id": "fifty-mayweather",
-      "date": "2026-12-17",
-      "sections": [
-        "gossip",
-        "trending"
-      ],
-      "category": "50 CENT • FLOYD MAYWEATHER",
-      "title": "50 Cent and Floyd Mayweather Beef Lands in Federal Court",
-      "status": "ALLEGED",
-      "summary": "Mayweather filed a privacy lawsuit accusing 50 Cent of sharing private documents on social media. The long-running feud is now a legal dispute.",
-      "body": [
-        "The Los Angeles Times and Rolling Stone reported that Mayweather filed the civil case in Los Angeles on December 16. His complaint alleges that private passport and tax-related correspondence appeared in an Instagram post.",
-        "The existence of the lawsuit is confirmed by reporting based on the complaint. This newsroom will not reproduce personal documents, and the merits of the case remain unresolved."
-      ],
-      "verdict": "Verified: a civil complaint was filed. Alleged: the privacy violations described in it. No finding of liability is established.",
-      "sources": [
-        {
-          "name": "Los Angeles Times",
-          "url": "https://www.latimes.com/sports/story/2026-12-17/floyd-mayweather-sues-50-cent-over-instagram-post-passport-irs-letter"
-        },
-        {
-          "name": "Rolling Stone",
-          "url": "https://ca.rollingstone.com/music/50-cent-floyd-mayweather-jr-passport-irs-trolling-lawsuit/"
-        }
-      ]
-    },
-    {
       "id": "lizzo-freedia",
       "date": "2026-12-18",
       "sections": [
@@ -520,38 +794,6 @@
         {
           "name": "AllHipHop",
           "url": "https://allhiphop.com/news/big-freedia-sues-lizzo-bounce-hook-tv-sample/"
-        }
-      ]
-    },
-    {
-      "id": "sza-toliver",
-      "date": "2026-12-19",
-      "sections": [
-        "gossip",
-        "claims",
-        "hiphop"
-      ],
-      "category": "SZA • DON TOLIVER",
-      "title": "SZA Hints at a Full Don Toliver Album",
-      "status": "UNCONFIRMED",
-      "summary": "SZA appeared to endorse a fan's suggestion for a joint album. A project title, release date and formal announcement remain unconfirmed.",
-      "body": [
-        "AllHipHop reported that SZA responded affirmatively to a fan's Threads comment about a collaborative album. The artists' song MSG reached the top of Billboard's Hot R&B/Hip-Hop Songs chart dated December 19.",
-        "The online reply suggests interest or work in progress, but it does not provide a release schedule or confirm a completed project."
-      ],
-      "verdict": "Verified: SZA's reported public reply and the chart result. Unconfirmed: an official album release.",
-      "sources": [
-        {
-          "name": "Billboard",
-          "url": "https://ca.billboard.com/music/rb-hip-hop/sza-don-toliver-album-tease-1236410346/"
-        },
-        {
-          "name": "AllHipHop",
-          "url": "https://allhiphop.com/news/sza-don-toliver-joint-album-threads/"
-        },
-        {
-          "name": "AllHipHop chart report",
-          "url": "https://allhiphop.com/news/don-toliver-sza-msg-lisa-lisa-sample-no-1/"
         }
       ]
     },
@@ -601,77 +843,6 @@
         {
           "name": "AllHipHop",
           "url": "https://allhiphop.com/news/diddy-100-lawsuits-deonte-nash-trial-delay/"
-        }
-      ]
-    },
-    {
-      "id": "ugod",
-      "date": "2026-12-19",
-      "sections": [
-        "hiphop"
-      ],
-      "category": "WU-TANG CLAN • U-GOD",
-      "title": "U-God Prepares First Solo Album Since 2018",
-      "status": "REPORTED",
-      "summary": "The Wu-Tang veteran returned with music and announced plans for Stinger, his first solo studio album in eight years.",
-      "body": [
-        "AllHipHop reported the artist's plans for Stinger and a run of up to seven singles ahead of the album.",
-        "The announced rollout is a plan, not confirmation that all singles or the album will arrive on a particular date."
-      ],
-      "verdict": "Reported artist announcement; release details can change.",
-      "sources": [
-        {
-          "name": "AllHipHop",
-          "url": "https://allhiphop.com/news/u-god-new-solo-album-stinger-rock-so-many/"
-        }
-      ]
-    },
-    {
-      "id": "drake-future",
-      "date": "2026-12-17",
-      "sections": [
-        "hiphop"
-      ],
-      "category": "DRAKE • FUTURE",
-      "title": "Future Joins Drake's Holiday Livestream",
-      "status": "REPORTED",
-      "summary": "Future appeared during Drake's holiday stream after the pair had returned to making music together.",
-      "body": [
-        "AllHipHop reported the Wednesday-night appearance, following recent recorded collaborations including Future's November single Ya Hit.",
-        "The public appearance is a music and culture update; it does not establish any private relationship or future joint album."
-      ],
-      "verdict": "Reported public appearance; no new joint project confirmed.",
-      "sources": [
-        {
-          "name": "AllHipHop",
-          "url": "https://allhiphop.com/news/future-drake-holiday-kick-livestream/"
-        }
-      ]
-    },
-    {
-      "id": "avengers-dune",
-      "date": "2026-12-19",
-      "sections": [
-        "entertainment",
-        "trending"
-      ],
-      "category": "MARVEL • BOX OFFICE",
-      "title": "Avengers: Doomsday Breaks Opening-Day Record",
-      "status": "REPORTED",
-      "summary": "Industry reports put Friday's North American opening-day receipts at about $180 million, including previews. Dune: Part Three also opened this weekend.",
-      "body": [
-        "Boxoffice Pro's December 19 report put Doomsday's Friday result at approximately $180 million, with $75 million coming from previews. It projected a domestic opening weekend near $377 million.",
-        "Variety independently reported the record-setting $75 million preview figure. Weekend projections are not the same as final audited results."
-      ],
-      "verdict": "Reported opening-day figures; weekend total is an estimate pending final box-office reporting.",
-      "sources": [
-        {
-          "name": "Boxoffice Pro",
-          "url": "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/"
-        },
-        {
-          "name": "Variety",
-          "url": "https://au.variety.com/2026/film/news/avengers-doomsday-box-office-record-previews-43822/"
         }
       ]
     },
@@ -728,51 +899,6 @@
       ]
     },
     {
-      "id": "xbox-free-play",
-      "date": "2026-12-17",
-      "sections": [
-        "gaming"
-      ],
-      "category": "XBOX • FREE PLAY DAYS",
-      "title": "Xbox Announces Holiday Free Play Lineup",
-      "status": "VERIFIED",
-      "summary": "Xbox Wire announced a Free Play Days promotion including NBA 2K27, Palworld and Call of Duty: Modern Warfare 4.",
-      "body": [
-        "The December 17 Xbox announcement lists several games available through the limited-time promotion, including NBA 2K27 and Mega Man Legacy Collection 2.",
-        "Availability differs by title, subscription and promotional period. A free trial is not a permanent free game or ownership."
-      ],
-      "verdict": "Official Xbox announcement; check the promotion's title-specific restrictions and dates before downloading.",
-      "sources": [
-        {
-          "name": "Xbox Wire",
-          "url": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/"
-        }
-      ]
-    },
-    {
-      "id": "gta-curry",
-      "date": "2026-12-19",
-      "sections": [
-        "gaming",
-        "entertainment"
-      ],
-      "category": "GTA VI • DENZEL CURRY",
-      "title": "Denzel Curry Talks About His GTA VI Character",
-      "status": "REPORTED",
-      "summary": "VICE reported that Curry discussed comedy and hip-hop influences on his character DWNPLY.",
-      "body": [
-        "The December 19 interview coverage identifies Bernie Mac, Trick Daddy and Young Thug as inspirations for Curry's portrayal.",
-        "The discussion concerns a character and the artist's creative process. It is not evidence of any new DLC, expansion or future game announcement."
-      ],
-      "verdict": "Reported interview; no expansion announcement established by this source.",
-      "sources": [
-        {
-          "name": "VICE",
-          "url": "https://www.vice.com/en/article/what-do-bernie-mac-trick-daddy-and-young-thug-have-in-common-they-all-helped-inspire-a-gta-vi-character/"
-        }
-      ]
-    },
-    {
       "id": "marvel-apology-hoax",
       "date": "2026-12-18",
       "sections": [
@@ -815,6 +941,51 @@
         {
           "name": "Lead Stories",
           "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-the-new-york-times-did-not-publish-article-under-headline-how-every-classic-christmas-movie-perpetuates-white-supremacy.html"
+        }
+      ]
+    },
+    {
+      "id": "epstein-veto",
+      "date": "2026-12-17",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "category": "U.S. • CONGRESS",
+      "title": "Congress Overrides Trump's Epstein Files Veto",
+      "status": "VERIFIED",
+      "summary": "Both chambers voted overwhelmingly to override President Trump's veto of legislation seeking broader release of Jeffrey Epstein-related records.",
+      "body": [
+        "Reuters reported that the House voted 415–5 and the Senate 98–1 to override the veto on December 17. The legislation became law despite presidential opposition.",
+        "The measure creates an avenue for challenging limits on release of records. The attorney general indicated the Justice Department could challenge the law."
+      ],
+      "verdict": "The override is confirmed. It does not establish wrongdoing by any person mentioned in the records, and implementation remains developing.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/"
+        }
+      ]
+    },
+    {
+      "id": "drake-future",
+      "date": "2026-12-17",
+      "sections": [
+        "hiphop"
+      ],
+      "category": "DRAKE • FUTURE",
+      "title": "Future Joins Drake's Holiday Livestream",
+      "status": "REPORTED",
+      "summary": "Future appeared during Drake's holiday stream after the pair had returned to making music together.",
+      "body": [
+        "AllHipHop reported the Wednesday-night appearance, following recent recorded collaborations including Future's November single Ya Hit.",
+        "The public appearance is a music and culture update; it does not establish any private relationship or future joint album."
+      ],
+      "verdict": "Reported public appearance; no new joint project confirmed.",
+      "sources": [
+        {
+          "name": "AllHipHop",
+          "url": "https://allhiphop.com/news/future-drake-holiday-kick-livestream/"
         }
       ]
     }
