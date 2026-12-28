@@ -1,7 +1,42 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "clips": [
+    {
+      "id": "havana-cuba-us-strikes-video",
+      "date": "2026-12-28",
+      "published": "2026-12-28",
+      "category": "Caught on Camera",
+      "title": "Havana, Cuba: Smoke and Explosions Reported After U.S. Strikes",
+      "status": "DEVELOPING",
+      "summary": "Al Jazeera English's December 28 video report documents smoke and the reported sounds of explosions in Havana following confirmed U.S. military action against Cuba.",
+      "verdict": "Al Jazeera's official video report and independent Associated Press and Reuters coverage corroborate the strikes. The footage does not independently establish every claim about the damage or military objective.",
+      "attention": "Breaking international news; the official upload displayed approximately 3,976 views when indexed on December 28.",
+      "video": {
+        "name": "Al Jazeera English (verified official YouTube channel)",
+        "url": "https://www.youtube.com/watch?v=K3a3b_bE19A",
+        "provider": "youtube",
+        "id": "K3a3b_bE19A"
+      },
+      "sources": [
+        {
+          "name": "Al Jazeera English — official YouTube upload",
+          "url": "https://www.youtube.com/watch?v=K3a3b_bE19A"
+        },
+        {
+          "name": "Al Jazeera — original video report",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes"
+        },
+        {
+          "name": "Associated Press — full report",
+          "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
+        },
+        {
+          "name": "Reuters — Cuban state media confirmation",
+          "url": "https://www.reuters.com/world/americas/cuban-state-media-confirms-us-strikes-havana-port-2026-12-28/"
+        }
+      ]
+    },
     {
       "id": "lebron-bronny-christmas-history-video",
       "date": "2026-12-26",
@@ -312,5 +347,5 @@
       ]
     }
   ],
-  "featured": "lebron-bronny-christmas-history-video"
+  "featured": "havana-cuba-us-strikes-video"
 }
