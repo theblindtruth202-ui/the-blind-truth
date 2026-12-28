@@ -12,23 +12,40 @@
         "trending"
       ],
       "category": "BREAKING • WORLD",
-      "title": "Trump announces U.S. military strike against Cuba",
+      "title": "U.S. Launches Military Strikes on Havana, Cuba, as Tensions Escalate",
       "status": "DEVELOPING",
-      "summary": "President Donald Trump announced Monday that U.S. forces struck military facilities in Cuba. Independent reporting corroborates the operation, but its full effects remain unverified.",
+      "summary": "President Donald Trump confirmed U.S. military strikes in Cuba. Cuban authorities acknowledged damage and reported an injury, while condemning the operation as a violation of sovereignty.",
       "body": [
-        "A presidential statement released early December 28 described the operation as an effort to eliminate what the administration characterized as a Cuban offensive drone and missile program.",
-        "Reuters and CBS News reported the announcement and the military operation. The administration claims the strike succeeded; independent confirmation of the extent of damage and any casualties was not available at the time of publication.",
-        "The development marks a major escalation in relations between Washington and Havana. Questions about the legal basis for the operation and Cuba's response remain unresolved."
+        "The U.S. announced military action against Cuba on December 28. President Trump said the operation was intended to address what the administration describes as a Cuban military threat. Associated Press reported that the existence and scope of the program cited by Trump were not independently established.",
+        "Cuba's state-run newspaper Granma confirmed that facilities in Havana had been struck, according to Reuters. Cuban President Miguel Díaz-Canel reported infrastructure damage and one injured person. Cuban officials condemned the action and asserted the country's right to defend itself under international law.",
+        "The attack represents a serious escalation after months of U.S.–Cuba tensions and economic restrictions. The two governments have offered different accounts of the justification and legitimacy of the operation.",
+        "Al Jazeera English published footage showing the effects of the strikes in Havana, with smoke visible above the city. The full extent of damage and the administration's claims regarding the results have not yet been independently established."
       ],
-      "verdict": "The U.S. announcement and corroborating reporting establish a major development. Claims about the threat, destruction of weapons and overall success remain attributed to U.S. officials.",
+      "verdict": "U.S. and Cuban statements, Associated Press and Reuters reporting confirm the military action. The reported injury is attributed to Cuba's president; the claimed military threat, extent of destruction and full consequences remain developing.",
       "sources": [
+        {
+          "name": "Associated Press — full report",
+          "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
+        },
+        {
+          "name": "Reuters — Cuban state media confirmation",
+          "url": "https://www.reuters.com/world/americas/cuban-state-media-confirms-us-strikes-havana-port-2026-12-28/"
+        },
+        {
+          "name": "Associated Press — what is known",
+          "url": "https://apnews.com/article/b1a479a974d783f001f051354ef7a554"
+        },
+        {
+          "name": "Al Jazeera — original video report",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes"
+        },
+        {
+          "name": "Al Jazeera English — official YouTube upload",
+          "url": "https://www.youtube.com/watch?v=K3a3b_bE19A"
+        },
         {
           "name": "Presidential statement via White House press pool",
           "url": "https://bnonews.com/whpool/dIcy0thj"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
         },
         {
           "name": "CBS News",
