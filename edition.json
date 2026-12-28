@@ -12,20 +12,46 @@
         "trending"
       ],
       "category": "BREAKING • WORLD",
-      "title": "U.S. Launches Military Strikes on Havana, Cuba, as Tensions Escalate",
+      "title": "Cuba Cuts Diplomatic Ties With United States Following U.S. Strikes on Havana",
       "status": "DEVELOPING",
-      "summary": "President Donald Trump confirmed U.S. military strikes in Cuba. Cuban authorities acknowledged damage and reported an injury, while condemning the operation as a violation of sovereignty.",
+      "summary": "Cuba announced the end of its remaining diplomatic relations with the United States, the removal of U.S. diplomats and a halt to flights returning deported Cuban nationals after the confirmed U.S. military action in Havana.",
       "body": [
-        "The U.S. announced military action against Cuba on December 28. President Trump said the operation was intended to address what the administration describes as a Cuban military threat. Associated Press reported that the existence and scope of the program cited by Trump were not independently established.",
-        "Cuba's state-run newspaper Granma confirmed that facilities in Havana had been struck, according to Reuters. Cuban President Miguel Díaz-Canel reported infrastructure damage and one injured person. Cuban officials condemned the action and asserted the country's right to defend itself under international law.",
-        "The attack represents a serious escalation after months of U.S.–Cuba tensions and economic restrictions. The two governments have offered different accounts of the justification and legitimacy of the operation.",
-        "Al Jazeera English published footage showing the effects of the strikes in Havana, with smoke visible above the city. The full extent of damage and the administration's claims regarding the results have not yet been independently established."
+        "Cuban Foreign Minister Bruno Rodríguez announced on December 28 that his government was severing diplomatic relations with Washington and would require American diplomats to leave. Associated Press and Reuters independently reported the announcement. The countries had maintained limited diplomatic relations despite years of tensions.",
+        "Rodríguez also announced that Cuba would stop accepting U.S. flights returning deported Cuban nationals, according to reporting by Politico and The Wall Street Journal. The effect on pending immigration cases and future arrangements remains uncertain.",
+        "President Donald Trump confirmed the military action and described it as necessary to counter an alleged Cuban military threat. In subsequent remarks he left open the possibility of further action. Cuban President Miguel Díaz-Canel rejected the U.S. justification and said that Cuba sought to avoid escalation while reserving its right to defend itself. Associated Press noted that the threat alleged by Washington had not been independently established.",
+        "Cuban officials previously reported infrastructure damage and one injury. Both governments have presented different positions about the justification and legality of the operation. The full effects of the strikes have not been independently established.",
+        "The conflict has affected civilian air travel. The FAA imposed restrictions on U.S. operators, and Associated Press reported flight cancellations and delays across the region. European aviation authorities issued safety recommendations concerning Cuban airspace. Travelers should check their carriers and official advisories for current information, as restrictions may change.",
+        "Al Jazeera English's footage of smoke and reported explosions over Havana remains featured at the top of The Blind Truth. The diplomatic rupture and its implications for civilians, travel, immigration and regional stability make this a developing story."
       ],
-      "verdict": "U.S. and Cuban statements, Associated Press and Reuters reporting confirm the military action. The reported injury is attributed to Cuba's president; the claimed military threat, extent of destruction and full consequences remain developing.",
+      "verdict": "The military action and Cuba's announced diplomatic rupture are corroborated by Associated Press and Reuters; the announced suspension of deportation flights is documented by additional independent reporting. Cuba's account of injury and damage and the U.S. description of the alleged threat are attributed, not represented as independently verified findings. Future military or diplomatic actions remain uncertain.",
       "sources": [
         {
-          "name": "Associated Press — full report",
+          "name": "Associated Press — diplomatic rupture, updated report",
           "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
+        },
+        {
+          "name": "Reuters — developing diplomatic rupture and U.S. response",
+          "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
+        },
+        {
+          "name": "Politico — diplomatic ties and deportation flights",
+          "url": "https://www.politico.com/news/2026/12/28/cuba-suspends-diplomatic-relations-with-the-us-01228251"
+        },
+        {
+          "name": "The Wall Street Journal — Cuban foreign minister's announcement",
+          "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/cuba-breaks-off-diplomatic-ties-with-the-u-s--4nosE0VapDmhQ2HPNVI9"
+        },
+        {
+          "name": "Associated Press — Caribbean travel disruptions",
+          "url": "https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217"
+        },
+        {
+          "name": "European Union Aviation Safety Agency — civil aviation advisory",
+          "url": "https://www.easa.europa.eu/en/print/pdf/node/144756"
+        },
+        {
+          "name": "Associated Press — residents' reaction",
+          "url": "https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5"
         },
         {
           "name": "Reuters — Cuban state media confirmation",
