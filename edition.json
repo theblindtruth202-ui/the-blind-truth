@@ -1,9 +1,41 @@
 {
   "schemaVersion": 1,
-  "editionDate": "2026-12-27",
-  "lead": "lebron-bronny-christmas-history",
-  "feature": "nba-las-vegas-expansion",
+  "editionDate": "2026-12-28",
+  "lead": "us-cuba-strike-dec28",
+  "feature": "lebron-bronny-christmas-history",
   "articles": [
+    {
+      "id": "us-cuba-strike-dec28",
+      "date": "2026-12-28",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "category": "BREAKING • WORLD",
+      "title": "Trump announces U.S. military strike against Cuba",
+      "status": "DEVELOPING",
+      "summary": "President Donald Trump announced Monday that U.S. forces struck military facilities in Cuba. Independent reporting corroborates the operation, but its full effects remain unverified.",
+      "body": [
+        "A presidential statement released early December 28 described the operation as an effort to eliminate what the administration characterized as a Cuban offensive drone and missile program.",
+        "Reuters and CBS News reported the announcement and the military operation. The administration claims the strike succeeded; independent confirmation of the extent of damage and any casualties was not available at the time of publication.",
+        "The development marks a major escalation in relations between Washington and Havana. Questions about the legal basis for the operation and Cuba's response remain unresolved."
+      ],
+      "verdict": "The U.S. announcement and corroborating reporting establish a major development. Claims about the threat, destruction of weapons and overall success remain attributed to U.S. officials.",
+      "sources": [
+        {
+          "name": "Presidential statement via White House press pool",
+          "url": "https://bnonews.com/whpool/dIcy0thj"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+        }
+      ]
+    },
     {
       "id": "lebron-bronny-christmas-history",
       "date": "2026-12-26",
