@@ -1,9 +1,42 @@
 {
   "schemaVersion": 1,
-  "editionDate": "2026-12-28",
+  "editionDate": "2026-12-29",
   "lead": "us-cuba-strike-dec28",
-  "feature": "lebron-bronny-christmas-history",
+  "feature": "davis-green-trade-dec29",
   "articles": [
+    {
+      "id": "davis-green-trade-dec29",
+      "date": "2026-12-29",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "sportsType": "news",
+      "category": "BREAKING • SPORTS",
+      "title": "Warriors and Wizards Agree to Anthony Davis–Draymond Green Trade, Reports Say",
+      "status": "DEVELOPING",
+      "summary": "Washington and Golden State have reportedly reached a deal centered on Anthony Davis and Draymond Green, with league approval still pending.",
+      "body": [
+        "Associated Press and NBC Sports independently cited people familiar with the agreement on December 29. Davis would join Stephen Curry in Golden State, while Washington would receive Green, Kristaps Porzingis and Moses Moody.",
+        "ESPN reported that an unprotected 2032 first-round selection is also included. Green helped Golden State win four championships; Davis won a championship with the Lakers in 2020.",
+        "The transaction could still be expanded or revised before league approval. Neither club's formal confirmation was established at the time of this update."
+      ],
+      "verdict": "Multiple credible reports corroborate the proposed transaction. It is not yet an officially completed trade.",
+      "sources": [
+        {
+          "name": "Associated Press via CBS News",
+          "url": "https://www.cbsnews.com/sanfrancisco/news/warriors-wizards-trade-anthony-davis-draymond-green/"
+        },
+        {
+          "name": "NBC Sports",
+          "url": "https://www.nbcsports.com/nba/news/blockbuster-washington-to-trade-anthony-davis-to-golden-state-for-draymond-green-first-round-pick"
+        },
+        {
+          "name": "ESPN original reporting",
+          "url": "https://www.youtube.com/watch?v=hgsCXH8kqRw"
+        }
+      ]
+    },
     {
       "id": "us-cuba-strike-dec28",
       "date": "2026-12-28",
