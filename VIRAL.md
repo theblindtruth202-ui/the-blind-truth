@@ -8,7 +8,7 @@ Owner authorized hourly publishing and, on December 21, 2026, requested videos p
 4. Use schema below. Preserve eligible, playable prior clips, remove expired or confirmed broken embeds, deduplicate URL, ID, category overlap, footage and event. Enforce 14 calendar days for both published and substantive review dates in Eastern time. Do not re-date stale news. Keep maximum 60 clips (prefer 10–20). Don't publish routine clips purely as filler.
 5. Validate with `node viral-check.cjs YYYY-MM-DD` or equivalent and check source, evidence, dates, allowed provider/ID/URL match, diff and source credits. Re-fetch SHA immediately before write; merge concurrent changes or stop. Commit only valid viral.json to main and read back exact content. Never add arbitrary iframe HTML, script, arbitrary embed URL, or copied media. No changes if no qualifying clip or removal.
 6. Keep normal news and breaking-news feeds independent. Report real blockers without pretending a publication. Standing permission covers eligible clips.
-7. Verify live homepage/served feed and, when possible, actual rendered players. Report committed versus live honestly. Notify owner only for meaningful published changes or real blockers. Do not send repeat notifications for unchanged checks.
+7. Verify the official live homepage (https://theblindtruth.news/) and/or its served feed and, when possible, actual rendered players. Report committed versus live honestly. Notify owner only for meaningful published changes or real blockers. Do not send repeat notifications for unchanged checks.
 
 ## version 2 feed schema
 `{schemaVersion:2,updated:"YYYY-MM-DD",clips:[{id,date,published,category,title,status,summary,verdict,attention,video:{name,url,provider,id},sources:[{name,url}]}]}`
