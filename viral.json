@@ -1,7 +1,104 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "clips": [
+    {
+      "id": "wire-harlem-reunion-police-call",
+      "date": "2026-12-29",
+      "published": "2026-12-28",
+      "category": "Street & Culture",
+      "title": "The Wire Cast Reunion: Maestro Harrell Responds to Harlem Police Call",
+      "status": "REPORTED",
+      "summary": "A reunion photo shoot involving cast members from The Wire drew a confrontation in Harlem. The Shade Room's official video covers the incident, and actor Maestro Harrell discussed the experience in a follow-up interview.",
+      "verdict": "The Shade Room and independent entertainment coverage report the encounter and the crew's completion of the shoot. The video documents a confrontation; it does not establish every claim about property permissions or anyone's intent.",
+      "attention": "The Shade Room's verified channel listing displayed approximately 1,181 views when checked on December 29.",
+      "video": {
+        "name": "The Shade Room (official YouTube upload)",
+        "url": "https://www.youtube.com/watch?v=LYPceKFfFto",
+        "provider": "youtube",
+        "id": "LYPceKFfFto"
+      },
+      "sources": [
+        {
+          "name": "The Shade Room — official video",
+          "url": "https://www.youtube.com/watch?v=LYPceKFfFto"
+        },
+        {
+          "name": "The Shade Room — Harrell interview",
+          "url": "https://theshaderoom.com/the-wire-actors-maestro-harrell-exclusive-response-julito-mccullum-jermaine-crawford-tristan-wilds-harlem/"
+        },
+        {
+          "name": "Entertainment Weekly — independent reporting",
+          "url": "https://ew.com/the-wire-reunion-photoshoot-halted-after-woman-calls-police-12427542"
+        }
+      ]
+    },
+    {
+      "id": "jake-1090-fredo-bang-melly-retrial",
+      "date": "2026-12-29",
+      "published": "2026-12-29",
+      "category": "Street & Culture",
+      "title": "1090 Jake Discusses Fredo Bang and the YNW Melly Retrial",
+      "status": "DEVELOPING",
+      "summary": "In an official VladTV interview, 1090 Jake discusses Fredo Bang's role as a witness in the pending YNW Melly case, including the dispute over whether he must answer prosecutors' questions.",
+      "verdict": "Courtroom reporting confirms a December 18 order requiring Fredo Bang to answer prosecutors' pretrial questions. His attorney has requested reconsideration. The interview is commentary, not a finding of guilt or confirmation of a trial outcome.",
+      "attention": "The verified VladTV listing displayed approximately 2,014 views when checked on December 29.",
+      "video": {
+        "name": "VladTV (djvlad official YouTube upload)",
+        "url": "https://www.youtube.com/watch?v=Agvs8wpKSI0",
+        "provider": "youtube",
+        "id": "Agvs8wpKSI0"
+      },
+      "sources": [
+        {
+          "name": "VladTV — official interview",
+          "url": "https://www.youtube.com/watch?v=Agvs8wpKSI0"
+        },
+        {
+          "name": "Meghann Cuniff — courtroom footage",
+          "url": "https://www.youtube.com/watch?v=85bogxO8L20"
+        },
+        {
+          "name": "AllHipHop — hearing report",
+          "url": "https://allhiphop.com/news/fredo-bang-prosecutors-ynw-melly-case/"
+        },
+        {
+          "name": "AllHipHop — reconsideration request",
+          "url": "https://allhiphop.com/news/fredo-bang-ynw-melly-questioning-reconsideration/"
+        }
+      ]
+    },
+    {
+      "id": "dmv-noreaster-power-outages-dec29",
+      "date": "2026-12-29",
+      "published": "2026-12-28",
+      "category": "Caught on Camera",
+      "title": "Nor'easter Leaves DMV Communities Without Power",
+      "status": "VERIFIED",
+      "summary": "ABC7/WJLA reports on utility crews responding as a powerful coastal storm brings heavy rain, damaging winds and electricity outages to Maryland and Northern Virginia.",
+      "verdict": "ABC7 and FOX 5 DC independently report regional outages, storm damage and utility recovery work. The situation continued to change as crews restored service; outage counts are time-sensitive.",
+      "attention": "Regional public-safety reporting; the original ABC7 upload showed approximately 255 views when indexed. No claim of viral reach.",
+      "video": {
+        "name": "ABC 7 News - WJLA (official YouTube upload)",
+        "url": "https://www.youtube.com/watch?v=RwQZN_kJJgI",
+        "provider": "youtube",
+        "id": "RwQZN_kJJgI"
+      },
+      "sources": [
+        {
+          "name": "ABC7/WJLA — official on-location report",
+          "url": "https://www.youtube.com/watch?v=RwQZN_kJJgI"
+        },
+        {
+          "name": "FOX 5 DC — outage reporting",
+          "url": "https://www.fox5dc.com/news/dmv-power-outages-noreaster-dominion-pepco-potomac-edison-smeco"
+        },
+        {
+          "name": "FOX 5 DC — recovery and weather context",
+          "url": "https://www.fox5dc.com/news/dc-region-recovers-from-record-rain-58-mph-gusts-quieter-new-years-weather-moves"
+        }
+      ]
+    },
     {
       "id": "havana-cuba-us-strikes-video",
       "date": "2026-12-28",
