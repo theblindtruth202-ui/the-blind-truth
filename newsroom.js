@@ -55,6 +55,10 @@
         if (!s || !str(s.name) || !str(s.url)) return true;
         try { const u = new URL(s.url); return u.protocol !== "https:" || !u.hostname.includes(".") || !!u.username || !!u.password; } catch {return true;}
       })) fail(label+": invalid or missing source links");
+      if (a.video!==undefined) {
+        const v=a.video;
+        if (!v || v.provider!=="youtube" || typeof v.id!=="string" || !/^[A-Za-z0-9_-]{11}$/.test(v.id) || !str(v.title) || !Number.isInteger(v.start) || v.start<0 || !Number.isInteger(v.end) || v.end<=v.start) fail(label+": invalid video excerpt");
+      }
       if (a.sportsType!==undefined && (a.sportsType!=="news" || a.score || !Array.isArray(a.sections) || a.sections.includes("sports"))) fail(label+": invalid off-court sports news marker");
       if (Array.isArray(a.sections) && a.sections.includes("sports")) {
         const s = a.score;
@@ -101,11 +105,11 @@
     nodes.push(date,create(doc,mode==="lead"?"h1":mode==="feature"?"h2":"h3","",a.title));
     if(a.score)nodes.push(create(doc,"div","scoreline",scoreText(a.score)));
     nodes.push(create(doc,"p","",a.summary));
-    const action=a.score?"GAME HIGHLIGHTS":mode==="lead"?"READ FULL STORY":"READ STORY";
+    const action=a.video?"READ STORY & WATCH VIDEO":a.score?"GAME HIGHLIGHTS":mode==="lead"?"READ FULL STORY":"READ STORY";
     const read=create(doc,"button","read-button",action+" →");
     read.type="button";read.setAttribute("aria-label",action+": "+a.title);
     read.setAttribute("aria-haspopup","dialog");read.setAttribute("aria-controls","news-"+a.id);
-    read.addEventListener("click",()=>{const dialog=doc.getElementById("news-"+a.id);if(dialog&&!dialog.open)dialog.showModal();});
+    read.addEventListener("click",()=>{const dialog=doc.getElementById("news-"+a.id);if(dialog&&!dialog.open){dialog.showModal();const frame=dialog.querySelector("iframe[data-video-src]");if(frame&&!frame.getAttribute("src"))frame.src=frame.dataset.videoSrc;}});
     nodes.push(read);return nodes;
   }
   function articleDialog(doc,a) {
@@ -118,6 +122,21 @@
     wrap.append(close,create(doc,"div","category",a.category),status(doc,a),create(doc,"div","edition-dialog-date",displayDate(a.date,true)),title,create(doc,"p","article-intro",a.summary));
     const body=create(doc,"div","article-body");
     if(a.score)body.append(create(doc,"div","scoreline",scoreText(a.score)));
+    if(a.video){
+      const v=a.video;
+      body.append(create(doc,"h3","","Watch the original podcast excerpt"));
+      const media=create(doc,"div","viral-media");
+      const frame=create(doc,"iframe");
+      frame.title=v.title;frame.loading="lazy";frame.referrerPolicy="strict-origin-when-cross-origin";
+      frame.allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share";frame.allowFullscreen=true;
+      frame.dataset.videoSrc="https://www.youtube-nocookie.com/embed/"+v.id+"?start="+v.start+"&end="+v.end+"&rel=0";
+      media.append(frame);body.append(media);
+      const fallback=create(doc,"a","source-link","Watch the original video on YouTube →");
+      fallback.href="https://www.youtube.com/watch?v="+v.id+"&t="+v.start+"s";fallback.target="_blank";fallback.rel="noopener noreferrer";
+      const caption=create(doc,"p","","Original publisher's video; plays the selected excerpt. If the embed cannot load, use the source link.");
+      body.append(caption,fallback);
+      dialog.addEventListener("close",()=>frame.removeAttribute("src"));
+    }
     for(const p of a.body)body.append(create(doc,"p","",p));
     const verdict=create(doc,"div","verdict");verdict.append(create(doc,"strong","",a.status+": "),doc.createTextNode(a.verdict));
     body.append(verdict);
