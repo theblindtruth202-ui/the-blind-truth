@@ -62,14 +62,30 @@ function makeMedia(doc,c,eager=false){
  help.append(summary,note,retry,watch);
  return [media,help];
 }
-function card(doc,c){
- const a=elem(doc,"article","story-card viral-card");a.dataset.clipId=c.id;
- const head=elem(doc,"div","category",c.category);const status=elem(doc,"span","status "+STATUSES[c.status],c.status);
- const time=elem(doc,"time","story-date","CLIP / FIRST COVERAGE: "+c.published+" • REVIEW: "+c.date);time.dateTime=c.date;
- a.append(head,status,time,elem(doc,"h3","",c.title));
- a.append(...makeMedia(doc,c));
- a.append(elem(doc,"p","",c.summary),elem(doc,"p","viral-context",c.status+": "+c.verdict),elem(doc,"p","story-date",c.attention));
- a.append(elem(doc,"p","viral-credit","Video: "+c.video.name+" • Sources: "+c.sources.map(s=>s.name).join(" · ")));return a;
+function clipDetails(doc,c){
+ const a=elem(doc,"article","viral-now");a.dataset.clipId=c.id;
+ a.append(...makeMedia(doc,c,true));
+ const meta=elem(doc,"div","viral-now-meta");
+ const time=elem(doc,"time","story-date",c.published+" • "+c.category);time.dateTime=c.published;
+ meta.append(elem(doc,"span","status "+STATUSES[c.status],c.status),time);
+ const title=elem(doc,"h3","viral-now-title",c.title);title.tabIndex=-1;
+ a.append(meta,title,elem(doc,"p","",c.summary),elem(doc,"p","viral-context",c.status+": "+c.verdict),elem(doc,"p","story-date",c.attention));
+ a.append(elem(doc,"p","viral-credit","Video: "+c.video.name+" • Sources: "+c.sources.map(s=>s.name).join(" · ")));
+ return a;
+}
+function queueItem(doc,c,isCurrent,onSelect){
+ const item=elem(doc,"button","viral-queue-item");item.type="button";item.dataset.clipId=c.id;
+ item.setAttribute("aria-current",String(isCurrent));
+ item.setAttribute("aria-label",(isCurrent?"Currently selected: ":"Select video: ")+c.title);
+ const thumb=elem(doc,"span","viral-thumb");thumb.setAttribute("aria-hidden","true");
+ if(c.video.provider==="youtube"){
+  const img=elem(doc,"img");img.alt="";img.loading="lazy";img.src="https://i.ytimg.com/vi/"+c.video.id+"/mqdefault.jpg";img.referrerPolicy="no-referrer";
+  img.addEventListener("error",()=>{img.hidden=true});thumb.append(img);
+ }
+ thumb.append(elem(doc,"span","viral-thumb-play","▶"));
+ const info=elem(doc,"span","viral-queue-info");
+ info.append(elem(doc,"strong","",c.title),elem(doc,"span","viral-queue-meta",c.category+" • "+c.published),elem(doc,"span","viral-queue-status",c.status+(isCurrent?" · SELECTED":"")));
+ item.append(thumb,info);item.addEventListener("click",()=>onSelect(c.id));return item;
 }
 function renderFeatured(doc,feed,active){
  const slot=doc.getElementById("featured-video");if(!slot)return;
@@ -87,10 +103,66 @@ function render(doc,feed,date=today()){
  const grid=doc.getElementById("viral-grid"),filters=doc.getElementById("viral-filters"),label=doc.getElementById("viral-date");
  const active=feed.clips.filter(c=>fresh(c,date)).sort((a,b)=>b.date.localeCompare(a.date));
  renderFeatured(doc,feed,active);
- let selected="All";
- const buttons=["All",...CATEGORIES].map(c=>{const b=elem(doc,"button","viral-filter",c);b.type="button";b.addEventListener("click",()=>{selected=c;draw()});return b});
- function draw(){buttons.forEach((b,i)=>b.setAttribute("aria-pressed",String(["All",...CATEGORIES][i]===selected)));const shown=active.filter(c=>selected==="All"||c.category===selected);grid.replaceChildren(...(shown.length?shown.map(c=>card(doc,c)):[elem(doc,"p","edition-placeholder","No current clips in this category. Check back for new videos.")]))}
- filters.replaceChildren(...buttons);label.textContent="UPDATED "+feed.updated+" • CHECKED HOURLY";draw();return active.length;
+ let selected="All", query="", current=active.find(c=>c.id===feed.featured)?.id||active[0]?.id;
+ const folders=elem(doc,"div","viral-folder-grid");
+ const categories=["All",...CATEGORIES];
+ const buttons=categories.map(category=>{
+  const count=active.filter(c=>category==="All"||c.category===category).length;
+  const b=elem(doc,"button","viral-filter");b.type="button";
+  const icon=elem(doc,"span","viral-folder-icon",category==="All"?"▤":"▰");icon.setAttribute("aria-hidden","true");
+  b.append(icon,elem(doc,"span","viral-folder-name",category==="All"?"All videos":category),elem(doc,"span","viral-folder-count",count+" "+(count===1?"video":"videos")));
+  b.addEventListener("click",()=>{selected=category;draw()});return b;
+ });
+ folders.append(...buttons);
+ const folderHead=elem(doc,"h3","viral-subhead","Video playlists");
+ const search=elem(doc,"input","viral-search");search.type="search";search.placeholder="Search videos";search.id="viral-search";
+ const searchLabel=elem(doc,"label","viral-search-label","Search videos");searchLabel.setAttribute("for","viral-search");
+ const searchWrap=elem(doc,"div","viral-search-wrap");searchWrap.append(searchLabel,search);
+ const playerPanel=elem(doc,"div","viral-player-panel");
+ const queuePanel=elem(doc,"section","viral-queue-panel");queuePanel.setAttribute("aria-labelledby","viral-queue-heading");
+ const queueHeading=elem(doc,"h3","viral-subhead","Up next");queueHeading.id="viral-queue-heading";
+ const countLabel=elem(doc,"p","viral-queue-count");countLabel.setAttribute("aria-live","polite");
+ const queue=elem(doc,"div","viral-queue-list");
+ queuePanel.append(queueHeading,countLabel,queue);
+ const layout=elem(doc,"div","viral-hub");layout.append(playerPanel,queuePanel);
+ const announcement=elem(doc,"p","viral-sr-only");announcement.setAttribute("role","status");announcement.setAttribute("aria-live","polite");
+ grid.replaceChildren(layout,announcement);
+ filters.replaceChildren(folderHead,folders,searchWrap);
+ search.addEventListener("input",()=>{query=search.value.trim().toLowerCase();draw()});
+ label.textContent="UPDATED "+feed.updated+" • CHECKED HOURLY";
+ function visible(){return active.filter(c=>(selected==="All"||c.category===selected)&&(!query||[c.title,c.category,c.video.name,c.summary,c.status].join(" ").toLowerCase().includes(query)))}
+ let renderedId=null;
+ function select(id){current=id;draw(true)}
+ function draw(focusTitle=false){
+  buttons.forEach((b,i)=>b.setAttribute("aria-pressed",String(categories[i]===selected)));
+  const shown=visible();
+  if(!shown.some(c=>c.id===current))current=shown[0]?.id;
+  const index=shown.findIndex(c=>c.id===current);
+  const clip=shown[index];
+  countLabel.textContent=(selected==="All"?"All videos":selected)+" · "+shown.length+" "+(shown.length===1?"video":"videos");
+  queue.replaceChildren(...shown.map(c=>queueItem(doc,c,c.id===current,select)));
+  if(!shown.length)queue.append(elem(doc,"p","edition-placeholder","No videos match this playlist or search."));
+  if(!clip){
+   playerPanel.replaceChildren(elem(doc,"p","edition-placeholder","No current videos to play."));renderedId=null;return;
+  }
+  if(renderedId!==clip.id){
+   const details=clipDetails(doc,clip);playerPanel.replaceChildren(details);
+   announcement.textContent="Selected video: "+clip.title;renderedId=clip.id;
+  }
+  // Keep the current iframe loaded when filtering without changing the selection.
+  const details=playerPanel.firstElementChild;
+  if(details){
+   let controls=details.querySelector(".viral-nav-controls");
+   if(!controls){controls=elem(doc,"div","viral-nav-controls");details.append(controls)}
+   const previous=elem(doc,"button","viral-nav-button","‹ Previous video");previous.type="button";previous.disabled=index<=0;
+   const next=elem(doc,"button","viral-nav-button","Next video ›");next.type="button";next.disabled=index>=shown.length-1;
+   previous.addEventListener("click",()=>{if(index>0)select(shown[index-1].id)});
+   next.addEventListener("click",()=>{if(index<shown.length-1)select(shown[index+1].id)});
+   controls.replaceChildren(previous,elem(doc,"span","viral-nav-position",(index+1)+" of "+shown.length),next);
+   if(focusTitle){details.querySelector(".viral-now-title")?.focus({preventScroll:true});playerPanel.scrollIntoView?.({block:"start",behavior:"auto"})}
+  }
+ }
+ draw();return active.length;
 }
 async function start(doc=root.document,fetcher=root.fetch){try{const res=await fetcher("viral.json",{cache:"no-store"});if(!res.ok)throw Error("Viral feed HTTP "+res.status);return render(doc,await res.json())}catch(e){doc.getElementById("viral-date").textContent="VIRAL FEED TEMPORARILY UNAVAILABLE";doc.getElementById("viral-grid").replaceChildren(elem(doc,"p","edition-placeholder","Videos could not load. Other news sections remain available."));return null}}
 const api={CATEGORIES,STATUSES,day,today,fresh,player,validate,render,start};if(typeof module==="object"&&module.exports)module.exports=api;if(root.document&&root.document.getElementById("viral-grid"))start();
