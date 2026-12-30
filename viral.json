@@ -3,6 +3,80 @@
   "updated": "2026-12-29",
   "clips": [
     {
+      "id": "vladtv-jake-yella-beezy-new-trial",
+      "date": "2026-12-29",
+      "published": "2026-12-26",
+      "category": "Street & Culture",
+      "title": "1090 Jake Breaks Down Yella Beezy's Bid for a New Trial",
+      "status": "DEVELOPING",
+      "summary": "1090 Jake discusses the defense challenge to Yella Beezy's capital murder conviction and recent claims concerning a witness's account of the case. The rapper was sentenced to life without parole in November.",
+      "verdict": "Dallas County's official statement and independent reporting confirm the conviction and sentence. CBS Texas reports that the defense requested a new trial. The interview contains commentary; allegations about the witness and potential juror misconduct are disputed claims, not established findings, and no reversal has been confirmed.",
+      "attention": "Approximately 146,000 views shown on the original public VladTV YouTube watch page when checked December 29, 2026 (Eastern). Official YouTube embed metadata confirmed.",
+      "video": {
+        "name": "VladTV (official verified YouTube channel)",
+        "url": "https://www.youtube.com/watch?v=VRwlqL9Nzc8",
+        "provider": "youtube",
+        "id": "VRwlqL9Nzc8"
+      },
+      "sources": [
+        {
+          "name": "VladTV — original public video",
+          "url": "https://www.youtube.com/watch?v=VRwlqL9Nzc8"
+        },
+        {
+          "name": "VladTV — original article and embed",
+          "url": "https://www.vladtv.com/article/316752/1090-jake-on-40k-money-trail-that-got-yella-beezy-life-without-parole"
+        },
+        {
+          "name": "Dallas County District Attorney — conviction statement",
+          "url": "https://elections.dallascounty.org/Assets/uploads/docs/district-attorney/press-release/2026/Markies%20Conway%20Conviction.pdf"
+        },
+        {
+          "name": "CBS Texas — motion for new trial",
+          "url": "https://www.cbsnews.com/texas/news/dallas-rapper-yella-beezy-new-trial-life-sentence-shooting-death-mo3/"
+        },
+        {
+          "name": "Associated Press — verdict reporting",
+          "url": "https://apnews.com/article/54a0089e6b3c50542252814ea4dde88c"
+        }
+      ]
+    },
+    {
+      "id": "warriors-timberwolves-dec27-highlights",
+      "date": "2026-12-29",
+      "published": "2026-12-27",
+      "category": "Sports",
+      "title": "Warriors Edge Timberwolves 105–104 in Dramatic Finish",
+      "status": "VERIFIED",
+      "summary": "Golden State defeated Minnesota 105–104 on December 27. Yaxel Lendeborg scored 28 points and collected 11 rebounds, with Stephen Curry contributing 23 points and eight rebounds. Minnesota's Jaden McDaniels scored 22 and Rudy Gobert recorded 17 points and 14 rebounds.",
+      "verdict": "Official NBA footage, the league's statistics and Associated Press reporting corroborate the final score and leading performers. The highlights show how Golden State secured the one-point victory.",
+      "attention": "The official NBA YouTube listing showed 427,420 views in the indexed results reviewed December 29, 2026 (Eastern). Official YouTube embed metadata confirmed.",
+      "video": {
+        "name": "NBA (official verified YouTube channel)",
+        "url": "https://www.youtube.com/watch?v=ho7P1UOvl8E",
+        "provider": "youtube",
+        "id": "ho7P1UOvl8E"
+      },
+      "sources": [
+        {
+          "name": "NBA — official full game highlights",
+          "url": "https://www.youtube.com/watch?v=ho7P1UOvl8E"
+        },
+        {
+          "name": "NBA — official game summary and score",
+          "url": "https://www.nba.com/game/0022600455-timberwolves-vs-warriors-san-francisco-ca-12-27-2026"
+        },
+        {
+          "name": "NBA — official game statistics",
+          "url": "https://www.nba.com/game/min-vs-gsw-0022600455/blueprint"
+        },
+        {
+          "name": "Associated Press via ABC News — independent recap",
+          "url": "https://abcnews.com/Sports/wireStory/lendeborg-scores-28-points-warriors-beat-twolves-105-139203778"
+        }
+      ]
+    },
+    {
       "id": "wire-harlem-reunion-police-call",
       "date": "2026-12-29",
       "published": "2026-12-28",
