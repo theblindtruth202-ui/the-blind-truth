@@ -78,14 +78,6 @@ button{font:inherit}
  width:8px;height:8px;border-radius:50%;
  background:var(--red);box-shadow:0 0 10px var(--red);
 }
-.visitor-counter{
- display:flex;align-items:center;gap:7px;
- padding:4px 10px;border:1px solid rgba(99,255,54,.25);
- border-radius:999px;background:rgba(99,255,54,.05);
- font-weight:900;
-}
-.counter-eye,#visitor-count{color:var(--green)}
-.counter-label{font-size:10px;color:#999;letter-spacing:1px}
 header{
  position:relative;z-index:100;
  background:rgba(5,5,5,.97);
@@ -410,11 +402,6 @@ footer strong{color:#fff}
    <strong>THE BLIND TRUTH NEWSROOM</strong>
   </div>
   <div class="newsbar-right">
-   <div class="visitor-counter">
-    <span class="counter-eye">●</span>
-    <span class="counter-label">SITE VISITS</span>
-    <span id="visitor-count">LOADING...</span>
-   </div>
    <div id="edition-date" aria-live="polite">WEEKLY EDITION • LOADING…</div>
   </div>
  </div>
@@ -643,30 +630,6 @@ document.querySelectorAll("dialog").forEach(function(dialog){
 
 /* Weekly rotation and story dialogs are managed by newsroom.js. */
 
-/* VISITOR COUNTER */
-const visitorCount=document.getElementById("visitor-count");
-if(visitorCount){
- const controller=new AbortController();
- const timeout=setTimeout(function(){controller.abort();},8000);
- fetch(
-  "https://abacus.jasoncameron.dev/hit/the-blind-truth-202-ui/homepage",
-  {method:"GET",cache:"no-store",signal:controller.signal}
- )
- .then(function(response){
-  if(!response.ok){throw new Error("Counter unavailable");}
-  return response.json();
- })
- .then(function(data){
-  visitorCount.textContent=
-   data && typeof data.value==="number"
-   ?data.value.toLocaleString()
-   :"UNAVAILABLE";
- })
- .catch(function(){
-  visitorCount.textContent="UNAVAILABLE";
- })
- .finally(function(){clearTimeout(timeout);});
-}
 </script>
 
 <noscript><p class="container">Enable JavaScript to read the weekly edition and viral videos. The Case Files archive remains available.</p></noscript>
