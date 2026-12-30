@@ -1,7 +1,38 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "clips": [
+    {
+      "id": "vlad-boosie-walmart-commentary",
+      "date": "2026-12-30",
+      "published": "2026-12-27",
+      "category": "Celebrity Drama",
+      "title": "DJ Vlad Criticizes Boosie Over Reported Walmart Encounter",
+      "status": "REPORTED",
+      "summary": "DJ Vlad responds to a video of a disputed encounter involving Boosie Badazz and a Walmart worker concerning use of the fitting rooms. His commentary raises questions about celebrity behavior and respect for workers.",
+      "verdict": "VladTV's public interview and independent reporting confirm that the controversy and commentary are real. The speaker behind the reported threat is not conclusively identified in the circulated footage; Vlad's broader judgments are his opinions, not established facts.",
+      "attention": "Original public VladTV YouTube listing showed 6,344 views when checked December 30, 2026 (Eastern). Featured by explicit owner selection as an exception to TBT's normal 50,000-view search threshold.",
+      "video": {
+        "name": "VladTV (official verified YouTube channel)",
+        "url": "https://www.youtube.com/watch?v=8xG500nGFJs",
+        "provider": "youtube",
+        "id": "8xG500nGFJs"
+      },
+      "sources": [
+        {
+          "name": "VladTV — original public video",
+          "url": "https://www.youtube.com/watch?v=8xG500nGFJs"
+        },
+        {
+          "name": "VladTV — published article and official embed",
+          "url": "https://www.vladtv.com/article/316760/vlad-reacts-to-boosie-threatening-to-spit-on-black-walmart-employee-for"
+        },
+        {
+          "name": "VICE — independent reporting on the disputed encounter",
+          "url": "https://www.vice.com/en/article/rapper-accused-of-threatening-to-spit-on-walmart-employee-during-heated-exchange/"
+        }
+      ]
+    },
     {
       "id": "vladtv-jake-yella-beezy-new-trial",
       "date": "2026-12-29",
@@ -518,5 +549,5 @@
       ]
     }
   ],
-  "featured": "havana-cuba-us-strikes-video"
+  "featured": "vlad-boosie-walmart-commentary"
 }
