@@ -1,9 +1,41 @@
 {
   "schemaVersion": 1,
-  "editionDate": "2026-12-29",
+  "editionDate": "2026-12-30",
   "lead": "us-cuba-strike-dec28",
   "feature": "davis-green-trade-dec29",
   "articles": [
+    {
+      "id": "ukraine-christmas-truce-strikes",
+      "date": "2026-12-30",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "category": "BREAKING • WORLD",
+      "title": "Russia and Ukraine Exchange 700 Prisoners as New Year Truce Approaches",
+      "status": "VERIFIED",
+      "summary": "Russia and Ukraine returned 350 prisoners each on Wednesday, according to AP and Reuters, even as renewed attacks disrupted Ukrainian electricity and water supplies.",
+      "body": [
+        "The exchange in Belarus is part of a larger humanitarian agreement mediated with international assistance. Further releases are expected Thursday; their completion has not yet been confirmed.",
+        "The exchange follows the Christmas ceasefire and comes ahead of another planned holiday pause. Ukrainian President Volodymyr Zelenskyy warned on December 29 that renewed attacks threatened critical infrastructure before the next ceasefire.",
+        "The prisoner releases are a concrete humanitarian development, but they do not establish that the parties have agreed to end the war."
+      ],
+      "verdict": "AP and Reuters independently report Wednesday's exchange of 350 prisoners per side. Further releases and compliance with the planned ceasefire remain developing.",
+      "sources": [
+        {
+          "name": "Associated Press — December 30",
+          "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116"
+        },
+        {
+          "name": "Reuters — December 30",
+          "url": "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
+        },
+        {
+          "name": "President of Ukraine — December 29",
+          "url": "https://www.president.gov.ua/en/news/nastupni-nich-i-den-do-chasu-pripinennya-vognyu-na-novij-rik-108021"
+        }
+      ]
+    },
     {
       "id": "davis-green-trade-dec29",
       "date": "2026-12-29",
@@ -277,38 +309,6 @@
         "homePoints": 108,
         "result": "FINAL"
       }
-    },
-    {
-      "id": "ukraine-christmas-truce-strikes",
-      "date": "2026-12-26",
-      "sections": [
-        "breaking",
-        "trending"
-      ],
-      "category": "WORLD • DEVELOPING",
-      "title": "Russia Resumes Strikes in Ukraine After Christmas Ceasefire Ends",
-      "status": "DEVELOPING",
-      "summary": "Ukraine reported renewed attacks and civilian harm after the first U.S.-backed holiday truce expired, as both countries accused each other of violations during the pause.",
-      "body": [
-        "The temporary Christmas ceasefire produced a relative lull in attacks on cities. U.S. European Command said on December 25 that no major long-range attacks had been reported during the pause, even as frontline fighting was alleged by both parties.",
-        "Ukraine requested an extension of the ceasefire through January 8, but Moscow declined. Separate pauses around New Year's and Orthodox Christmas remain scheduled.",
-        "On December 26, AP and Reuters reported renewed Russian attacks, civilian deaths and injuries, and disruption to water, electricity and heat in Kyiv. The humanitarian impact and the prospects for further truces remain uncertain."
-      ],
-      "verdict": "The temporary ceasefire and renewed hostilities are independently reported. Each side's claims about violations are attributed to that side, not treated as independently established totals.",
-      "sources": [
-        {
-          "name": "Associated Press — December 26",
-          "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
-        },
-        {
-          "name": "Reuters — ceasefire ends",
-          "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/"
-        },
-        {
-          "name": "Reuters — U.S. assessment",
-          "url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/"
-        }
-      ]
     },
     {
       "id": "avengers-dune",
