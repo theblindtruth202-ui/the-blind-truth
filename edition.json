@@ -5,6 +5,56 @@
   "feature": "davis-green-trade-dec29",
   "articles": [
     {
+      "id": "savannah-james-podcast-lebron-response-dec30",
+      "date": "2026-12-30",
+      "sections": [
+        "breaking",
+        "trending",
+        "gossip"
+      ],
+      "sportsType": "news",
+      "category": "SPORTS • NBA • OFF THE COURT",
+      "title": "Savannah James’ Resurfaced Podcast Sparks Marriage Rumors; LeBron Defends His Family",
+      "status": "DEVELOPING",
+      "summary": "An August podcast excerpt about Savannah James’ confidence and finding her own voice has resurfaced. LeBron publicly defended his family on December 29 amid online speculation about their marriage.",
+      "video": {
+        "provider": "youtube",
+        "id": "rX4n_b0C9Mw",
+        "start": 996,
+        "end": 1098,
+        "title": "Savannah James discusses confidence and finding her voice — Question Everything Podcast"
+      },
+      "body": [
+        "Savannah James appeared with April McDaniel on Danielle Robay’s Question Everything podcast on August 6, 2026. In the original interview she explained that she had previously held back her opinions because she lacked confidence, and that becoming a role model for her daughter motivated her to grow and speak up.",
+        "The selected excerpt from the original video begins at 16:36. Savannah speaks about personal growth, motherhood and using her own podcast as a way to express herself. She does not say in this excerpt that she is unhappy with LeBron or planning to leave him.",
+        "The clip circulated again over the Christmas holiday. Sports commentator Jason Whitlock interpreted the remarks as dissatisfaction with her role as a wife and mother; sports journalist Jemele Hill pushed back against that interpretation. Their commentary is opinion, not evidence about the couple’s private relationship.",
+        "On December 29, LeBron posted a family photograph on Instagram, defending the family's love and rejecting outsiders’ judgments. Complex, Page Six and ClutchPoints reported the post and the surrounding discussion. Neither spouse has announced a separation or divorce in the reporting reviewed."
+      ],
+      "verdict": "The original podcast and its remarks are verified, as is LeBron’s public response through multiple reports. The renewed marriage speculation is unconfirmed; it is not evidence that Savannah is unhappy with LeBron or that they are separating.",
+      "sources": [
+        {
+          "name": "Question Everything Podcast — original video, excerpt begins at 16:36",
+          "url": "https://www.youtube.com/watch?v=rX4n_b0C9Mw&t=996s"
+        },
+        {
+          "name": "Question Everything — official episode listing",
+          "url": "https://podcasts.apple.com/us/podcast/savannah-james-april-mcdaniel-everybodys-crazy-stop/id1550883345?i=1000780220326"
+        },
+        {
+          "name": "Complex — December 30 coverage and LeBron response",
+          "url": "https://www.complex.com/sports/a/will-lavin/lebron-james-savannah-family-critics-jason-whitlock"
+        },
+        {
+          "name": "Page Six — December 30 reporting",
+          "url": "https://pagesix.com/2026/12/30/celebrity-news/lebron-james-addresses-savannah-james-divorce-rumors-with-crude-statement/"
+        },
+        {
+          "name": "ClutchPoints — December 29 reporting",
+          "url": "https://clutchpoints.com/nba/philadelphia-76ers/76ers-news-lebron-james-defend-wife-savannah-viral-podcast-clip"
+        }
+      ]
+    },
+    {
       "id": "ukraine-christmas-truce-strikes",
       "date": "2026-12-30",
       "sections": [
