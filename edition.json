@@ -2,8 +2,36 @@
   "schemaVersion": 1,
   "editionDate": "2026-12-31",
   "lead": "us-cuba-strike-dec28",
-  "feature": "rose-parade-storm-postponement-dec30",
+  "feature": "kashmir-gurez-avalanche-dec31",
   "articles": [
+    {
+      "id": "kashmir-gurez-avalanche-dec31",
+      "date": "2026-12-31",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "category": "BREAKING • WORLD",
+      "title": "Deadly Avalanche Buries Remote Kashmir Village; Rescue Efforts Continue",
+      "status": "DEVELOPING",
+      "summary": "An Indian federal minister reported at least 65 deaths after an avalanche buried a village in the Gurez Valley. Severe snowfall is obstructing rescue and recovery efforts.",
+      "body": [
+        "The disaster struck GG Sheikh village in Indian-administered Kashmir after days of exceptional snowfall. The Associated Press reported on December 31 that federal minister Jitendra Singh put the death toll at at least 65.",
+        "Reuters separately reported that the village had been isolated by snow and that people remained missing. The precise timing of the avalanche and final death toll remain uncertain.",
+        "Authorities have dispatched rescue teams, but severe weather and blocked access are complicating efforts to reach the community."
+      ],
+      "verdict": "The avalanche and official casualty announcement are corroborated by AP and Reuters. The final toll remains provisional.",
+      "sources": [
+        {
+          "name": "Associated Press via KPBS",
+          "url": "https://www.kpbs.org/news/international/2026/12/31/india-minister-says-at-least-65-people-have-been-killed-in-an-avalanche-in-himalayan-kashmir"
+        },
+        {
+          "name": "Reuters via StreetInsider",
+          "url": "https://www.streetinsider.com/Reuters/Dozens%2Bfeared%2Bburied%2Bunder%2Bavalanche%2Bin%2BIndian%2BKashmir%2C%2Bofficial%2Bsays/27528819.html"
+        }
+      ]
+    },
     {
       "id": "snap-child-safety-settlement-dec30",
       "date": "2026-12-30",
