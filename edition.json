@@ -1,9 +1,63 @@
 {
   "schemaVersion": 1,
-  "editionDate": "2026-12-30",
+  "editionDate": "2026-12-31",
   "lead": "us-cuba-strike-dec28",
-  "feature": "davis-green-trade-dec29",
+  "feature": "rose-parade-storm-postponement-dec30",
   "articles": [
+    {
+      "id": "snap-child-safety-settlement-dec30",
+      "date": "2026-12-30",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "category": "BREAKING • U.S. • TECHNOLOGY",
+      "title": "Snap Agrees to $350 Million Settlement Over Youth Safety Claims",
+      "status": "VERIFIED",
+      "summary": "Snap agreed to a multistate settlement worth about $350 million, potentially rising to $500 million, subject to court approval.",
+      "body": [
+        "The agreement addresses state allegations concerning Snapchat’s design and youth safety. Snap did not admit wrongdoing, according to Reuters.",
+        "The proposed terms include stronger age verification, parental controls and restrictions on certain teen features. The agreement does not resolve every lawsuit against the company."
+      ],
+      "verdict": "The settlement agreement is confirmed; the underlying allegations are not findings of liability, and court approval remains pending.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/snapchat-parent-settles-with-states-over-claims-harm-teen-mental-health-2026-12-30/"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/b7345f402eefab22db924a130f759070"
+        }
+      ]
+    },
+    {
+      "id": "rose-parade-storm-postponement-dec30",
+      "date": "2026-12-30",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "category": "BREAKING • U.S. • WEATHER",
+      "title": "Severe California Storm Forces Historic Rose Parade Postponement",
+      "status": "VERIFIED",
+      "summary": "Organizers canceled the January 1 parade schedule because of dangerous weather; January 2 remains a proposed replacement date.",
+      "body": [
+        "Pasadena officials released the organizers’ decision on December 30 after consultations with public safety agencies and weather forecasters. It is the first weather-related postponement in the parade’s history.",
+        "The Rose Bowl football game remains scheduled for January 1 at 8 p.m. Eastern. Organizers planned a further parade update Thursday."
+      ],
+      "verdict": "The postponement is official; the replacement date was not yet confirmed by organizers.",
+      "sources": [
+        {
+          "name": "City of Pasadena",
+          "url": "https://www.cityofpasadena.net/district6/news-announcements/rose-parade-postponed-rose-bowl-game-still-scheduled/"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://abcnews.com/Entertainment/wireStory/powerful-storm-forces-unprecedented-postponement-californias-rose-parade-139271365"
+        }
+      ]
+    },
     {
       "id": "savannah-james-podcast-lebron-response-dec30",
       "date": "2026-12-30",
