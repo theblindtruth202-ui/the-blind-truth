@@ -1,9 +1,325 @@
 {
   "schemaVersion": 1,
-  "editionDate": "2026-12-31",
+  "editionDate": "2027-01-01",
   "lead": "us-cuba-strike-dec28",
-  "feature": "kashmir-gurez-avalanche-dec31",
+  "feature": "dc-east-potomac-park-vote-jan1",
   "articles": [
+    {
+      "id": "us-cuba-strike-dec28",
+      "date": "2027-01-01",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "category": "BREAKING • WORLD",
+      "title": "Cuba Signals Openness to Talks; U.S. Intelligence Letter Does Not Establish Imminent Threat",
+      "status": "DEVELOPING",
+      "summary": "Following the U.S. strikes and Cuba’s decision to sever diplomatic ties, Havana has indicated that dialogue is possible. A new intelligence assessment reported by AP does not establish that Cuba planned an imminent attack.",
+      "body": [
+        "January 1 update: Associated Press reported that U.S. intelligence agencies sent Congress a letter describing Cuba’s growing military capabilities and assessing potential future risks. AP found that the letter did not establish plans for an imminent attack on the United States. The absence of such evidence in the reported letter does not establish that no other intelligence exists.",
+        "On December 31, Cuban Deputy Foreign Minister Carlos Fernández de Cossío told AP that a serious dialogue could be possible if Washington was willing to engage respectfully. Reuters had reported on December 30 that Cuban officials distinguished existing communications from formal negotiations. No renewed diplomatic agreement has been announced in the sources reviewed.",
+        "The new developments follow the December 28 U.S. military strikes in Havana and Cuba’s announcement that it was ending diplomatic relations and suspending acceptance of U.S. deportation flights. Washington has defended its action on security grounds; Havana has rejected that justification.",
+        "Incoming Senate and House intelligence committee chairs Mark Warner and Jim Himes had publicly questioned the administration’s justification after an earlier briefing on December 28. Their statement reflects their assessment of the information available to them, not a court ruling.",
+        "The Blind Truth will continue to distinguish verified developments, government claims and unresolved questions. Previously featured footage from Al Jazeera remains available at the top of the website."
+      ],
+      "verdict": "The December 28 diplomatic rupture is documented by AP and Reuters. AP reported the contents of the January 1 intelligence letter; lawmakers’ earlier public statement and Reuters’ reporting corroborate the broader dispute over the justification and prospects for talks. No imminent attack or restored diplomatic relations has been independently established.",
+      "sources": [
+        {
+          "name": "Associated Press — January 1 intelligence letter reporting",
+          "url": "https://apnews.com/article/b122dbcad8d8a49c6a1238245b3a7799"
+        },
+        {
+          "name": "Associated Press — interview with Cuban deputy foreign minister",
+          "url": "https://apnews.com/article/16aac6eb07ca531a96da00db1421c91e"
+        },
+        {
+          "name": "Reuters — December 30 reporting on international reaction and discussions",
+          "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/"
+        },
+        {
+          "name": "Senator Mark Warner — joint statement with Rep. Jim Himes, December 28",
+          "url": "https://www.warner.senate.gov/newsroom/press-releases/warner-himes-statement-after-briefing-on-u-s-military-strikes-against-cuba/"
+        },
+        {
+          "name": "Associated Press — diplomatic rupture, updated report",
+          "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
+        },
+        {
+          "name": "Reuters — developing diplomatic rupture and U.S. response",
+          "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
+        },
+        {
+          "name": "Politico — diplomatic ties and deportation flights",
+          "url": "https://www.politico.com/news/2026/12/28/cuba-suspends-diplomatic-relations-with-the-us-01228251"
+        },
+        {
+          "name": "The Wall Street Journal — Cuban foreign minister's announcement",
+          "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/cuba-breaks-off-diplomatic-ties-with-the-u-s--4nosE0VapDmhQ2HPNVI9"
+        },
+        {
+          "name": "Associated Press — Caribbean travel disruptions",
+          "url": "https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217"
+        },
+        {
+          "name": "European Union Aviation Safety Agency — civil aviation advisory",
+          "url": "https://www.easa.europa.eu/en/print/pdf/node/144756"
+        },
+        {
+          "name": "Associated Press — residents' reaction",
+          "url": "https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5"
+        },
+        {
+          "name": "Reuters — Cuban state media confirmation",
+          "url": "https://www.reuters.com/world/americas/cuban-state-media-confirms-us-strikes-havana-port-2026-12-28/"
+        },
+        {
+          "name": "Associated Press — what is known",
+          "url": "https://apnews.com/article/b1a479a974d783f001f051354ef7a554"
+        },
+        {
+          "name": "Al Jazeera — original video report",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes"
+        },
+        {
+          "name": "Al Jazeera English — official YouTube upload",
+          "url": "https://www.youtube.com/watch?v=K3a3b_bE19A"
+        },
+        {
+          "name": "Presidential statement via White House press pool",
+          "url": "https://bnonews.com/whpool/dIcy0thj"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+        }
+      ]
+    },
+    {
+      "id": "dc-east-potomac-park-vote-jan1",
+      "date": "2027-01-01",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "category": "BREAKING • WASHINGTON, D.C.",
+      "title": "Federal Panel Approves East Potomac Park Golf Overhaul Despite Public Opposition",
+      "status": "DEVELOPING",
+      "summary": "The National Capital Planning Commission approved the redevelopment plan on New Year’s Eve in a 7–4 vote, while legal challenges remain unresolved.",
+      "body": [
+        "The National Capital Planning Commission voted to advance preliminary and final plans for a major redesign of East Potomac Park’s public golf facilities. Associated Press and Reuters independently confirmed the approval.",
+        "The National Park Service’s proposal includes a new championship-level public course, changes to the surrounding landscape and improvements to facilities. Opponents raised concerns about access to public recreational space and preservation of the park.",
+        "The planning decision does not mean every legal hurdle has been cleared. AP reported that litigation remains pending and that an existing injunction in a separate case restricts construction. The outcome of the court proceedings is uncertain."
+      ],
+      "verdict": "AP and Reuters corroborate the commission approval; the NCPC’s project materials confirm the scope. Approval is verified, but construction and the ultimate outcome remain developing.",
+      "sources": [
+        {
+          "name": "Associated Press — commission vote and litigation",
+          "url": "https://apnews.com/article/983b58e2c0804322a55a67d811a949cb"
+        },
+        {
+          "name": "Reuters — federal project approvals",
+          "url": "https://www.reuters.com/world/us/trumps-washington-makeover-faces-new-years-eve-showdown-2026-12-31/"
+        },
+        {
+          "name": "National Capital Planning Commission — project summary",
+          "url": "https://www.ncpc.gov/files/projects/2026/8832_East_Potomac_Park_Golf_Links_Project_Synopsis_Dec2026.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "davis-green-trade-dec29",
+      "date": "2027-01-01",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "sportsType": "news",
+      "category": "BREAKING • SPORTS",
+      "title": "Official: Warriors Acquire Anthony Davis; Wizards Land Draymond Green, Two Players and a First-Round Pick",
+      "status": "VERIFIED",
+      "summary": "The teams confirmed the trade on December 31. Washington receives Green, Moses Moody, Kristaps Porziņģis and an unconditional 2032 first-round pick.",
+      "body": [
+        "The previously reported deal is now official. Golden State has acquired Anthony Davis, while Washington receives Draymond Green, Moses Moody, Kristaps Porziņģis and a future first-round selection.",
+        "Both franchises released statements on December 31, and the league’s January 1 official trade tracker lists the transaction as approved. Washington confirmed that the 2032 selection is unconditional.",
+        "Any subsequent roster moves involving the players are separate developments. This update does not treat reports about future buyouts or destinations as completed transactions."
+      ],
+      "verdict": "The two teams’ announcements and the NBA’s official trade tracker confirm the completed deal and its terms.",
+      "sources": [
+        {
+          "name": "Washington Wizards — official announcement",
+          "url": "https://www.nba.com/wizards/news/wizards-acquire-moses-moody-future-first-round-pick"
+        },
+        {
+          "name": "Golden State Warriors — official announcement",
+          "url": "https://www.nba.com/warriors/news/warriors-acquire-anthony-davis"
+        },
+        {
+          "name": "NBA — official trade tracker, updated January 1",
+          "url": "https://www.nba.com/news/2026-27-nba-trade-tracker"
+        }
+      ]
+    },
+    {
+      "id": "canada-auto-tariff-35-jan1",
+      "date": "2027-01-01",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "category": "BREAKING • BUSINESS • INTERNATIONAL",
+      "title": "White House Announces Canadian Auto Tariff Increase to 35%",
+      "status": "VERIFIED",
+      "summary": "President Trump signed a proclamation increasing duties on covered Canadian passenger vehicles and key automotive components from 25% to 35%.",
+      "body": [
+        "The White House announced the new tariff on December 31. Reuters and the Associated Press confirmed the announcement.",
+        "Vehicles and qualifying core automotive components that receive preferential treatment under the U.S.–Mexico–Canada Agreement are subject to the higher tariff only on the portion of their value attributable to non-U.S. content.",
+        "The administration said the action was intended to protect American automotive manufacturing. The tariff announcement is a new policy development, but its eventual effects on retail prices, employment and trade negotiations remain uncertain."
+      ],
+      "verdict": "The White House fact sheet and independent AP and Reuters reporting confirm the announced rate and qualifying-content provision. The effect on consumers is not yet known.",
+      "sources": [
+        {
+          "name": "White House — December 31 official fact sheet",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+        },
+        {
+          "name": "Reuters — Canadian auto tariff reporting",
+          "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/"
+        },
+        {
+          "name": "Associated Press — tariff announcement",
+          "url": "https://apnews.com/article/19cc3ebc5afa68049d39ff267957380b"
+        }
+      ]
+    },
+    {
+      "id": "rose-parade-storm-postponement-dec30",
+      "date": "2027-01-01",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "category": "BREAKING • U.S. • WEATHER",
+      "title": "Rose Parade Rescheduled for January 2 After Severe California Storm",
+      "status": "VERIFIED",
+      "summary": "The Tournament of Roses now lists Saturday, January 2 at 8 a.m. Pacific as the parade’s new start time after weather forced the New Year’s Day event to be postponed.",
+      "body": [
+        "Pasadena’s annual Rose Parade will not take place on its usual January 1 date. Organizers postponed the event after consulting public-safety agencies about dangerous weather.",
+        "The organization’s official parade page now confirms the new schedule: Saturday, January 2 at 8 a.m. Pacific (11 a.m. Eastern). The mayor had previously stated that Saturday was the intended replacement date.",
+        "Organizers previously announced that the Rose Bowl football game would remain scheduled for January 1. Attendees should use official event information for any further weather-related changes."
+      ],
+      "verdict": "The new parade date and time are confirmed by the organizer’s updated website; the original postponement and intended replacement date were documented by city officials and local reporting.",
+      "sources": [
+        {
+          "name": "Tournament of Roses — official parade information",
+          "url": "https://tournamentofroses.com/about/about-rose-parade/"
+        },
+        {
+          "name": "City of Pasadena — original postponement notice",
+          "url": "https://www.cityofpasadena.net/district6/news-announcements/rose-parade-postponed-rose-bowl-game-still-scheduled/"
+        },
+        {
+          "name": "Pasadena Now — mayor’s statement",
+          "url": "https://pasadenanow.com/main/mayor-gordo-says-delayed-rose-parade-now-planned-for-saturday-morning"
+        }
+      ]
+    },
+    {
+      "id": "cuba-recycled-video-factcheck-jan1",
+      "date": "2027-01-01",
+      "sections": [
+        "claims",
+        "factchecks",
+        "trending"
+      ],
+      "category": "FACT CHECK • WORLD • VIRAL VIDEO",
+      "title": "Viral Footage Falsely Presented as the Havana Strike Was Filmed in Israel in 2024",
+      "status": "FALSE",
+      "summary": "Independent fact-checkers traced a circulating nighttime explosion clip to October 2024, not the December 2026 U.S. military action in Cuba.",
+      "body": [
+        "The claim: a video circulating on social media purports to show explosions during the recent U.S. strikes in Havana.",
+        "Lead Stories, EFE Verifica and Spain’s public broadcaster RTVE independently traced the footage to videos published in October 2024 documenting a different conflict in Israel. Earlier versions of the recording predate the 2026 Cuba strikes.",
+        "The fact check concerns this particular recycled clip. It does not dispute separately corroborated reporting that the U.S. carried out military action in Havana on December 28. Readers should verify the original upload date and location before sharing dramatic conflict footage."
+      ],
+      "verdict": "False attribution. Multiple independent verification teams identified the same older footage. The clip is not evidence of the Havana strikes.",
+      "sources": [
+        {
+          "name": "Lead Stories — independent video verification",
+          "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-video-does-not-show-2026-us-military-operations-against-cuba-it-shows-2024-iranian-strikes-near-israels-nevatim-airbase.html"
+        },
+        {
+          "name": "EFE Verifica — Spanish-language fact check",
+          "url": "https://verifica.efe.com/cuba-eeuu-ataque-video-israel-2024/"
+        },
+        {
+          "name": "RTVE Verifica — visual verification",
+          "url": "https://www.rtve.es/noticias/20261228/bulos-desinformacion-ataque-estados-unidos-cuba/17375922.shtml"
+        }
+      ]
+    },
+    {
+      "id": "nelly-ashanti-neyo-new-year-2027",
+      "date": "2027-01-01",
+      "sections": [
+        "hiphop",
+        "entertainment",
+        "trending"
+      ],
+      "category": "HIP-HOP • R&B • ENTERTAINMENT",
+      "title": "Nelly, Ashanti and Ne-Yo Ring In 2027 With DJ Cassidy",
+      "status": "VERIFIED",
+      "summary": "The artists teamed up for DJ Cassidy’s Pass the Mic Live! segment on ABC’s New Year’s Eve broadcast, celebrating hip-hop and R&B across generations.",
+      "body": [
+        "DJ Cassidy assembled Nelly, Ashanti and Ne-Yo for a televised performance during Dick Clark’s New Year’s Rockin’ Eve. The broadcaster had announced the lineup in December and its official channel published the performance on New Year’s Eve.",
+        "AllHipHop and That Grape Juice covered the appearance and the familiar catalog of songs performed during the celebration. The televised set brought together three artists whose music helped define the 2000s.",
+        "The original broadcaster’s video is linked below for readers who want to watch the performance."
+      ],
+      "verdict": "The official ABC lineup, official program upload and independent music coverage establish that the performance took place.",
+      "sources": [
+        {
+          "name": "ABC — official performer lineup",
+          "url": "https://abc.com/news/89bae63a-e7c2-4217-a5a6-fda0e192b356/category/2940931"
+        },
+        {
+          "name": "Dick Clark’s New Year’s Rockin’ Eve — original performance",
+          "url": "https://www.youtube.com/watch?v=qr77acynxlY"
+        },
+        {
+          "name": "AllHipHop — performance coverage",
+          "url": "https://allhiphop.com/news/nelly-ashanti-ne-yo-dj-cassidy-new-year-performance/"
+        },
+        {
+          "name": "That Grape Juice — performance coverage",
+          "url": "https://thatgrapejuice.net/2027/01/watch-ashanti-nelly-ne-yo-wow-with-big-hits-at-dick-clarks-new-years-rockin-eve-2027/"
+        }
+      ]
+    },
+    {
+      "id": "ps-plus-january-2027",
+      "date": "2026-12-30",
+      "sections": [
+        "gaming"
+      ],
+      "category": "GAMING • PLAYSTATION",
+      "title": "PlayStation Plus Reveals Four January 2027 Monthly Games",
+      "status": "VERIFIED",
+      "summary": "Sony’s January lineup includes Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals and Tails of Iron 2: Whiskers of Winter. Subscribers can claim them from January 5 through February 1.",
+      "body": [
+        "Sony announced its four monthly PlayStation Plus titles on December 30. The lineup features cooperative action, a story-driven adventure, a multiplayer party game and a fantasy action role-playing title.",
+        "Ghost of Yōtei Legends is the standalone multiplayer release, rather than the complete single-player Ghost of Yōtei game. Game Informer independently reported the lineup and availability window.",
+        "PlayStation Plus membership is required. Members still have until January 4 to claim December’s monthly selection, according to Sony."
+      ],
+      "verdict": "Sony’s official PlayStation Blog and Game Informer confirm the selection and scheduled availability dates.",
+      "sources": [
+        {
+          "name": "PlayStation Blog — official January lineup",
+          "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+        },
+        {
+          "name": "Game Informer — January lineup coverage",
+          "url": "https://gameinformer.com/2026/12/30/ghost-of-yotei-legends-and-kena-bridge-of-spirits-lead-the-january-2027-playstation-plus"
+        }
+      ]
+    },
     {
       "id": "kashmir-gurez-avalanche-dec31",
       "date": "2026-12-31",
@@ -56,33 +372,6 @@
         {
           "name": "Associated Press",
           "url": "https://apnews.com/article/b7345f402eefab22db924a130f759070"
-        }
-      ]
-    },
-    {
-      "id": "rose-parade-storm-postponement-dec30",
-      "date": "2026-12-30",
-      "sections": [
-        "breaking",
-        "trending"
-      ],
-      "category": "BREAKING • U.S. • WEATHER",
-      "title": "Severe California Storm Forces Historic Rose Parade Postponement",
-      "status": "VERIFIED",
-      "summary": "Organizers canceled the January 1 parade schedule because of dangerous weather; January 2 remains a proposed replacement date.",
-      "body": [
-        "Pasadena officials released the organizers’ decision on December 30 after consultations with public safety agencies and weather forecasters. It is the first weather-related postponement in the parade’s history.",
-        "The Rose Bowl football game remains scheduled for January 1 at 8 p.m. Eastern. Organizers planned a further parade update Thursday."
-      ],
-      "verdict": "The postponement is official; the replacement date was not yet confirmed by organizers.",
-      "sources": [
-        {
-          "name": "City of Pasadena",
-          "url": "https://www.cityofpasadena.net/district6/news-announcements/rose-parade-postponed-rose-bowl-game-still-scheduled/"
-        },
-        {
-          "name": "Associated Press",
-          "url": "https://abcnews.com/Entertainment/wireStory/powerful-storm-forces-unprecedented-postponement-californias-rose-parade-139271365"
         }
       ]
     },
@@ -165,114 +454,6 @@
         {
           "name": "President of Ukraine — December 29",
           "url": "https://www.president.gov.ua/en/news/nastupni-nich-i-den-do-chasu-pripinennya-vognyu-na-novij-rik-108021"
-        }
-      ]
-    },
-    {
-      "id": "davis-green-trade-dec29",
-      "date": "2026-12-29",
-      "sections": [
-        "breaking",
-        "trending"
-      ],
-      "sportsType": "news",
-      "category": "BREAKING • SPORTS",
-      "title": "Warriors and Wizards Agree to Anthony Davis–Draymond Green Trade, Reports Say",
-      "status": "DEVELOPING",
-      "summary": "Washington and Golden State have reportedly reached a deal centered on Anthony Davis and Draymond Green, with league approval still pending.",
-      "body": [
-        "Associated Press and NBC Sports independently cited people familiar with the agreement on December 29. Davis would join Stephen Curry in Golden State, while Washington would receive Green, Kristaps Porzingis and Moses Moody.",
-        "ESPN reported that an unprotected 2032 first-round selection is also included. Green helped Golden State win four championships; Davis won a championship with the Lakers in 2020.",
-        "The transaction could still be expanded or revised before league approval. Neither club's formal confirmation was established at the time of this update."
-      ],
-      "verdict": "Multiple credible reports corroborate the proposed transaction. It is not yet an officially completed trade.",
-      "sources": [
-        {
-          "name": "Associated Press via CBS News",
-          "url": "https://www.cbsnews.com/sanfrancisco/news/warriors-wizards-trade-anthony-davis-draymond-green/"
-        },
-        {
-          "name": "NBC Sports",
-          "url": "https://www.nbcsports.com/nba/news/blockbuster-washington-to-trade-anthony-davis-to-golden-state-for-draymond-green-first-round-pick"
-        },
-        {
-          "name": "ESPN original reporting",
-          "url": "https://www.youtube.com/watch?v=hgsCXH8kqRw"
-        }
-      ]
-    },
-    {
-      "id": "us-cuba-strike-dec28",
-      "date": "2026-12-28",
-      "sections": [
-        "breaking",
-        "trending"
-      ],
-      "category": "BREAKING • WORLD",
-      "title": "Cuba Cuts Diplomatic Ties With United States Following U.S. Strikes on Havana",
-      "status": "DEVELOPING",
-      "summary": "Cuba announced the end of its remaining diplomatic relations with the United States, the removal of U.S. diplomats and a halt to flights returning deported Cuban nationals after the confirmed U.S. military action in Havana.",
-      "body": [
-        "Cuban Foreign Minister Bruno Rodríguez announced on December 28 that his government was severing diplomatic relations with Washington and would require American diplomats to leave. Associated Press and Reuters independently reported the announcement. The countries had maintained limited diplomatic relations despite years of tensions.",
-        "Rodríguez also announced that Cuba would stop accepting U.S. flights returning deported Cuban nationals, according to reporting by Politico and The Wall Street Journal. The effect on pending immigration cases and future arrangements remains uncertain.",
-        "President Donald Trump confirmed the military action and described it as necessary to counter an alleged Cuban military threat. In subsequent remarks he left open the possibility of further action. Cuban President Miguel Díaz-Canel rejected the U.S. justification and said that Cuba sought to avoid escalation while reserving its right to defend itself. Associated Press noted that the threat alleged by Washington had not been independently established.",
-        "Cuban officials previously reported infrastructure damage and one injury. Both governments have presented different positions about the justification and legality of the operation. The full effects of the strikes have not been independently established.",
-        "The conflict has affected civilian air travel. The FAA imposed restrictions on U.S. operators, and Associated Press reported flight cancellations and delays across the region. European aviation authorities issued safety recommendations concerning Cuban airspace. Travelers should check their carriers and official advisories for current information, as restrictions may change.",
-        "Al Jazeera English's footage of smoke and reported explosions over Havana remains featured at the top of The Blind Truth. The diplomatic rupture and its implications for civilians, travel, immigration and regional stability make this a developing story."
-      ],
-      "verdict": "The military action and Cuba's announced diplomatic rupture are corroborated by Associated Press and Reuters; the announced suspension of deportation flights is documented by additional independent reporting. Cuba's account of injury and damage and the U.S. description of the alleged threat are attributed, not represented as independently verified findings. Future military or diplomatic actions remain uncertain.",
-      "sources": [
-        {
-          "name": "Associated Press — diplomatic rupture, updated report",
-          "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
-        },
-        {
-          "name": "Reuters — developing diplomatic rupture and U.S. response",
-          "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/"
-        },
-        {
-          "name": "Politico — diplomatic ties and deportation flights",
-          "url": "https://www.politico.com/news/2026/12/28/cuba-suspends-diplomatic-relations-with-the-us-01228251"
-        },
-        {
-          "name": "The Wall Street Journal — Cuban foreign minister's announcement",
-          "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/cuba-breaks-off-diplomatic-ties-with-the-u-s--4nosE0VapDmhQ2HPNVI9"
-        },
-        {
-          "name": "Associated Press — Caribbean travel disruptions",
-          "url": "https://apnews.com/article/4c4259b516d26109e056a2fd74ce3217"
-        },
-        {
-          "name": "European Union Aviation Safety Agency — civil aviation advisory",
-          "url": "https://www.easa.europa.eu/en/print/pdf/node/144756"
-        },
-        {
-          "name": "Associated Press — residents' reaction",
-          "url": "https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5"
-        },
-        {
-          "name": "Reuters — Cuban state media confirmation",
-          "url": "https://www.reuters.com/world/americas/cuban-state-media-confirms-us-strikes-havana-port-2026-12-28/"
-        },
-        {
-          "name": "Associated Press — what is known",
-          "url": "https://apnews.com/article/b1a479a974d783f001f051354ef7a554"
-        },
-        {
-          "name": "Al Jazeera — original video report",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes"
-        },
-        {
-          "name": "Al Jazeera English — official YouTube upload",
-          "url": "https://www.youtube.com/watch?v=K3a3b_bE19A"
-        },
-        {
-          "name": "Presidential statement via White House press pool",
-          "url": "https://bnonews.com/whpool/dIcy0thj"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
         }
       ]
     },
@@ -1181,51 +1362,6 @@
         {
           "name": "Lead Stories",
           "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-the-new-york-times-did-not-publish-article-under-headline-how-every-classic-christmas-movie-perpetuates-white-supremacy.html"
-        }
-      ]
-    },
-    {
-      "id": "epstein-veto",
-      "date": "2026-12-17",
-      "sections": [
-        "breaking",
-        "trending"
-      ],
-      "category": "U.S. • CONGRESS",
-      "title": "Congress Overrides Trump's Epstein Files Veto",
-      "status": "VERIFIED",
-      "summary": "Both chambers voted overwhelmingly to override President Trump's veto of legislation seeking broader release of Jeffrey Epstein-related records.",
-      "body": [
-        "Reuters reported that the House voted 415–5 and the Senate 98–1 to override the veto on December 17. The legislation became law despite presidential opposition.",
-        "The measure creates an avenue for challenging limits on release of records. The attorney general indicated the Justice Department could challenge the law."
-      ],
-      "verdict": "The override is confirmed. It does not establish wrongdoing by any person mentioned in the records, and implementation remains developing.",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/"
-        }
-      ]
-    },
-    {
-      "id": "drake-future",
-      "date": "2026-12-17",
-      "sections": [
-        "hiphop"
-      ],
-      "category": "DRAKE • FUTURE",
-      "title": "Future Joins Drake's Holiday Livestream",
-      "status": "REPORTED",
-      "summary": "Future appeared during Drake's holiday stream after the pair had returned to making music together.",
-      "body": [
-        "AllHipHop reported the Wednesday-night appearance, following recent recorded collaborations including Future's November single Ya Hit.",
-        "The public appearance is a music and culture update; it does not establish any private relationship or future joint album."
-      ],
-      "verdict": "Reported public appearance; no new joint project confirmed.",
-      "sources": [
-        {
-          "name": "AllHipHop",
-          "url": "https://allhiphop.com/news/future-drake-holiday-kick-livestream/"
         }
       ]
     }
