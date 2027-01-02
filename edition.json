@@ -5,6 +5,48 @@
   "feature": "us-cuba-strike-dec28",
   "articles": [
     {
+      "id": "mayweather-bangkok-exhibition-lawsuit-jan1",
+      "date": "2027-01-01",
+      "sections": [
+        "breaking",
+        "trending"
+      ],
+      "sportsType": "news",
+      "category": "SPORTS • BOXING • LEGAL",
+      "title": "Thai Lawsuit Seeks to Block Floyd Mayweather’s Bangkok Exhibition; Fight Still Scheduled",
+      "status": "DEVELOPING",
+      "summary": "CSI Sports says it filed a civil lawsuit in Bangkok to stop Mayweather’s January 2 exhibition against Australia’s Matty Floyd. The venue continues to advertise the event, and no cancellation order has been reported.",
+      "body": [
+        "CSI Sports, the company behind FIGHT SPORTS, announced that it was pursuing legal action in Thailand against parties involved in staging the exhibition, including the UOB Live venue and a local promoter. It alleges interference with contractual rights it says it holds over Mayweather’s fights.",
+        "The dispute stems from proposed bouts with Mike Tyson and Manny Pacquiao that did not take place in 2026. CSI claims it paid approximately $4.65 million in advances. Mayweather contests the company's claims and the validity of the contracts, according to Forbes. The competing assertions have not been resolved by the courts.",
+        "Mayweather and Matty Floyd participated in fight-week open workouts in Bangkok despite the legal challenge. UOB Live lists the exhibition for Saturday, January 2, at 6 p.m. local time (6 a.m. Eastern). Mayweather's attorney has indicated that the event is proceeding as planned.",
+        "Forbes reported on January 1 that no court order had stopped the event. The litigation remains pending, and the schedule could change. Because the bout is an exhibition, it would not alter Mayweather's 50–0 professional record."
+      ],
+      "verdict": "CSI's announcement, independent reporting and the venue's official schedule establish the legal challenge and the planned event. The alleged contract violations are disputed, and the lawsuit itself does not establish that the fight is canceled. No final Thai court ruling was independently confirmed.",
+      "sources": [
+        {
+          "name": "ESPN — original report (direct text access restricted; independently corroborated below)",
+          "url": "https://www.espn.com/boxing/story/_/id/50925794/civil-lawsuit-filed-thailand-attempt-block-mayweather-fight"
+        },
+        {
+          "name": "USA Today / MMA Junkie — CSI statement and lawsuit reporting",
+          "url": "https://www.aol.com/articles/csi-sports-tries-cancel-mayweather-030040000.html"
+        },
+        {
+          "name": "Forbes — January 1 fight-week update and disputed contract claims",
+          "url": "https://www.forbes.com/sites/brianmazique/2027/01/01/floyd-mayweather-just-held-an-open-workout-despite-a-lawsuit-trying-to-stop-his-fight/"
+        },
+        {
+          "name": "Boxing Insider — legal developments and Mayweather attorney response",
+          "url": "https://www.boxinginsider.com/headlines/floyd-mayweather-is-in-bangkok-so-are-the-lawsuits-and-the-fight-is-still-on-for-saturday/"
+        },
+        {
+          "name": "UOB Live — official event listing",
+          "url": "https://uoblive.asia/event/floyd-mayweather-vs-matty-floyd-bangkok-2027-uob-live"
+        }
+      ]
+    },
+    {
       "id": "iran-renewed-strikes-jan1",
       "date": "2027-01-01",
       "sections": [
