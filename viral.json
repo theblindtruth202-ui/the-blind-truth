@@ -1,7 +1,30 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "clips": [
+    {
+      "id": "blueface-akademiks-hotspot-reality-check",
+      "date": "2027-01-01",
+      "published": "2026-12-18",
+      "category": "Celebrity Drama",
+      "title": "Blueface Gives Akademiks a Reality Check",
+      "status": "REPORTED",
+      "summary": "A short, captioned video posted by Hotspot shows Blueface speaking during a lively exchange. The uploader frames the exchange as a reality check for DJ Akademiks and tags Deshae Frost.",
+      "verdict": "The public Hotspot TikTok post and its official embedded player match the supplied clip. This is an edited, unofficial excerpt, not the complete livestream; the conversation's full context and any personal claims have not been independently established.",
+      "attention": "Hotspot's public TikTok profile displayed approximately 99,800 views for this post, and its embedded player showed 8,123 likes when reviewed January 1, 2027 (Eastern). Featured at the owner's request.",
+      "video": {
+        "name": "Hotspot (@hotspotreborn on TikTok; edited excerpt)",
+        "url": "https://www.tiktok.com/@hotspotreborn/video/7720538578270391566",
+        "provider": "tiktok",
+        "id": "7720538578270391566"
+      },
+      "sources": [
+        {
+          "name": "Hotspot — exact public TikTok post",
+          "url": "https://www.tiktok.com/@hotspotreborn/video/7720538578270391566"
+        }
+      ]
+    },
     {
       "id": "vlad-boosie-walmart-commentary",
       "date": "2026-12-30",
@@ -549,5 +572,5 @@
       ]
     }
   ],
-  "featured": "vlad-boosie-walmart-commentary"
+  "featured": "blueface-akademiks-hotspot-reality-check"
 }
